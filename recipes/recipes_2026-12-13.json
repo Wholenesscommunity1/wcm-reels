@@ -1,0 +1,63 @@
+[
+ {
+  "date": "2026-12-13",
+  "slug": "cuban_mojo_chicken_bowls",
+  "title": "Sheet Pan Cuban Mojo Chicken Bowls",
+  "cuisine": "Cuban",
+  "meal": "Lunch",
+  "servings": "4",
+  "prep": "15 min, plus 30 min to marinate",
+  "cook": "25 min",
+  "hook": "Sunday prep, Cuban style: mojo chicken bowls, one sheet pan, 4 lunches",
+  "benefit": "High in protein and fiber, with black beans and brown rice",
+  "ingredients": [
+   "1 1/2 lb boneless skinless chicken thighs",
+   "1/2 cup fresh orange juice (1 to 2 oranges)",
+   "1/4 cup fresh lime juice (about 2 limes)",
+   "3 tbsp olive oil, divided",
+   "6 cloves garlic, minced",
+   "1 1/2 tsp ground cumin",
+   "1 tsp dried oregano",
+   "1 tsp salt, divided",
+   "1/2 tsp black pepper",
+   "1 red bell pepper, sliced",
+   "1 green bell pepper, sliced",
+   "1 red onion, sliced",
+   "2 cans (15 oz each) black beans, drained and rinsed",
+   "3 cups cooked brown rice (about 1 cup dry)",
+   "1/2 cup chopped fresh cilantro",
+   "1 avocado, sliced the day you eat",
+   "1 lime, cut into wedges"
+  ],
+  "key_ingredients": [
+   "1 1/2 lb chicken thighs",
+   "1/2 cup orange, 1/4 cup lime juice",
+   "6 cloves garlic, 1 1/2 tsp cumin",
+   "2 bell peppers, 1 red onion",
+   "2 cans black beans, 3 cups rice",
+   "1/2 cup cilantro, 1 avocado"
+  ],
+  "steps": [
+   "Whisk the orange juice, lime juice, 2 tbsp of the olive oil, garlic, cumin, oregano, 1/2 tsp salt and the pepper. Pour two thirds over the chicken in a bowl or zip bag and keep the rest. Marinate 30 minutes on the counter or up to overnight in the fridge.",
+   "Heat the oven to 425F. Toss the peppers and onion with the remaining 1 tbsp oil and 1/2 tsp salt on one half of a lined sheet pan. Shake the extra marinade off the chicken and lay it on the other half.",
+   "Roast 20 to 25 minutes, until the chicken reaches 165F inside and the pepper edges char. Broil 2 minutes for color. Rest the chicken 5 minutes, then slice.",
+   "While it roasts, warm the black beans in a small pan with 2 tbsp of the saved mojo for 3 minutes, or 2 minutes in the microwave.",
+   "Divide the rice, beans, peppers and sliced chicken among 4 containers. Spoon the rest of the saved mojo over the chicken and top with cilantro.",
+   "Keeps 4 days in the fridge. Reheat 2 minutes, then add the avocado and a squeeze of lime right before eating."
+  ],
+  "vo_steps": [
+   "Whisk citrus, oil, garlic, cumin and oregano. Marinate the chicken in two thirds, save the rest.",
+   "Oven to four twenty five. Peppers and onion on one side, chicken on the other.",
+   "Roast twenty to twenty five minutes, to one sixty five inside. Rest, then slice.",
+   "Warm the beans with a little of the saved mojo.",
+   "Rice, beans, peppers and chicken into four containers. Mojo on top.",
+   "Keeps four days. Add avocado and lime when you eat."
+  ],
+  "person": "a Cuban-American woman in her early 50s with warm olive-tan skin, a healthy curvy figure, dark wavy shoulder-length hair with a few silver strands, bright confident smile, gold hoop earrings, wearing a fitted coral short-sleeve top and a cream and navy striped linen apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: four glass meal prep containers lined up on a light wooden table, each filled with fluffy brown rice, glossy black beans, charred strips of red and green bell pepper and red onion, and sliced golden roasted Cuban mojo chicken thighs glistening with citrus garlic sauce, topped with chopped fresh cilantro and fanned avocado slices, lime wedges and a halved orange beside them, a small bowl of mojo sauce with visible garlic, bright natural window light, vivid orange, green and red colors, fresh and appetizing, shallow depth of field, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as she pulls a sheet pan of golden roasted mojo chicken thighs with charred red and green bell pepper strips and red onion out of the oven with striped oven mitts, a little steam rising, a cutting board behind her with halved oranges, limes, garlic cloves and a bunch of cilantro, a bowl of black beans and a pot of brown rice on the counter, bright sunny modern kitchen with white cabinets and a window, natural light, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a bright kitchen table on a Sunday afternoon, laughing warmly as she lifts a forkful of sliced mojo chicken, black beans and brown rice from an open glass meal prep container, three more filled containers stacked neatly beside her with lids, avocado slices and a lime wedge on top of her bowl, a glass of iced water with lime, sunlight through the window, relaxed and happy, natural hands with five fingers, no text",
+  "hashtags": "#mojochicken #cubanfood #mealprep #sheetpanmeals #mealprepsunday #healthylunch #highprotein #blackbeans #lunchprep #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
