@@ -3071,5 +3071,30 @@
   "uuid": "-7767418610561825616",
   "note": "Dec 12 16:00 ET; the 10:00 lifestyle reel is live, so 16:00 clears the 2-hour rule; Dec 13 holds a 12:00 lifestyle reel",
   "theme": "Recipe"
+ },
+ {
+  "day": 214,
+  "task": "daily recipe reels",
+  "date": "2026-12-13T16:00:00",
+  "hook": "Sunday prep, Cuban style: mojo chicken bowls, one sheet pan, 4 lunches",
+  "title": "Sheet Pan Cuban Mojo Chicken Bowls",
+  "cuisine": "Cuban",
+  "meal": "Lunch",
+  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-13/2026-12-13_cuban_mojo_chicken_bowls.mp4",
+  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-13/2026-12-13_cuban_mojo_chicken_bowls_cover.jpg",
+  "text": "Sunday prep, Cuban style: mojo chicken bowls, one sheet pan, 4 lunches\n\nHigh in protein and fiber, with black beans and brown rice.\n\nSheet Pan Cuban Mojo Chicken Bowls\nServes 4. Prep 15 min, plus 30 min to marinate, cook 25 min.\n\nIngredients:\n- 1 1/2 lb boneless skinless chicken thighs\n- 1/2 cup fresh orange juice (1 to 2 oranges)\n- 1/4 cup fresh lime juice (about 2 limes)\n- 3 tbsp olive oil, divided\n- 6 cloves garlic, minced\n- 1 1/2 tsp ground cumin\n- 1 tsp dried oregano\n- 1 tsp salt, divided\n- 1/2 tsp black pepper\n- 1 red bell pepper, sliced\n- 1 green bell pepper, sliced\n- 1 red onion, sliced\n- 2 cans (15 oz each) black beans, drained and rinsed\n- 3 cups cooked brown rice (about 1 cup dry)\n- 1/2 cup chopped fresh cilantro\n- 1 avocado, sliced the day you eat\n- 1 lime, cut into wedges\n\nSteps:\n1. Whisk the orange juice, lime juice, 2 tbsp of the olive oil, garlic, cumin, oregano, 1/2 tsp salt and the pepper. Pour two thirds over the chicken in a bowl or zip bag and keep the rest. Marinate 30 minutes on the counter or up to overnight in the fridge.\n2. Heat the oven to 425F. Toss the peppers and onion with the remaining 1 tbsp oil and 1/2 tsp salt on one half of a lined sheet pan. Shake the extra marinade off the chicken and lay it on the other half.\n3. Roast 20 to 25 minutes, until the chicken reaches 165F inside and the pepper edges char. Broil 2 minutes for color. Rest the chicken 5 minutes, then slice.\n4. While it roasts, warm the black beans in a small pan with 2 tbsp of the saved mojo for 3 minutes, or 2 minutes in the microwave.\n5. Divide the rice, beans, peppers and sliced chicken among 4 containers. Spoon the rest of the saved mojo over the chicken and top with cilantro.\n6. Keeps 4 days in the fridge. Reheat 2 minutes, then add the avocado and a squeeze of lime right before eating.\n\nTake the free Wholeness Assessment at wholenesscommunitymarketplace.com (link in bio).\n\n#mojochicken #cubanfood #mealprep #sheetpanmeals #mealprepsunday #healthylunch #highprotein #blackbeans #lunchprep #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "facebook_title": "Sheet Pan Cuban Mojo Chicken Bowls, Sunday Prep for 4 Lunches",
+  "isAiGenerated": true,
+  "scheduled_on": "2026-11-29",
+  "audio": "music.py upbeat bed plus Piper narration, 44.3 s, -16.6 dB mean",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "post_id": 446170770,
+  "uuid": "-1426985141031583490",
+  "note": "Dec 13 16:00 ET; the 12:00 lifestyle reel is live, so 16:00 clears the 2-hour rule; Dec 14 holds a 10:00 lifestyle reel",
+  "theme": "Recipe"
  }
 ]
