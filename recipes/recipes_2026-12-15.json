@@ -1,0 +1,60 @@
+[
+ {
+  "date": "2026-12-15",
+  "slug": "pomegranate_poached_pears",
+  "title": "Pomegranate Spiced Poached Pears with Vanilla Yogurt",
+  "cuisine": "French",
+  "meal": "Dessert",
+  "servings": "4",
+  "prep": "10 min",
+  "cook": "40 min",
+  "hook": "The holiday dessert that looks fancy and is mostly fruit: pomegranate poached pears",
+  "benefit": "High in fiber, with protein from the Greek yogurt and no refined sugar",
+  "ingredients": [
+   "4 firm-ripe Bosc or Anjou pears (about 2 lb)",
+   "2 cups 100 percent pomegranate juice",
+   "1 1/2 cups apple cider or unsweetened apple juice",
+   "1 tbsp honey (optional, skip it if the cider is sweet)",
+   "2 cinnamon sticks",
+   "2 whole star anise",
+   "4 whole cloves",
+   "3 wide strips orange peel plus 2 tbsp fresh orange juice (from 1 orange)",
+   "1 tsp vanilla extract",
+   "Pinch of salt",
+   "1 cup plain Greek yogurt (2 percent)",
+   "1/4 tsp orange zest",
+   "1/4 cup pomegranate seeds",
+   "1/4 cup walnuts, toasted and roughly chopped"
+  ],
+  "key_ingredients": [
+   "4 Bosc pears",
+   "2 cups pomegranate juice",
+   "1 1/2 cups apple cider",
+   "2 cinnamon sticks, 2 star anise",
+   "1 cup Greek yogurt",
+   "1/4 cup walnuts, pomegranate seeds"
+  ],
+  "steps": [
+   "Peel the pears, stems on, and slice a thin piece off the bottom of each so they stand up.",
+   "In a saucepan that holds the pears snugly, combine the pomegranate juice, cider, honey, cinnamon, star anise, cloves, orange peel and juice, vanilla and salt. Bring to a boil, then lower to a gentle simmer.",
+   "Add the pears on their sides (add a splash of water if they are not nearly covered). Press a round of parchment onto the surface and simmer gently 20 to 25 minutes, turning every 6 to 8 minutes, until a knife slides in easily.",
+   "Lift the pears out. Boil the liquid, uncovered, 12 to 15 minutes until it reduces to about 3/4 cup and coats a spoon. Remove the spices and peel.",
+   "Stir the yogurt with the orange zest. Spoon it onto 4 plates, stand a pear on each and drizzle with the warm syrup.",
+   "Top with pomegranate seeds and walnuts. Serve warm or chilled. The pears keep 4 days in the fridge in their syrup."
+  ],
+  "vo_steps": [
+   "Peel the pears and trim the bottoms so they stand up.",
+   "Simmer pomegranate juice, cider, cinnamon, star anise and orange peel.",
+   "Add the pears. Simmer gently twenty five minutes, turning them so they color evenly.",
+   "Lift the pears out. Boil the liquid down to a glossy syrup.",
+   "Stand each pear on a spoon of Greek yogurt and drizzle the syrup over.",
+   "Top with pomegranate seeds and walnuts. Serve warm or chilled."
+  ],
+  "person": "a Black woman in her early 60s with deep brown skin, short silver-gray natural curls, a warm confident smile, a healthy curvy figure, wearing a fitted burgundy turtleneck sweater with the sleeves pushed up and a cream linen apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: four whole peeled pears poached to a glossy deep ruby red, each standing upright on a swoosh of thick white Greek yogurt on a cream ceramic plate, dark pomegranate syrup drizzled over them and pooling at the base, scattered jewel-like pomegranate seeds and toasted walnut pieces, a cinnamon stick and a star anise beside the plate, a halved pomegranate and a strip of orange peel in the background on a rustic wooden table, soft winter window light, rich burgundy, cream and gold colors, fresh and appetizing, shallow depth of field, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as she gently turns peeled pears in a wide pot of simmering deep red pomegranate poaching liquid with a wooden spoon, cinnamon sticks and star anise floating in the liquid, a halved orange and a bowl of pomegranate seeds on the counter beside her, bright modern kitchen with light wood cabinets and a window with soft winter light, warm candid moment, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a cozy kitchen table in the evening with warm lamp light and a small vase of evergreen sprigs, smiling with delight as she cuts into a glossy ruby red poached pear standing on white Greek yogurt on a cream plate in front of her, a drizzle of dark syrup and pomegranate seeds on the plate, a second plated pear across the table for a guest, a mug of tea beside her, relaxed and festive, natural hands with five fingers, no text",
+  "hashtags": "#poachedpears #healthydessert #holidaydessert #pomegranate #fruitdessert #norefinedsugar #christmasdessert #easydessert #makeahead #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
