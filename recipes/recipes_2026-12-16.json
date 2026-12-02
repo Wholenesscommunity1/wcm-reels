@@ -1,0 +1,65 @@
+[
+ {
+  "date": "2026-12-16",
+  "slug": "chicken_shawarma_bowls",
+  "title": "Sheet Pan Chicken Shawarma Bowls with Garlic Yogurt Sauce",
+  "cuisine": "Lebanese (Middle Eastern)",
+  "meal": "Dinner",
+  "servings": "4",
+  "prep": "15 min",
+  "cook": "25 min",
+  "hook": "Shawarma night, no takeout line: one sheet pan, 30 minutes, 4 dinners",
+  "benefit": "Lean protein, loads of vegetables and far less oil than takeout",
+  "ingredients": [
+   "1 1/2 lb boneless skinless chicken thighs, cut in 1-inch strips",
+   "2 tbsp olive oil, divided",
+   "2 tbsp lemon juice (about 1 lemon)",
+   "3 cloves garlic, minced",
+   "2 tsp ground cumin",
+   "2 tsp smoked paprika",
+   "1 tsp ground coriander",
+   "1 tsp ground turmeric",
+   "1/2 tsp ground cinnamon",
+   "1/4 tsp cayenne (optional)",
+   "1 tsp salt and 1/2 tsp black pepper",
+   "1 large red onion, cut into 1/2-inch wedges",
+   "1 red bell pepper, sliced",
+   "Sauce: 1 cup plain Greek yogurt, 1 small garlic clove (grated), 1 tbsp lemon juice, 1/4 tsp salt",
+   "3 cups cooked rice, basmati or brown (or 4 whole wheat pitas)",
+   "2 cups chopped romaine",
+   "1 cup cherry tomatoes, halved",
+   "1 cup diced cucumber",
+   "1/4 cup chopped fresh parsley"
+  ],
+  "key_ingredients": [
+   "1 1/2 lb chicken thighs",
+   "2 tsp cumin, 2 tsp smoked paprika",
+   "1 tsp turmeric, 1/2 tsp cinnamon",
+   "1 red onion, 1 red bell pepper",
+   "1 cup Greek yogurt, 1 clove garlic",
+   "3 cups rice, romaine, tomatoes, cucumber"
+  ],
+  "steps": [
+   "Whisk 1 tablespoon of the oil with the lemon juice, garlic, cumin, smoked paprika, coriander, turmeric, cinnamon, cayenne, salt and pepper in a large bowl. Toss in the chicken. Marinate 15 minutes, or up to 24 hours in the fridge.",
+   "Heat the oven to 425F and line a large sheet pan. Toss the onion and pepper with the remaining 1 tablespoon of oil, spread them on the pan and lay the chicken on top in one layer.",
+   "Roast 20 to 25 minutes, until the chicken reaches 165F inside and the edges brown. Broil 2 to 3 minutes for crispy edges, watching closely.",
+   "Meanwhile stir the yogurt, grated garlic, lemon juice and salt for the sauce. Chop the romaine, tomatoes and cucumber.",
+   "Rest the chicken 3 minutes. Divide the rice among 4 bowls and top with the chicken, roasted vegetables, romaine, tomatoes and cucumber.",
+   "Drizzle with the garlic yogurt sauce and scatter the parsley. Leftovers keep 4 days; store the sauce separately."
+  ],
+  "vo_steps": [
+   "Toss the chicken with oil, lemon, garlic and the spices. Marinate fifteen minutes.",
+   "Spread the onion and pepper on a sheet pan, chicken on top.",
+   "Roast at four twenty five for twenty to twenty five minutes. Broil two minutes for crispy edges.",
+   "Stir Greek yogurt with garlic, lemon and salt.",
+   "Build the bowls: rice, chicken, roasted veggies, then the fresh salad.",
+   "Drizzle the garlic yogurt over, add parsley. Done."
+  ],
+  "person": "a Lebanese-American woman in her late 20s with light olive skin, long dark wavy hair tied in a loose low bun, a bright confident smile, a healthy curvy figure, wearing a fitted olive green henley with the sleeves pushed up and a striped linen apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a shallow white ceramic bowl of chicken shawarma, deep golden-orange spiced chicken thigh strips with charred crispy edges piled over fluffy brown rice, roasted red onion wedges and red bell pepper slices, crisp chopped romaine, halved cherry tomatoes and diced cucumber tucked around the edge, a generous drizzle of thick white garlic yogurt sauce zigzagged across the top, chopped fresh parsley scattered over, a lemon wedge on the rim, a small bowl of extra yogurt sauce and a sheet pan of roasted chicken blurred in the background on a light wooden table, bright natural window light, vibrant golden, red and green colors, fresh and appetizing, shallow depth of field, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as she pulls a sheet pan of golden spiced chicken shawarma strips with roasted red onion and red peppers out of the oven with oven mitts, steam rising, a bowl of white garlic yogurt sauce and a halved lemon on the counter, bright modern kitchen with white tile and warm wood, candid moment, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a sunny kitchen table and laughing with delight as she lifts a fork of golden spiced chicken from a colorful shawarma bowl of brown rice, roasted peppers, romaine, tomatoes, cucumber and a drizzle of white garlic yogurt sauce in front of her, a second bowl across the table for a friend, a glass of water with lemon, relaxed midweek dinner, natural hands with five fingers, no text",
+  "hashtags": "#chickenshawarma #shawarmabowls #sheetpandinner #lebanesefood #middleeasternfood #healthydinner #highprotein #weeknightdinner #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
