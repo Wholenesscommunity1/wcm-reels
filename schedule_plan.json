@@ -3146,5 +3146,30 @@
   "uuid": "7214565764162865642",
   "note": "Dec 15 15:00 ET; the 18:00 lifestyle reel is live, so 15:00 leaves 3 hours. First dessert since Dec 5 after eight dinner and lunch-prep reels in a row; French is new to the rotation",
   "theme": "Recipe"
+ },
+ {
+  "day": 217,
+  "task": "daily recipe reels",
+  "date": "2026-12-16T16:00:00",
+  "hook": "Shawarma night, no takeout line: one sheet pan, 30 minutes, 4 dinners",
+  "title": "Sheet Pan Chicken Shawarma Bowls with Garlic Yogurt Sauce",
+  "cuisine": "Lebanese (Middle Eastern)",
+  "meal": "Dinner",
+  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-16/2026-12-16_chicken_shawarma_bowls.mp4",
+  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-16/2026-12-16_chicken_shawarma_bowls_cover.jpg",
+  "text": "Shawarma night, no takeout line: one sheet pan, 30 minutes, 4 dinners\n\nLean protein, loads of vegetables and far less oil than takeout.\n\nSheet Pan Chicken Shawarma Bowls with Garlic Yogurt Sauce\nServes 4. Prep 15 min, cook 25 min.\n\nIngredients:\n- 1 1/2 lb boneless skinless chicken thighs, cut in 1-inch strips\n- 2 tbsp olive oil, divided\n- 2 tbsp lemon juice (about 1 lemon)\n- 3 cloves garlic, minced\n- 2 tsp ground cumin\n- 2 tsp smoked paprika\n- 1 tsp ground coriander\n- 1 tsp ground turmeric\n- 1/2 tsp ground cinnamon\n- 1/4 tsp cayenne (optional)\n- 1 tsp salt and 1/2 tsp black pepper\n- 1 large red onion, cut into 1/2-inch wedges\n- 1 red bell pepper, sliced\n- Sauce: 1 cup plain Greek yogurt, 1 small garlic clove (grated), 1 tbsp lemon juice, 1/4 tsp salt\n- 3 cups cooked rice, basmati or brown (or 4 whole wheat pitas)\n- 2 cups chopped romaine\n- 1 cup cherry tomatoes, halved\n- 1 cup diced cucumber\n- 1/4 cup chopped fresh parsley\n\nSteps:\n1. Whisk 1 tablespoon of the oil with the lemon juice, garlic, cumin, smoked paprika, coriander, turmeric, cinnamon, cayenne, salt and pepper in a large bowl. Toss in the chicken. Marinate 15 minutes, or up to 24 hours in the fridge.\n2. Heat the oven to 425F and line a large sheet pan. Toss the onion and pepper with the remaining 1 tablespoon of oil, spread them on the pan and lay the chicken on top in one layer.\n3. Roast 20 to 25 minutes, until the chicken reaches 165F inside and the edges brown. Broil 2 to 3 minutes for crispy edges, watching closely.\n4. Meanwhile stir the yogurt, grated garlic, lemon juice and salt for the sauce. Chop the romaine, tomatoes and cucumber.\n5. Rest the chicken 3 minutes. Divide the rice among 4 bowls and top with the chicken, roasted vegetables, romaine, tomatoes and cucumber.\n6. Drizzle with the garlic yogurt sauce and scatter the parsley. Leftovers keep 4 days; store the sauce separately.\n\nJoin the community free at wholenesscommunitymarketplace.com (link in bio).\n\n#chickenshawarma #shawarmabowls #sheetpandinner #lebanesefood #middleeasternfood #healthydinner #highprotein #weeknightdinner #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "facebook_title": "Sheet Pan Chicken Shawarma Bowls in 30 Minutes",
+  "isAiGenerated": true,
+  "scheduled_on": "2026-12-02",
+  "audio": "music.py upbeat track plus Piper narration (en-us-lessac-medium, speed 0.87), 44.3 s, -16.6 dB mean",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "post_id": 450564376,
+  "uuid": "6881034586799886205",
+  "note": "Dec 16 16:00 ET; the 10:00 lifestyle reel is live and the 19:00 lifestyle slot is 3 hours away. Back to the top lane (quick one-pan global chicken dinners) after the Dec 15 dessert; Lebanese shawarma is new to the rotation. Hero came back with white basmati-style rice, so the recipe says basmati or brown",
+  "theme": "Recipe"
  }
 ]
