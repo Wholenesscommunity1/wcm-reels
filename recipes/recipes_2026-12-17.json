@@ -1,0 +1,62 @@
+[
+ {
+  "date": "2026-12-17",
+  "slug": "chicken_teriyaki_bowls",
+  "title": "25-Minute Chicken Teriyaki Bowls with Homemade Sauce",
+  "cuisine": "Japanese",
+  "meal": "Dinner",
+  "servings": "4",
+  "prep": "10 min",
+  "cook": "15 min",
+  "hook": "Better than takeout teriyaki chicken: one skillet, 25 minutes, 4 dinners",
+  "benefit": "Lean protein, a full plate of vegetables and a homemade sauce with less sugar and salt than the bottled kind",
+  "ingredients": [
+   "1 1/2 lb boneless skinless chicken thighs, cut into 1-inch pieces",
+   "1/2 tsp salt and 1/4 tsp black pepper",
+   "1 tbsp avocado or canola oil",
+   "Sauce: 1/3 cup low-sodium soy sauce",
+   "1/4 cup water",
+   "2 tbsp mirin (or 1 extra tbsp rice vinegar plus 1 tsp honey)",
+   "1 1/2 tbsp honey",
+   "1 tbsp rice vinegar",
+   "2 cloves garlic, grated",
+   "1 tbsp grated fresh ginger",
+   "2 tsp cornstarch stirred into 1 tbsp cold water",
+   "1 large head broccoli, cut into florets (about 4 cups)",
+   "1 red bell pepper, sliced",
+   "3 cups cooked brown rice (about 1 cup dry)",
+   "2 scallions, sliced",
+   "1 tbsp toasted sesame seeds"
+  ],
+  "key_ingredients": [
+   "1 1/2 lb chicken thighs",
+   "1/3 cup low-sodium soy sauce",
+   "1 1/2 tbsp honey, 2 tbsp mirin",
+   "1 tbsp ginger, 2 cloves garlic",
+   "1 head broccoli, 1 red bell pepper",
+   "3 cups brown rice, scallions, sesame"
+  ],
+  "steps": [
+   "Stir the soy sauce, water, mirin, honey, rice vinegar, garlic and ginger in a small bowl. Keep the cornstarch and water mixed in a separate cup.",
+   "Pat the chicken dry and season with the salt and pepper. Heat the oil in a large skillet over medium-high until it shimmers. Add the chicken in one layer, cook 4 minutes without moving it, then stir and cook 3 to 4 minutes more until golden and 165F inside. Move it to a plate.",
+   "Add the broccoli and bell pepper with 2 tablespoons of water. Cover and steam 3 minutes, then uncover and stir-fry 1 minute until crisp-tender and bright green.",
+   "Pour in the sauce and bring it to a simmer. Stir the cornstarch mixture again, add it and cook 1 minute, stirring, until the sauce is glossy and coats a spoon.",
+   "Return the chicken and any juices to the pan and toss 1 minute to coat.",
+   "Divide the rice among 4 bowls, top with the chicken and vegetables, and finish with scallions and sesame seeds. Leftovers keep 4 days in the fridge."
+  ],
+  "vo_steps": [
+   "Stir soy sauce, water, mirin, honey, vinegar, garlic and ginger for the sauce.",
+   "Sear the chicken in a hot skillet, about eight minutes, until golden.",
+   "Broccoli and pepper in the pan. Cover and steam three minutes.",
+   "Pour in the sauce, add the cornstarch, one minute until glossy.",
+   "Chicken back in. Toss to coat.",
+   "Rice, chicken, veggies, scallions, sesame. Done."
+  ],
+  "person": "a Japanese-American man in his mid 50s with light skin, short neatly cut salt-and-pepper hair, a warm easy smile, a slim fit build, wearing a fitted navy crewneck sweater with the sleeves pushed up and a dark denim apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a deep ceramic bowl of chicken teriyaki, glossy caramelized golden-brown chicken thigh pieces coated in a shiny dark teriyaki glaze piled over fluffy brown rice, bright green broccoli florets and strips of red bell pepper tucked alongside, sliced scallions and toasted sesame seeds scattered over the top, chopsticks resting on the rim, a small dish of extra sauce and a second bowl blurred behind on a light wooden table, bright natural window light, vibrant golden, green and red colors, fresh and appetizing, shallow depth of field, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as he tosses glossy golden teriyaki chicken pieces with bright green broccoli florets and red bell pepper strips in a large skillet on the stove, a little steam rising, a small bowl of dark teriyaki sauce, fresh ginger and a bunch of scallions on the counter beside him, bright modern kitchen with white tile and warm wood, candid moment, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a sunny kitchen table and smiling with delight as he lifts a bite of glossy teriyaki chicken with chopsticks from a colorful bowl of brown rice, broccoli, red pepper, scallions and sesame seeds in front of him, a second bowl across the table for a friend, a glass of water, relaxed midweek dinner, natural hands with five fingers, no text",
+  "hashtags": "#chickenteriyaki #teriyakibowl #japanesefood #onepanmeal #healthydinner #highprotein #weeknightdinner #mealprep #25minutemeals #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
