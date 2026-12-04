@@ -1,0 +1,62 @@
+[
+ {
+  "date": "2026-12-18",
+  "slug": "spanish_garlic_shrimp_chickpeas",
+  "title": "25-Minute Spanish Garlic Shrimp and Chickpea Skillet",
+  "cuisine": "Spanish",
+  "meal": "Dinner",
+  "servings": "4",
+  "prep": "10 min",
+  "cook": "15 min",
+  "hook": "Friday night tapas at home: garlic shrimp and chickpeas, one skillet, 25 minutes",
+  "benefit": "Lean protein from the shrimp, plant protein and fiber from the chickpeas, and heart-healthy olive oil instead of butter",
+  "ingredients": [
+   "1 1/4 lb large shrimp, peeled and deveined",
+   "1/2 tsp salt, divided",
+   "1/4 tsp black pepper",
+   "1 1/2 tsp smoked paprika, divided",
+   "2 tbsp extra virgin olive oil, divided",
+   "6 cloves garlic, thinly sliced",
+   "1/2 tsp red pepper flakes (less for mild)",
+   "1 small yellow onion, finely diced",
+   "1 red bell pepper, diced",
+   "2 cans (15 oz each) chickpeas, rinsed and drained",
+   "1 can (14.5 oz) fire-roasted diced tomatoes, with juice",
+   "1/4 cup dry white wine or low-sodium chicken broth",
+   "5 oz baby spinach (about 5 cups)",
+   "2 tbsp fresh lemon juice, plus wedges to serve",
+   "1/4 cup chopped fresh parsley",
+   "4 slices whole grain bread, toasted (optional)"
+  ],
+  "key_ingredients": [
+   "1 1/4 lb large shrimp",
+   "2 cans chickpeas",
+   "6 garlic cloves, 1 1/2 tsp paprika",
+   "1 can fire-roasted tomatoes",
+   "1 red bell pepper, 1 small onion",
+   "5 oz spinach, 1 lemon, parsley"
+  ],
+  "steps": [
+   "Pat the shrimp dry and toss with 1/4 tsp of the salt, the pepper and 1/2 tsp of the smoked paprika.",
+   "Heat 1 tbsp oil in a large skillet over medium-high until it shimmers. Cook the shrimp in one layer 1 to 2 minutes per side, until pink and just opaque. Move to a plate.",
+   "Turn the heat to medium. Add the last 1 tbsp oil, the garlic and red pepper flakes and cook 1 minute, until the garlic is golden at the edges. Add the onion and bell pepper and cook 4 minutes until soft.",
+   "Stir in the last 1 tsp smoked paprika for 30 seconds, then add the chickpeas, tomatoes with their juice, wine and the last 1/4 tsp salt. Simmer 5 minutes, mashing a few chickpeas to thicken the sauce.",
+   "Add the spinach in handfuls and stir 1 to 2 minutes until wilted. Return the shrimp with the lemon juice and toss 1 minute until hot and opaque all the way through.",
+   "Top with the parsley and serve with lemon wedges and toasted bread for scooping. Leftovers keep 2 days in the fridge."
+  ],
+  "vo_steps": [
+   "Toss the shrimp with salt, pepper and smoked paprika.",
+   "Sear the shrimp one to two minutes a side. Set aside.",
+   "Garlic and chili flakes in the oil, one minute. Onion and pepper, four more.",
+   "Paprika, chickpeas, tomatoes and wine. Simmer five minutes.",
+   "Spinach in until it wilts. Shrimp back in with the lemon juice.",
+   "Parsley, lemon wedges, crusty bread. Dinner."
+  ],
+  "person": "a mixed-race Black and white American woman in her mid 30s with medium brown skin, dark curly hair pinned up loosely, a bright confident smile, a healthy curvy figure, wearing a fitted mustard-yellow long-sleeve top with the sleeves pushed up and a navy blue linen apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a wide shallow terracotta skillet of Spanish garlic shrimp and chickpeas, plump pink seared shrimp nestled in a rich red smoked-paprika tomato sauce with golden chickpeas, wilted spinach and bright red bell pepper, slices of golden garlic and chopped fresh parsley scattered over the top, lemon wedges on the rim, slices of toasted whole grain bread and a small dish of olive oil beside it on a rustic wooden table, warm evening light, vibrant red, pink, green and gold colors, fresh and appetizing, shallow depth of field, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as she stirs plump pink shrimp into a bubbling red tomato and chickpea sauce with bright green spinach in a large skillet on the stove, a little steam rising, a bowl of peeled raw shrimp, a head of garlic, a lemon and a tin of smoked paprika on the counter beside her, bright modern kitchen with white tile and warm wood, candid moment, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a cozy candlelit kitchen table on a Friday evening and smiling with delight as she scoops garlic shrimp and chickpeas in red sauce from a colorful bowl with a piece of crusty whole grain bread, a second bowl and a glass of sparkling water across the table for a friend, lemon wedges and parsley on the table, relaxed and happy, natural hands with five fingers, no text",
+  "hashtags": "#garlicshrimp #gambasalajillo #spanishfood #onepanmeal #healthydinner #highprotein #shrimprecipes #25minutemeals #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
