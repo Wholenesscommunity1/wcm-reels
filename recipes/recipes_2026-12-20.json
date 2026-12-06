@@ -1,0 +1,66 @@
+[
+ {
+  "date": "2026-12-20",
+  "slug": "one_pot_lighter_jambalaya",
+  "title": "Lighter One-Pot Chicken and Turkey Sausage Jambalaya",
+  "cuisine": "Louisiana Creole (Cajun)",
+  "meal": "Dinner",
+  "servings": "6",
+  "prep": "15 min",
+  "cook": "55 min",
+  "hook": "One-pot jambalaya, lightened up: feeds 6 and freezes for Christmas week",
+  "benefit": "Lean protein, plus fiber from the brown rice and vegetables",
+  "ingredients": [
+   "1 tbsp olive oil",
+   "1 lb boneless skinless chicken thighs, cut into 1-inch pieces",
+   "12 oz smoked turkey sausage (or chicken andouille), sliced into 1/2-inch coins",
+   "1 tbsp salt-free Cajun or Creole seasoning, divided",
+   "1 large yellow onion, diced",
+   "1 green bell pepper, diced",
+   "3 celery stalks, diced",
+   "4 cloves garlic, minced",
+   "1 tsp smoked paprika",
+   "1 tsp dried thyme",
+   "1/2 tsp dried oregano",
+   "1/4 tsp cayenne (optional)",
+   "1 1/2 cups long grain brown rice, rinsed",
+   "1 can (14.5 oz) diced tomatoes, with their juice",
+   "3 cups low-sodium chicken broth",
+   "2 bay leaves",
+   "3/4 tsp salt",
+   "3 scallions, sliced",
+   "1/4 cup chopped fresh parsley",
+   "Hot sauce and lemon wedges to serve"
+  ],
+  "key_ingredients": [
+   "1 lb chicken thighs",
+   "12 oz smoked turkey sausage",
+   "1 onion, 1 green pepper, 3 celery",
+   "1 1/2 cups brown rice",
+   "14.5 oz can diced tomatoes",
+   "1 tbsp Cajun seasoning"
+  ],
+  "steps": [
+   "Heat the oil in a large Dutch oven over medium-high. Toss the chicken with 1 tsp of the Cajun seasoning, then brown the chicken and sausage 5 to 6 minutes, turning once. Move to a plate.",
+   "Cook the onion, bell pepper and celery in the pot 5 minutes, until soft. Stir in the garlic, the remaining 2 tsp Cajun seasoning, smoked paprika, thyme, oregano and cayenne and cook 1 minute.",
+   "Stir in the rice for 1 minute. Add the tomatoes with their juice, the broth, bay leaves and salt, scraping up the browned bits. Return the chicken and sausage and bring to a boil.",
+   "Cover, turn the heat to low and simmer 40 to 45 minutes without stirring, until the rice is tender and the liquid is absorbed (chicken 165F inside).",
+   "Rest off the heat, covered, 10 minutes. Remove the bay leaves, fluff with a fork and fold in the scallions and parsley.",
+   "Serve with hot sauce and lemon wedges. Keeps 4 days in the fridge or 3 months in the freezer; reheat with a splash of broth."
+  ],
+  "vo_steps": [
+   "Brown the chicken and sausage five to six minutes, then set aside.",
+   "Cook the onion, pepper and celery five minutes, then the garlic and spices.",
+   "Add the rice, tomatoes, broth, bay leaves and salt, return the chicken and boil.",
+   "Cover and simmer on low forty to forty five minutes, no stirring.",
+   "Rest ten minutes, remove the bay leaves, add scallions and parsley.",
+   "Serve with hot sauce and lemon. It freezes for three months."
+  ],
+  "person": "a Black American woman in her early 60s with deep brown skin, a healthy curvy figure, silver-streaked natural curls pulled back with a headband, and a warm bright smile, wearing a fitted burgundy sweater with the sleeves pushed up and a dark denim apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a large black enameled Dutch oven on a rustic wooden table, filled to the brim with golden red jambalaya made with brown rice, chunks of browned chicken thigh, sliced smoked turkey sausage coins, diced green bell pepper, celery and onion, flecks of parsley and sliced scallions on top, a wooden spoon resting in the pot, a small bowl of hot sauce, lemon wedges and a bunch of fresh parsley beside it, a little steam rising, bright natural window light, a sprig of evergreen and soft warm string lights blurred in the background, vivid red, gold and green colors, shallow depth of field, fresh and appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as she stirs a big black Dutch oven of jambalaya with a wooden spoon on the stove, browned chicken pieces, sliced turkey sausage, diced green bell pepper, celery and onion visible in the pot, a cutting board with chopped scallions and parsley, a can of diced tomatoes and a jar of Cajun seasoning on the counter, bright modern kitchen with light wood cabinets, a small Christmas wreath on the wall and a sunny window, natural light, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a warm wooden dining table on a Sunday evening with soft golden light and a few string lights, laughing with her eyes crinkled as she lifts a forkful of jambalaya from a full bowl in front of her, the big Dutch oven of jambalaya, a bottle of hot sauce, lemon wedges and a glass of water on the table, a small evergreen centerpiece, relaxed and happy, natural hands with five fingers, no text",
+  "hashtags": "#jambalaya #cajunfood #creolefood #onepotmeal #sundaydinner #mealprep #healthydinner #highprotein #brownrice #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
