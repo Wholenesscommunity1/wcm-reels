@@ -3271,5 +3271,30 @@
   "uuid": "-4665811869769577435",
   "note": "Dec 20 16:00 ET; the day's lifestyle reel is at 12:00, so 16:00 keeps 4 hours clear. Top lane (quick one-pot dinners: Thai basil 114, lemon orzo 80 lead the 14 days) as a Sunday cook-once meal for Christmas week; Louisiana Creole (Cajun) is new to the rotation; CTA rotated to Join the community free",
   "theme": "Recipe"
+ },
+ {
+  "day": 222,
+  "task": "daily recipe reels",
+  "date": "2026-12-21",
+  "hook": "Healthy holiday candy in 15 minutes: stuffed dates, no oven, mostly fruit",
+  "title": "Dark Chocolate Stuffed Dates with Almond Butter and Pistachio",
+  "cuisine": "Middle Eastern inspired",
+  "meal": "Dessert",
+  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-21/2026-12-21_dark_chocolate_stuffed_dates.mp4",
+  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-21/2026-12-21_dark_chocolate_stuffed_dates_cover.jpg",
+  "text": "Healthy holiday candy in 15 minutes: stuffed dates, no oven, mostly fruit\n\nFiber and potassium from the dates, healthy fats and protein from the almond butter and pistachios, no refined sugar.\n\nDark Chocolate Stuffed Dates with Almond Butter and Pistachio\nServes 8 (16 dates). Prep 15 min, cook 2 min (plus 25 min to chill).\n\nIngredients:\n- 16 large Medjool dates (about 13 oz)\n- 1/3 cup natural almond butter (or peanut butter)\n- 16 whole roasted almonds\n- 4 oz dark chocolate (70 percent), chopped\n- 1 tsp coconut oil\n- 3 tbsp shelled pistachios, finely chopped\n- 1/2 tsp orange zest\n- 1/4 tsp flaky sea salt\n\nSteps:\n1. Line a sheet pan with parchment. Slice each date lengthwise along one side, pull out the pit and keep the date in one piece.\n2. Spoon about 1 teaspoon of almond butter into each date and press a roasted almond into the middle. Pinch the date most of the way closed. Freeze 10 minutes so the filling firms up and the chocolate goes on clean.\n3. Melt the chocolate with the coconut oil in a microwave safe bowl in 20 second bursts, stirring between each, 60 to 80 seconds total, until smooth and glossy.\n4. Dip each date halfway into the chocolate, let the extra drip off and set it back on the parchment. Sprinkle the pistachios, orange zest and a few flakes of salt on right away, while the chocolate is wet.\n5. Chill 15 minutes, until the chocolate is set. Keep them covered in the fridge up to 1 week or in the freezer up to 3 months. Two dates make one serving.\n\nTake the free Wholeness Assessment at wholenesscommunitymarketplace.com (link in bio).\n\n#stuffeddates #medjooldates #healthydessert #darkchocolate #nobake #holidaytreats #christmastreats #healthysnacks #norefinedsugar #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "facebook_title": "Healthy holiday candy: dark chocolate stuffed dates, no oven",
+  "isAiGenerated": true,
+  "scheduled_on": "2026-12-07",
+  "audio": "music.py upbeat track plus Piper narration (en-us-lessac-medium, speed 0.87), 40.1 s, -16.4 dB mean",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "post_id": 457303393,
+  "uuid": "-4531982483342078758",
+  "note": "Dec 21 16:00 ET; the day's lifestyle reel is at 10:00, so 16:00 keeps 6 hours clear. The Dec 5 dark chocolate clementines jumped to 123 reach (2 shares) in two days and now lead the 14-day window just ahead of the Nov 27 Thai basil chicken (116), and the queue through Dec 20 is 13 dinners and one dessert, so this run went to the no-bake holiday dessert lane for Christmas week with a different dish (stuffed dates, Middle Eastern inspired).",
+  "theme": "Recipe"
  }
 ]
