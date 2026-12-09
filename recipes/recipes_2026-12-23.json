@@ -1,0 +1,61 @@
+[
+ {
+  "date": "2026-12-23",
+  "slug": "gingerbread_pear_baked_oatmeal",
+  "title": "Overnight Gingerbread Pear Baked Oatmeal",
+  "cuisine": "American (holiday, gingerbread spiced)",
+  "meal": "Breakfast",
+  "servings": "8",
+  "prep": "15 min",
+  "cook": "40 min (plus an overnight rest)",
+  "hook": "Christmas morning breakfast, prepped on Christmas Eve: gingerbread pear baked oatmeal, no white sugar",
+  "benefit": "Fiber from the oats and pears, protein from the eggs and milk, no white sugar",
+  "ingredients": [
+   "2 1/2 cups old-fashioned rolled oats",
+   "1/3 cup chopped pecans, plus 2 tbsp for the top",
+   "1 1/2 tsp baking powder",
+   "1 1/2 tsp ground ginger",
+   "1 1/2 tsp ground cinnamon",
+   "1/4 tsp ground nutmeg",
+   "1/4 tsp ground cloves",
+   "1/2 tsp salt",
+   "3 ripe but firm pears (Bosc or Anjou, about 1 1/2 lb): 2 diced, 1 thinly sliced",
+   "1/3 cup dried cranberries",
+   "2 large eggs",
+   "2 cups milk (2 percent, or unsweetened almond milk)",
+   "1/4 cup pure maple syrup, plus a little to serve",
+   "2 tbsp unsulphured molasses (not blackstrap)",
+   "1 tsp vanilla extract",
+   "1 tbsp melted coconut oil or butter, plus a little for the dish",
+   "Plain Greek yogurt, to serve"
+  ],
+  "key_ingredients": [
+   "2 1/2 cups rolled oats",
+   "3 pears, 1/3 cup cranberries",
+   "2 eggs, 2 cups milk",
+   "1/4 cup maple, 2 tbsp molasses",
+   "Ginger, cinnamon, cloves",
+   "1/3 cup pecans"
+  ],
+  "steps": [
+   "Night before: grease a 9-inch square baking dish. In a large bowl, stir the oats, 1/3 cup pecans, baking powder, ginger, cinnamon, nutmeg, cloves and salt. Fold in the diced pears and cranberries and spread it in the dish.",
+   "Whisk the eggs, milk, maple syrup, molasses, vanilla and melted coconut oil until smooth. Pour it evenly over the oats and press down so every oat is under the liquid.",
+   "Fan the sliced pear over the top and scatter on the last 2 tbsp of pecans. Cover and refrigerate 8 to 24 hours (short on time? bake right away and add 5 minutes).",
+   "Morning: heat the oven to 375F. Uncover and bake 35 to 40 minutes, until golden on top, bubbling at the edges and set in the center (a knife comes out mostly clean). Rest 10 minutes.",
+   "Cut into 8 squares and serve warm with a spoonful of Greek yogurt and a drizzle of maple syrup. Keeps 5 days in the fridge (reheat 45 seconds) or 3 months in the freezer."
+  ],
+  "vo_steps": [
+   "Night before: mix the oats, pecans, baking powder and spices, then fold in the pears and cranberries.",
+   "Whisk the eggs, milk, maple, molasses and vanilla, and pour it over the oats.",
+   "Fan the sliced pear on top, cover, and refrigerate overnight.",
+   "Christmas morning: bake at 375 degrees for 35 to 40 minutes, until set.",
+   "Cut 8 squares and serve warm with Greek yogurt and a little maple."
+  ],
+  "person": "a Korean-American man in his mid 30s with light golden skin, short black hair neatly styled, a lean athletic build, a warm easy smile, wearing a fitted forest green henley with the sleeves pushed up and a tan canvas apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a white ceramic 9-inch square baking dish of golden-brown gingerbread baked oatmeal fresh from the oven, the top fanned with caramelized thin pear slices, toasted chopped pecans and a few ruby dried cranberries, one square cut out and set on a small cream plate with a spoonful of thick Greek yogurt and a thin drizzle of maple syrup, a whole Bosc pear, a cinnamon stick and a small jar of maple syrup beside it on a rustic wooden table, a sprig of evergreen with a small red ribbon and warm blurred Christmas tree lights in the background, bright soft morning window light, warm amber, deep brown and cream colors, shallow depth of field, fresh and appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as he pours a glass measuring jug of milk and egg mixture over a white square baking dish filled with rolled oats, diced pears and dried cranberries on a light wood counter, a bowl of chopped pecans, a Bosc pear and a small jar of molasses beside him, bright modern kitchen with white tile and open wood shelves, a decorated Christmas tree with warm lights blurred in the background, soft natural light, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a warm wooden breakfast table on Christmas morning in a cozy sweater with a decorated Christmas tree and soft golden lights behind him, laughing with his eyes crinkled as he lifts a spoonful of golden baked oatmeal topped with pear slices and Greek yogurt from a cream plate, the white baking dish of baked oatmeal, a jar of maple syrup and a mug of coffee on the table, relaxed and happy, natural hands with five fingers, no text",
+  "hashtags": "#bakedoatmeal #christmasbreakfast #christmasmorning #makeaheadbreakfast #gingerbread #healthybreakfast #breakfastcasserole #holidaybrunch #oatmealrecipes #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
