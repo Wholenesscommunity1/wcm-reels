@@ -1,0 +1,51 @@
+[
+ {
+  "date": "2026-12-24",
+  "slug": "strawberry_santas",
+  "title": "Strawberry Santas with Greek Yogurt Cream",
+  "cuisine": "American (Christmas Eve treat)",
+  "meal": "Dessert",
+  "servings": "8 (16 Santas)",
+  "prep": "20 min",
+  "cook": "none (plus 15 min to chill the cream)",
+  "hook": "Christmas Eve treat in 20 minutes: strawberry Santas, 6 ingredients, no oven, mostly fruit",
+  "benefit": "Mostly fruit: vitamin C and fiber from the strawberries, protein from the Greek yogurt, no oven and no refined sugar",
+  "ingredients": [
+   "16 large strawberries, washed and patted very dry",
+   "4 oz reduced-fat cream cheese (Neufchatel), softened",
+   "1/2 cup plain whole milk Greek yogurt",
+   "1 tbsp honey (or pure maple syrup)",
+   "1/2 tsp vanilla extract",
+   "32 mini dark chocolate chips (about 1 tbsp), for the eyes",
+   "1 tbsp unsweetened shredded coconut, for a snowy plate (optional)"
+  ],
+  "key_ingredients": [
+   "16 large strawberries",
+   "4 oz light cream cheese",
+   "1/2 cup Greek yogurt",
+   "1 tbsp honey",
+   "1/2 tsp vanilla",
+   "Mini chocolate chips for eyes"
+  ],
+  "steps": [
+   "Make the cream: beat the softened cream cheese in a bowl with a hand mixer or a sturdy whisk for 1 minute until smooth. Add the Greek yogurt, honey and vanilla and beat 1 minute more until fluffy. Chill 15 minutes so it pipes cleanly.",
+   "Prep the berries: slice the green top off each strawberry so it stands flat (this is the body), then cut off the top third, the pointed tip, and keep it as the hat. Pat every cut side dry with a paper towel; a dry berry holds the cream.",
+   "Spoon the cream into a piping bag, or a zip-top bag with one corner snipped about 1/4 inch. Pipe a swirl of cream about 1/2 inch tall onto each berry body for the face and beard.",
+   "Set a hat on each swirl and press gently. Pipe a tiny dot of cream on the tip of each hat for the pom-pom, and two small dots down the front of each body for buttons.",
+   "Press two mini chocolate chips into each face for eyes. Chill until serving, up to 4 hours (they are best the same day). Serve on a plate dusted with the coconut snow."
+  ],
+  "vo_steps": [
+   "Beat the cream cheese smooth, then whip in the Greek yogurt, honey and vanilla. Chill it 15 minutes.",
+   "Slice the green top off each berry so it stands, and cut off the pointed tip for the hat.",
+   "Pipe a swirl of cream onto each berry body for the face.",
+   "Set the hat on top, add a tiny dot for the pom-pom and two buttons on the body.",
+   "Press in two mini chocolate chips for eyes, and chill until serving."
+  ],
+  "person": "an Indian-American woman in her early 40s with medium-deep brown skin, long dark hair tied back loosely, a healthy curvy figure, a warm bright smile, wearing a fitted cranberry red sweater with the sleeves pushed up and a cream linen apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a white ceramic platter of strawberry Santas, large bright red strawberries standing upright, each with a fluffy white Greek yogurt cream face piped between the strawberry base and the pointed strawberry tip set on top as a red hat, a tiny dot of white cream on each hat tip, two mini dark chocolate chips as eyes, two small white cream buttons on each strawberry body, about a dozen on the platter, a light dusting of shredded coconut like snow, a sprig of fresh evergreen with a small red ribbon and a few loose strawberries beside the platter on a rustic wooden table, warm blurred Christmas tree lights in the background, bright soft window light, vivid red, white and green colors, shallow depth of field, fresh and appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as she pipes a swirl of white cream from a piping bag onto a large hulled strawberry standing on a white plate, a row of finished strawberry Santas with red strawberry-tip hats and mini chocolate chip eyes on the plate beside her, a bowl of fresh strawberries and a small bowl of Greek yogurt cream on a light wood counter, bright modern kitchen with white tile and open wood shelves, a decorated Christmas tree with warm lights blurred in the background, soft natural light, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a warm wooden table on Christmas Eve with a decorated Christmas tree and soft golden lights behind her, laughing with her eyes crinkled as she holds up one strawberry Santa with a white cream face and a red strawberry hat between her fingers, a white platter of strawberry Santas, a sprig of evergreen and a mug of tea on the table, cozy cranberry red sweater, relaxed and happy, natural hands with five fingers, no text",
+  "hashtags": "#strawberrysantas #christmaseve #christmastreats #healthydessert #nobake #kidfriendly #holidaydessert #easydessert #fruitdessert #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
