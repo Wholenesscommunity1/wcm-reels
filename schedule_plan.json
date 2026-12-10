@@ -3346,5 +3346,30 @@
   "uuid": "1043733044999375725",
   "note": "Dec 23 16:00 ET; the day's lifestyle reel is at 10:00, so 16:00 clears the 2-hour rule. The 14-day window is led by the Dec 5 dark chocolate clementines (127 reach, 3 shares), the Nov 27 Thai basil chicken (116 reach, 3 saves) and the Nov 29 blueberry oatmeal cups (60 reach); the queue through Dec 22 holds 12 dinners and two desserts with no breakfast since Dec 6, so this run went to the make-ahead breakfast lane with a Christmas morning dish prepped on Christmas Eve.",
   "theme": "Recipe"
+ },
+ {
+  "day": 225,
+  "task": "daily recipe reels",
+  "date": "2026-12-24",
+  "hook": "Christmas Eve treat in 20 minutes: strawberry Santas, 6 ingredients, no oven, mostly fruit",
+  "title": "Strawberry Santas with Greek Yogurt Cream",
+  "cuisine": "American (Christmas Eve treat)",
+  "meal": "Dessert",
+  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-24/2026-12-24_strawberry_santas.mp4",
+  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-24/2026-12-24_strawberry_santas_cover.jpg",
+  "text": "Christmas Eve treat in 20 minutes: strawberry Santas, 6 ingredients, no oven, mostly fruit\n\nMostly fruit: vitamin C and fiber from the strawberries, protein from the Greek yogurt, no oven and no refined sugar.\n\nStrawberry Santas with Greek Yogurt Cream\nServes 8 (16 Santas). Prep 20 min, cook none (plus 15 min to chill the cream).\n\nIngredients:\n- 16 large strawberries, washed and patted very dry\n- 4 oz reduced-fat cream cheese (Neufchatel), softened\n- 1/2 cup plain whole milk Greek yogurt\n- 1 tbsp honey (or pure maple syrup)\n- 1/2 tsp vanilla extract\n- 32 mini dark chocolate chips (about 1 tbsp), for the eyes\n- 1 tbsp unsweetened shredded coconut, for a snowy plate (optional)\n\nSteps:\n1. Make the cream: beat the softened cream cheese in a bowl with a hand mixer or a sturdy whisk for 1 minute until smooth. Add the Greek yogurt, honey and vanilla and beat 1 minute more until fluffy. Chill 15 minutes so it pipes cleanly.\n2. Prep the berries: slice the green top off each strawberry so it stands flat (this is the body), then cut off the top third, the pointed tip, and keep it as the hat. Pat every cut side dry with a paper towel; a dry berry holds the cream.\n3. Spoon the cream into a piping bag, or a zip-top bag with one corner snipped about 1/4 inch. Pipe a swirl of cream about 1/2 inch tall onto each berry body for the face and beard.\n4. Set a hat on each swirl and press gently. Pipe a tiny dot of cream on the tip of each hat for the pom-pom, and two small dots down the front of each body for buttons.\n5. Press two mini chocolate chips into each face for eyes. Chill until serving, up to 4 hours (they are best the same day). Serve on a plate dusted with the coconut snow.\n\nJoin the community free at wholenesscommunitymarketplace.com (link in bio).\n\n#strawberrysantas #christmaseve #christmastreats #healthydessert #nobake #kidfriendly #holidaydessert #easydessert #fruitdessert #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "facebook_title": "Strawberry Santas: Christmas Eve treat in 20 minutes, no oven, mostly fruit",
+  "isAiGenerated": true,
+  "scheduled_on": "2026-12-10",
+  "audio": "music.py upbeat track plus Piper narration (en-us-lessac-medium, speed 0.87), 44.8 s, -16.5 dB mean",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "post_id": 461988908,
+  "uuid": "-8478740613788646853",
+  "note": "Dec 24 16:00 ET (Christmas Eve); the day's lifestyle reel is at 10:00, so 16:00 clears the 2-hour rule. The 14-day window is led by the Dec 5 dark chocolate clementines (127 reach, 145 views, 3 shares), the Nov 27 Thai basil chicken (116 reach, 3 saves) and the Nov 29 blueberry oatmeal cups (60 reach); fruit-forward no-bake desserts are the strongest lane (clementines 127, yogurt bark 44, baked apples 42, paletas 38) and Christmas Eve is a treat night, so this run went to that lane with a family-friendly dish.",
+  "theme": "Recipe"
  }
 ]
