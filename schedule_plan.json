@@ -3371,5 +3371,30 @@
   "uuid": "-8478740613788646853",
   "note": "Dec 24 16:00 ET (Christmas Eve); the day's lifestyle reel is at 10:00, so 16:00 clears the 2-hour rule. The 14-day window is led by the Dec 5 dark chocolate clementines (127 reach, 145 views, 3 shares), the Nov 27 Thai basil chicken (116 reach, 3 saves) and the Nov 29 blueberry oatmeal cups (60 reach); fruit-forward no-bake desserts are the strongest lane (clementines 127, yogurt bark 44, baked apples 42, paletas 38) and Christmas Eve is a treat night, so this run went to that lane with a family-friendly dish.",
   "theme": "Recipe"
+ },
+ {
+  "day": 226,
+  "task": "daily recipe reels",
+  "date": "2026-12-25",
+  "hook": "The light dessert Christmas Day actually needs: Moroccan cinnamon oranges, 15 minutes, no oven, almost all fruit",
+  "title": "Moroccan Cinnamon Oranges with Pomegranate and Pistachios",
+  "cuisine": "Moroccan (North African)",
+  "meal": "Dessert",
+  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-25/2026-12-25_moroccan_cinnamon_oranges.mp4",
+  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-25/2026-12-25_moroccan_cinnamon_oranges_cover.jpg",
+  "text": "The light dessert Christmas Day actually needs: Moroccan cinnamon oranges, 15 minutes, no oven, almost all fruit\n\nAlmost all fruit: vitamin C and fiber from the oranges and pomegranate, healthy fats from the pistachios, and just 1 tablespoon of honey.\n\nMoroccan Cinnamon Oranges with Pomegranate and Pistachios\nServes 4. Prep 15 min, cook none (chill up to 2 hours if you like).\n\nIngredients:\n- 4 large navel oranges (or 6 clementines)\n- 1/2 cup pomegranate arils (about half a pomegranate)\n- 2 tbsp shelled pistachios, roughly chopped\n- 1 tbsp honey (or pure maple syrup)\n- 1 tbsp fresh orange juice, squeezed from the trimmed ends\n- 1/2 tsp ground cinnamon, plus a pinch for serving\n- 1 tsp orange blossom water (optional, but very Moroccan)\n- 6 fresh mint leaves, thinly sliced\n- 1/2 cup plain Greek yogurt, for serving (optional)\n\nSteps:\n1. Peel the oranges: cut about 1/2 inch off the top and bottom of each orange so it stands flat. Stand it on a board and slice downward along the curve to cut away the peel and the white pith. Squeeze the trimmed ends into a small bowl; you need about 1 tbsp of juice.\n2. Slice each peeled orange crosswise into rounds about 1/4 inch thick. Fan the rounds out, overlapping, on a large plate or shallow platter.\n3. Stir the honey, orange juice, cinnamon and orange blossom water (if using) together in the small bowl until the honey dissolves. Drizzle the syrup evenly over the orange rounds.\n4. Scatter the pomegranate arils, chopped pistachios and sliced mint over the top, then dust with a pinch more cinnamon.\n5. Serve right away, or cover and chill up to 2 hours so the oranges soak up the syrup. Add a spoonful of Greek yogurt on the side if you like.\n\nTake the free Wholeness Assessment at wholenesscommunitymarketplace.com (link in bio).\n\n#cinnamonoranges #moroccanfood #christmasdessert #healthydessert #nobake #fruitdessert #pomegranate #lightdessert #holidayrecipes #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "facebook_title": "Moroccan cinnamon oranges: light Christmas Day dessert, no oven",
+  "isAiGenerated": true,
+  "scheduled_on": "2026-12-11",
+  "audio": "music.py upbeat track plus Piper narration (en-us-lessac-medium, speed 0.87), 44.9 s, -16.3 dB mean",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "post_id": 463517257,
+  "uuid": "-3601953857082079751",
+  "note": "Dec 25 16:00 ET (Christmas Day); the day's lifestyle reel is at 10:00, so 16:00 clears the 2-hour rule. Best-time data returned all zeros. The 14-day window is led by the Dec 5 dark chocolate clementines (127 reach, 145 views, 3 shares), the Nov 27 Thai basil chicken (116 reach, 3 saves) and the Nov 29 blueberry oatmeal cups (60 reach); fruit-forward no-bake desserts are the strongest lane, Christmas Day evening wants something light after a big meal, and Moroccan is a new cuisine for the queue, so this run went there.",
+  "theme": "Recipe"
  }
 ]
