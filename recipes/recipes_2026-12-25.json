@@ -1,0 +1,53 @@
+[
+ {
+  "date": "2026-12-25",
+  "slug": "moroccan_cinnamon_oranges",
+  "title": "Moroccan Cinnamon Oranges with Pomegranate and Pistachios",
+  "cuisine": "Moroccan (North African)",
+  "meal": "Dessert",
+  "servings": "4",
+  "prep": "15 min",
+  "cook": "none (chill up to 2 hours if you like)",
+  "hook": "The light dessert Christmas Day actually needs: Moroccan cinnamon oranges, 15 minutes, no oven, almost all fruit",
+  "benefit": "Almost all fruit: vitamin C and fiber from the oranges and pomegranate, healthy fats from the pistachios, and just 1 tablespoon of honey",
+  "ingredients": [
+   "4 large navel oranges (or 6 clementines)",
+   "1/2 cup pomegranate arils (about half a pomegranate)",
+   "2 tbsp shelled pistachios, roughly chopped",
+   "1 tbsp honey (or pure maple syrup)",
+   "1 tbsp fresh orange juice, squeezed from the trimmed ends",
+   "1/2 tsp ground cinnamon, plus a pinch for serving",
+   "1 tsp orange blossom water (optional, but very Moroccan)",
+   "6 fresh mint leaves, thinly sliced",
+   "1/2 cup plain Greek yogurt, for serving (optional)"
+  ],
+  "key_ingredients": [
+   "4 large navel oranges",
+   "1/2 cup pomegranate arils",
+   "2 tbsp pistachios",
+   "1 tbsp honey",
+   "1/2 tsp cinnamon",
+   "Fresh mint"
+  ],
+  "steps": [
+   "Peel the oranges: cut about 1/2 inch off the top and bottom of each orange so it stands flat. Stand it on a board and slice downward along the curve to cut away the peel and the white pith. Squeeze the trimmed ends into a small bowl; you need about 1 tbsp of juice.",
+   "Slice each peeled orange crosswise into rounds about 1/4 inch thick. Fan the rounds out, overlapping, on a large plate or shallow platter.",
+   "Stir the honey, orange juice, cinnamon and orange blossom water (if using) together in the small bowl until the honey dissolves. Drizzle the syrup evenly over the orange rounds.",
+   "Scatter the pomegranate arils, chopped pistachios and sliced mint over the top, then dust with a pinch more cinnamon.",
+   "Serve right away, or cover and chill up to 2 hours so the oranges soak up the syrup. Add a spoonful of Greek yogurt on the side if you like."
+  ],
+  "vo_steps": [
+   "Trim the ends off each orange, stand it up, and cut away the peel and pith. Squeeze the ends for juice.",
+   "Slice into rounds and fan them out on a platter.",
+   "Stir the honey, orange juice and cinnamon together and drizzle it over.",
+   "Scatter on the pomegranate, pistachios and mint.",
+   "Serve right away, or chill up to two hours. Greek yogurt on the side is lovely."
+  ],
+  "person": "a Moroccan-American man in his late 50s with warm medium-tan skin, short gray hair and a neatly trimmed salt-and-pepper beard, a lean average build, kind eyes and an easy smile, wearing a fitted forest green henley with the sleeves pushed up and a dark denim apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a round white ceramic platter of Moroccan cinnamon oranges, thin bright orange rounds of peeled navel orange fanned out in overlapping circles, glossy with a thin honey cinnamon syrup, scattered with ruby red pomegranate arils, chopped green pistachios and thin ribbons of fresh mint, a light dusting of ground cinnamon, a small bowl of Greek yogurt and a halved pomegranate beside the platter on a rustic wooden table, a sprig of evergreen and warm blurred Christmas tree lights in the background, bright soft window light, vivid orange, red and green colors, shallow depth of field, fresh and appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as he drizzles honey cinnamon syrup from a small spoon over a platter of fanned-out peeled orange rounds, a small bowl of ruby pomegranate arils, a bowl of chopped pistachios and a few whole navel oranges on a light wood counter beside him, bright modern kitchen with white tile and open wood shelves, a decorated Christmas tree with warm lights blurred in the background, soft natural light, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a warm wooden table on Christmas Day with a decorated Christmas tree and soft golden lights behind him, smiling warmly as he lifts a fork with a slice of orange topped with pomegranate arils and pistachios from a white plate, a platter of Moroccan cinnamon oranges, a small glass of mint tea and a sprig of evergreen on the table, forest green henley, relaxed and happy, natural hands with five fingers, no text",
+  "hashtags": "#cinnamonoranges #moroccanfood #christmasdessert #healthydessert #nobake #fruitdessert #pomegranate #lightdessert #holidayrecipes #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
