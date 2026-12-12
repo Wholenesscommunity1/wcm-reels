@@ -1,0 +1,54 @@
+[
+ {
+  "date": "2026-12-26",
+  "slug": "freezer_smoothie_packs",
+  "title": "5-Day Freezer Smoothie Packs, 5 Flavors",
+  "cuisine": "Global (tropical, Mediterranean green, American)",
+  "meal": "Smoothie",
+  "servings": "5 (one 16 oz smoothie per pack)",
+  "prep": "15 min",
+  "cook": "none (freeze 2 hours, blend 1 min)",
+  "hook": "The day-after-Christmas reset: 5 freezer smoothie packs in 15 minutes, breakfast handled through New Year's",
+  "benefit": "Fruit and greens in every glass, with fiber and omega-3s from the chia and up to 20 grams of protein from the yogurt and milk",
+  "ingredients": [
+   "5 ripe bananas, peeled and halved (1 per pack)",
+   "5 tbsp chia seeds (1 tbsp per pack)",
+   "3 cups baby spinach (1 cup each for the tropical, berry and green packs)",
+   "Tropical pack: 1 cup frozen mango chunks and 1/2 cup frozen pineapple chunks",
+   "Berry pack: 1 1/2 cups frozen mixed berries",
+   "Green pack: 1 ripe pear, cored and chopped, 1/2 cucumber, chopped, and 1 tsp grated fresh ginger",
+   "Peanut butter cocoa pack: 2 tbsp natural peanut butter, 1 tbsp unsweetened cocoa powder and 1/4 cup rolled oats",
+   "Strawberry orange pack: 1 1/2 cups frozen strawberries and 1 orange, peeled and segmented",
+   "To blend each pack: 1 cup milk (dairy, or unsweetened almond or oat) and 1/2 cup plain Greek yogurt",
+   "1 tsp honey per smoothie, optional, if your fruit is tart"
+  ],
+  "key_ingredients": [
+   "Each pack: 1 banana",
+   "1 tbsp chia seeds",
+   "1 cup spinach (3 of the 5)",
+   "1 to 1 1/2 cups fruit",
+   "Morning: 1 cup milk",
+   "1/2 cup Greek yogurt"
+  ],
+  "steps": [
+   "Set out 5 quart-size freezer bags. Label each with its flavor and the words add 1 cup milk and 1/2 cup yogurt, so morning you does not have to think.",
+   "Put 1 halved banana and 1 tbsp chia seeds into every bag.",
+   "Fill the flavors. Tropical: mango, pineapple, 1 cup spinach. Berry: mixed berries, 1 cup spinach. Green: pear, cucumber, ginger, 1 cup spinach. Peanut butter cocoa: peanut butter, cocoa, oats. Strawberry orange: strawberries and orange segments.",
+   "Press the air out, seal, and lay the bags flat in the freezer for at least 2 hours. They keep up to 3 months.",
+   "In the morning, tip one pack into a blender with 1 cup milk and 1/2 cup Greek yogurt. Blend on high 60 to 90 seconds until smooth. Too thick? A splash more milk. Too tart? 1 tsp honey."
+  ],
+  "vo_steps": [
+   "Label five freezer bags: tropical, berry, green, peanut butter cocoa, and strawberry orange.",
+   "Drop a halved banana and a tablespoon of chia seeds into every bag.",
+   "Fill each bag with its fruit. Spinach goes in the tropical, berry and green packs.",
+   "Press out the air, seal, and freeze flat for at least two hours.",
+   "In the morning, blend one pack with a cup of milk and half a cup of Greek yogurt. Done."
+  ],
+  "person": "an Ethiopian-American woman in her mid 20s with deep brown skin, natural black curls tied up in a loose puff, a healthy curvy figure, bright eyes and a wide warm smile, wearing a fitted mustard-yellow ribbed long-sleeve top with the sleeves pushed up and a light denim apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a tall clear glass of thick bright orange mango pineapple smoothie with a paper straw in the foreground on a white marble counter, and behind it five clear quart-size freezer bags lined up in a row, each packed with colorful fruit: orange mango and pineapple with spinach leaves, dark purple mixed berries with spinach, pale green pear and cucumber with spinach, banana with peanut butter and cocoa powder and oats, and red strawberries with orange segments, every bag with a halved banana and a sprinkle of chia seeds visible, a small bowl of Greek yogurt and a glass bottle of milk to one side, soft blurred Christmas tree lights in the background, bright soft window light, vivid orange, red, green and purple colors, shallow depth of field, fresh and appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as she drops frozen mango chunks from a measuring cup into a clear quart-size freezer bag held open on a white marble counter, four more freezer bags beside it already filled with colorful fruit, mixed berries, strawberries, pear slices and banana halves, a small bowl of chia seeds, a bag of baby spinach and whole bananas on the counter, bright modern kitchen with white tile and open wood shelves, a decorated Christmas tree with warm lights blurred in the background, soft natural light, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a sunny breakfast counter the morning after Christmas, laughing softly as she holds a tall glass of thick bright orange mango smoothie with a paper straw, a second glass of deep purple berry smoothie beside it, a blender and a clear freezer bag of fruit in the background, a decorated Christmas tree with soft lights blurred behind her, mustard-yellow ribbed top, relaxed and happy, natural hands with five fingers, no text",
+  "hashtags": "#smoothiepacks #freezersmoothies #mealprep #healthybreakfast #smoothierecipe #breakfastprep #postholidayreset #easybreakfast #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
