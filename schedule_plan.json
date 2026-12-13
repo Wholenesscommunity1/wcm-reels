@@ -3421,5 +3421,30 @@
   "uuid": "-5874576248472449915",
   "note": "Dec 26 16:00 ET (Saturday, the day after Christmas); the day's lifestyle reel (red lentil soup) is at 10:00, so 16:00 clears the 2-hour rule. Best-time data returned all zeros. The 14-day window (Nov 28 to Dec 12) is led by the Dec 5 dark chocolate clementines (127 reach, 145 views, 3 shares), the Nov 29 blueberry oatmeal cups (60 reach, 2 saves) and the Dec 1 frozen yogurt bark (44 reach); fruit-forward no-bake treats and make-ahead breakfasts are the two strongest lanes, the queue already holds desserts on Dec 24 and 25, and no smoothie has run since Nov 19, so this run went to a fruit-forward make-ahead breakfast with a post-holiday reset angle.",
   "theme": "Recipe"
+ },
+ {
+  "day": 228,
+  "task": "daily recipe reels",
+  "date": "2026-12-27",
+  "hook": "The between-holidays snack that is mostly fruit: Indian fruit chaat, 15 minutes, no oven",
+  "title": "Indian Winter Fruit Chaat (Spiced Fruit Salad)",
+  "cuisine": "Indian",
+  "meal": "Snack",
+  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-27/2026-12-27_indian_fruit_chaat.mp4",
+  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-27/2026-12-27_indian_fruit_chaat_cover.jpg",
+  "text": "The between-holidays snack that is mostly fruit: Indian fruit chaat, 15 minutes, no oven\n\nFiber and vitamin C from six kinds of fruit, a little protein and healthy fats from the peanuts, and just 1 tbsp of honey for four servings.\n\nIndian Winter Fruit Chaat (Spiced Fruit Salad)\nServes 4. Prep 15 min, cook none (10 min to rest).\n\nIngredients:\n- 2 crisp apples (Honeycrisp or Fuji), cored and cut into 3/4-inch chunks\n- 1 ripe but firm pear, cored and chopped\n- 2 oranges (or 4 clementines), peeled and cut into bite-size pieces\n- 1 cup red seedless grapes, halved\n- 1 cup pomegranate seeds (arils)\n- 1 ripe banana, sliced (added at the end)\n- 1/4 cup roasted unsalted peanuts, roughly chopped\n- 1/4 cup fresh mint leaves, torn\n- Dressing: 2 tbsp fresh lime juice (about 1 lime)\n- 1 tbsp honey\n- 1 1/2 tsp chaat masala (Indian grocers and online)\n- 1/2 tsp ground cumin, toasted in a dry pan 30 seconds if you have time\n- 1/4 tsp Kashmiri chili powder or a pinch of cayenne, optional\n- 1/4 tsp black salt (kala namak) or fine sea salt\n\nSteps:\n1. Whisk the lime juice, honey, chaat masala, cumin, chili powder and salt in a large bowl until the honey dissolves.\n2. Chop the apples, pear, oranges and grapes, adding each to the bowl as you go and tossing so the apple and pear stay bright.\n3. Add the pomegranate seeds and toss gently. Let the bowl sit 10 minutes at room temperature so the spices soak into the fruit.\n4. Right before serving, fold in the banana. Taste: a squeeze more lime if it needs brightness, a pinch more chaat masala if you like it tangier.\n5. Spoon into 4 small bowls or glasses and top with the peanuts and mint. Keeps 1 day covered in the fridge; add the banana and peanuts fresh.\n\nTake the free Wholeness Assessment at wholenesscommunitymarketplace.com (link in bio).\n\n#fruitchaat #indianfood #fruitsalad #healthysnack #nobake #chaatmasala #pomegranate #winterfruit #easysnacks #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "facebook_title": "Indian fruit chaat: the between-holidays snack that is mostly fruit, 15 minutes, no oven",
+  "isAiGenerated": true,
+  "scheduled_on": "2026-12-13",
+  "audio": "music.py upbeat track plus Piper narration (en-us-lessac-medium, speed 0.87), 44.2 s, -16.5 dB mean",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "post_id": 465961633,
+  "uuid": "-50885189435832270",
+  "note": "Dec 27 16:00 ET (Sunday between the holidays); the day's lifestyle reel (resolution questions) is at 12:00, so 16:00 clears the 2-hour rule. Best-time data returned all zeros. The 14-day window (Nov 29 to Dec 13) is led by the Dec 5 dark chocolate clementines (127 reach, 145 views, 1 save, 3 shares), the Nov 29 blueberry oatmeal cups (60 reach, 62 views, 2 saves) and the Dec 1 frozen yogurt bark (44 reach, 53 views); fruit-forward no-bake treats remain the strongest lane and the queue already holds desserts Dec 21, 24 and 25 and breakfasts Dec 23 and 26, so this run went to a fruit-forward no-bake snack in a cuisine not yet used for that lane (Indian), the first Snack meal type since Nov 23.",
+  "theme": "Recipe"
  }
 ]
