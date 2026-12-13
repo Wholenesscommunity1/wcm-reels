@@ -1,0 +1,58 @@
+[
+ {
+  "date": "2026-12-27",
+  "slug": "indian_fruit_chaat",
+  "title": "Indian Winter Fruit Chaat (Spiced Fruit Salad)",
+  "cuisine": "Indian",
+  "meal": "Snack",
+  "servings": "4",
+  "prep": "15 min",
+  "cook": "none (10 min to rest)",
+  "hook": "The between-holidays snack that is mostly fruit: Indian fruit chaat, 15 minutes, no oven",
+  "benefit": "Fiber and vitamin C from six kinds of fruit, a little protein and healthy fats from the peanuts, and just 1 tbsp of honey for four servings",
+  "ingredients": [
+   "2 crisp apples (Honeycrisp or Fuji), cored and cut into 3/4-inch chunks",
+   "1 ripe but firm pear, cored and chopped",
+   "2 oranges (or 4 clementines), peeled and cut into bite-size pieces",
+   "1 cup red seedless grapes, halved",
+   "1 cup pomegranate seeds (arils)",
+   "1 ripe banana, sliced (added at the end)",
+   "1/4 cup roasted unsalted peanuts, roughly chopped",
+   "1/4 cup fresh mint leaves, torn",
+   "Dressing: 2 tbsp fresh lime juice (about 1 lime)",
+   "1 tbsp honey",
+   "1 1/2 tsp chaat masala (Indian grocers and online)",
+   "1/2 tsp ground cumin, toasted in a dry pan 30 seconds if you have time",
+   "1/4 tsp Kashmiri chili powder or a pinch of cayenne, optional",
+   "1/4 tsp black salt (kala namak) or fine sea salt"
+  ],
+  "key_ingredients": [
+   "2 apples + 1 pear",
+   "2 oranges + 1 cup grapes",
+   "1 cup pomegranate seeds",
+   "1 banana + 1/4 cup peanuts",
+   "1 1/2 tsp chaat masala",
+   "2 tbsp lime + 1 tbsp honey"
+  ],
+  "steps": [
+   "Whisk the lime juice, honey, chaat masala, cumin, chili powder and salt in a large bowl until the honey dissolves.",
+   "Chop the apples, pear, oranges and grapes, adding each to the bowl as you go and tossing so the apple and pear stay bright.",
+   "Add the pomegranate seeds and toss gently. Let the bowl sit 10 minutes at room temperature so the spices soak into the fruit.",
+   "Right before serving, fold in the banana. Taste: a squeeze more lime if it needs brightness, a pinch more chaat masala if you like it tangier.",
+   "Spoon into 4 small bowls or glasses and top with the peanuts and mint. Keeps 1 day covered in the fridge; add the banana and peanuts fresh."
+  ],
+  "vo_steps": [
+   "Whisk lime juice, honey, chaat masala, cumin and a pinch of salt in a big bowl.",
+   "Chop the apples, pear, oranges and grapes right into the bowl and toss.",
+   "Add the pomegranate seeds, toss gently, and let it sit ten minutes.",
+   "Right before serving, fold in the banana and taste for lime.",
+   "Spoon into small bowls, top with peanuts and mint. Done."
+  ],
+  "person": "an Indian-American woman in her early 40s with warm medium-brown skin, long dark hair in a loose low braid over one shoulder, a healthy curvy figure, bright eyes and an easy wide smile, wearing a fitted emerald-green v-neck sweater with the sleeves pushed up and a white linen apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a wide shallow brass bowl heaped with Indian fruit chaat on a white marble counter, glossy chunks of red-skinned apple, pale pear, bright orange segments, halved red grapes and ruby pomegranate seeds, banana slices tucked in, scattered chopped roasted peanuts and torn fresh mint leaves on top, a light dusting of reddish chaat masala and a visible glisten of lime honey dressing, two small clay cups of the same fruit chaat beside it, a halved lime and a tiny bowl of spice in the corner, soft blurred string lights in the background, bright soft window light, vivid red, orange, green and ruby colors, shallow depth of field, fresh and appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as she tosses a big glass bowl of chopped apples, pears, orange segments, red grapes and pomegranate seeds with two wooden spoons on a white marble counter, a small bowl of lime honey dressing with a whisk, a halved lime, a little dish of reddish chaat masala, a bunch of fresh mint and whole pomegranate and oranges on the counter, bright modern kitchen with white tile and open wood shelves, soft natural window light, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a sunny kitchen table on a relaxed winter Sunday, laughing softly as she lifts a spoonful of colorful fruit chaat from a small clay cup, a brass bowl of the fruit chaat with pomegranate seeds, apple, orange and grapes in the foreground, a glass of water with lime, emerald-green sweater, soft blurred string lights behind her, relaxed and happy, natural hands with five fingers, no text",
+  "hashtags": "#fruitchaat #indianfood #fruitsalad #healthysnack #nobake #chaatmasala #pomegranate #winterfruit #easysnacks #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
