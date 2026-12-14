@@ -1,0 +1,63 @@
+[
+ {
+  "date": "2026-12-28",
+  "slug": "thai_mango_peanut_crunch_jars",
+  "title": "Thai Mango Peanut Crunch Salad Jars",
+  "cuisine": "Thai",
+  "meal": "Lunch",
+  "servings": "4",
+  "prep": "20 min",
+  "cook": "15 min",
+  "hook": "The week between the holidays, handled: Thai mango peanut crunch jars, 4 lunches, no reheating",
+  "benefit": "Plant protein and fiber from the edamame, quinoa and peanuts, plus vitamin C from the mango and red pepper",
+  "ingredients": [
+   "3/4 cup quinoa, rinsed (makes about 2 1/4 cups cooked)",
+   "1 1/2 cups water and a pinch of salt (for the quinoa)",
+   "2 cups frozen shelled edamame",
+   "Dressing: 1/4 cup natural peanut butter",
+   "3 tbsp fresh lime juice (about 2 limes)",
+   "1 1/2 tbsp low-sodium soy sauce",
+   "1 tbsp honey or maple syrup",
+   "1 tsp grated fresh ginger",
+   "1 clove garlic, grated",
+   "1 tsp sriracha, optional",
+   "3 to 4 tbsp warm water, to thin",
+   "3 cups thinly sliced red cabbage (about 1/4 small head)",
+   "1 1/2 cups shredded carrots",
+   "1 red bell pepper, thinly sliced",
+   "1 ripe mango, diced (about 1 1/2 cups)",
+   "1/2 English cucumber, diced",
+   "1/2 cup chopped fresh cilantro and mint",
+   "1/4 cup roasted unsalted peanuts, chopped",
+   "2 scallions, sliced"
+  ],
+  "key_ingredients": [
+   "3/4 cup quinoa + 2 cups edamame",
+   "1 mango + 1 red bell pepper",
+   "3 cups red cabbage + 1 1/2 cups carrots",
+   "1/4 cup peanut butter + 3 tbsp lime",
+   "1 1/2 tbsp soy sauce + 1 tbsp honey",
+   "1/4 cup peanuts + cilantro and mint"
+  ],
+  "steps": [
+   "Bring the quinoa, water and salt to a boil in a small pot. Cover, turn the heat to low and simmer 15 minutes. Rest 5 minutes off the heat, fluff with a fork and spread on a plate to cool.",
+   "Boil the edamame in salted water for 3 to 4 minutes (or microwave as the bag says). Drain and rinse under cold water.",
+   "Whisk the peanut butter, lime juice, soy sauce, honey, ginger, garlic and sriracha in a small bowl. Add warm water 1 tablespoon at a time until it pours like heavy cream.",
+   "Layer 4 wide-mouth quart jars: 3 tablespoons of dressing on the bottom, then the carrots and bell pepper, then the edamame and quinoa, then the cabbage, cucumber and mango. Finish with the herbs, peanuts and scallions on top.",
+   "Lid on; they keep 4 days in the fridge. To eat, shake the jar hard or tip it into a bowl and toss. A fresh squeeze of lime on top wakes it up."
+  ],
+  "vo_steps": [
+   "Simmer the quinoa fifteen minutes, then spread it out to cool.",
+   "Boil the edamame three minutes, drain, and rinse it cold.",
+   "Whisk peanut butter, lime, soy sauce, honey, ginger and garlic. Thin it with warm water.",
+   "Layer the jars: dressing, carrots and pepper, edamame and quinoa, then cabbage, cucumber and mango. Herbs and peanuts on top.",
+   "Lid on. They keep four days. Shake and eat. Done."
+  ],
+  "person": "a Thai-American man in his early 30s with warm light-tan skin, short black hair, a slim athletic build, a friendly open smile and bright eyes, wearing a fitted navy henley with the sleeves pushed up and a gray-and-white striped apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: four clear wide-mouth glass mason jars of layered Thai mango peanut crunch salad standing on a light wood counter, each jar showing distinct bright layers from the bottom up: creamy golden peanut dressing, orange shredded carrot and red bell pepper strips, bright green edamame and fluffy quinoa, deep purple shredded red cabbage, pale green cucumber and glossy golden mango cubes, topped with chopped roasted peanuts, torn cilantro and mint leaves and sliced scallions, one jar in front tipped into a white bowl and tossed so the colorful salad spills out, halved limes and a small bowl of peanut dressing beside it, bright soft window light, vivid purple, orange, green and gold colors, shallow depth of field, fresh and appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as he spoons creamy peanut lime dressing into a clear wide-mouth mason jar on a light wood counter, three more jars beside it partly layered with shredded carrots, red bell pepper, green edamame, quinoa and purple cabbage, a cutting board with a diced golden mango, a halved lime, a bunch of cilantro and a small bowl of chopped peanuts, bright modern kitchen with white walls and a potted herb on the windowsill, soft natural window light, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a bright kitchen table on a relaxed weekday, laughing softly as he lifts a forkful of colorful Thai mango peanut salad from a white bowl, an opened mason jar of the layered salad with purple cabbage, orange carrots, green edamame and golden mango in the foreground, a glass of water with lime, navy henley with the sleeves pushed up, soft blurred green plants behind him, relaxed and happy, natural hands with five fingers, no text",
+  "hashtags": "#mealprep #saladjars #masonjarsalad #thaifood #peanutsauce #healthylunch #lunchprep #plantprotein #mango #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
