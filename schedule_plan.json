@@ -3471,5 +3471,30 @@
   "uuid": "-3855671810258810159",
   "note": "Dec 28 16:00 ET (Monday between the holidays); the day's lifestyle reel (December checklist) is at 10:00, so 16:00 clears the 2-hour rule. Best-time data returned all zeros. The 14-day window (Nov 30 to Dec 14) is led by the Dec 5 dark chocolate clementines (127 reach, 145 views, 1 save, 3 shares), the Dec 1 frozen yogurt bark (44 reach, 53 views) and the Dec 1 Moroccan couscous lunch jars (37 reach, 42 views), then the Nov 30 roasted chickpeas (33, 2 saves) and mango chia pudding (32). Fruit-forward no-bake treats and make-ahead jars are the two strongest lanes and the queue already holds desserts Dec 21, 24 and 25, breakfasts Dec 23 and 26 and a fruit snack Dec 27, so this run went to a make-ahead Lunch (first since Dec 13) that borrows both: layered jars like the couscous jars, with mango as the fruit, in a cuisine not yet used for lunch (Thai).",
   "theme": "Recipe"
+ },
+ {
+  "day": "230",
+  "task": "daily recipe reels",
+  "date": "2026-12-29",
+  "hook": "New Year's Eve dessert, made 2 days early: lemon raspberry cheesecake jars, no oven",
+  "title": "No-Bake Lemon Raspberry Cheesecake Jars",
+  "cuisine": "Italian inspired (ricotta)",
+  "meal": "Dessert",
+  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-29/2026-12-29_lemon_raspberry_cheesecake_jars.mp4",
+  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-29/2026-12-29_lemon_raspberry_cheesecake_jars_cover.jpg",
+  "text": "New Year's Eve dessert, made 2 days early: lemon raspberry cheesecake jars, no oven\n\nProtein from the ricotta and Greek yogurt, fiber from the raspberries and chia, far less sugar than cheesecake.\n\nNo-Bake Lemon Raspberry Cheesecake Jars\nServes 6. Prep 20 min, cook none (chill 2 hours).\n\nIngredients:\n- 2 1/2 cups raspberries, fresh or frozen and thawed, divided\n- 1 tbsp chia seeds\n- 2 tsp honey (for the raspberry layer)\n- 6 whole-grain graham cracker sheets, crushed (about 3/4 cup)\n- 1/4 cup finely chopped toasted almonds\n- 1 tbsp melted butter or coconut oil\n- 1/4 tsp ground cinnamon\n- 1 cup part-skim ricotta\n- 1 cup plain 2% Greek yogurt\n- 3 tbsp honey (for the filling)\n- 1 tsp vanilla extract\n- Zest of 1 lemon plus 1 tbsp fresh lemon juice\n- Pinch of salt\n\nSteps:\n1. Mash 1 1/2 cups of the raspberries with a fork in a bowl. Stir in the chia seeds and 2 tsp honey and let it sit 10 minutes to thicken while you make the rest.\n2. Stir the crushed graham crackers, almonds, melted butter and cinnamon in a small bowl until it looks like damp sand.\n3. Blend the ricotta, Greek yogurt, 3 tbsp honey, vanilla, lemon zest, lemon juice and salt in a blender or with a hand mixer for about 1 minute, until completely smooth and fluffy.\n4. Layer 6 small jars or glasses (8 oz): 2 tbsp crumb base pressed down, 1/3 cup lemon filling, then 2 tbsp of the raspberry chia layer. Top with the remaining 1 cup whole raspberries.\n5. Lids on and chill at least 2 hours, or up to 3 days. Finish with a little extra lemon zest right before serving.\n\nJoin the community free at wholenesscommunitymarketplace.com (link in bio).\n\n#nobakedessert #cheesecakejars #raspberry #greekyogurt #ricotta #healthydessert #newyearseve #makeahead #highprotein #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "facebook_title": "No-bake lemon raspberry cheesecake jars: a New Year's Eve dessert you make 2 days early",
+  "isAiGenerated": true,
+  "scheduled_on": "2026-12-15",
+  "audio": "music.py upbeat track plus Piper narration (en-us-lessac-medium, speed 0.87), 43.2 s, -16.5 dB mean",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "post_id": 468982840,
+  "uuid": "3466838312220247612",
+  "note": "Dec 29 15:00 ET (Tuesday between the holidays); the day's lifestyle reel (sheet pan fajitas) is at 18:00, so 15:00 keeps a 3-hour gap. Best-time data returned all zeros. The 14-day window (Dec 1 to Dec 15) is led by the Dec 5 dark chocolate clementines (127 reach, 145 views, 3 shares), the Dec 13 mostly-fruit holiday dessert (114 reach, 128 views) and the Dec 1 Greek yogurt bark (44 reach, 53 views), then the Dec 12 lomo saltado (41) and the Dec 1 couscous jars (37). Fruit-forward no-bake desserts and Greek yogurt treats are the clearest lane and make-ahead jars second, so this run went to a New Year's Eve make-ahead dessert that borrows both: no-bake lemon raspberry cheesecake jars (ricotta and Greek yogurt), a dessert format and cuisine not yet used in the queue.",
+  "theme": "Recipe"
  }
 ]
