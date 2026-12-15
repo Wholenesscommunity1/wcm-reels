@@ -1,0 +1,57 @@
+[
+ {
+  "date": "2026-12-29",
+  "slug": "lemon_raspberry_cheesecake_jars",
+  "title": "No-Bake Lemon Raspberry Cheesecake Jars",
+  "cuisine": "Italian inspired (ricotta)",
+  "meal": "Dessert",
+  "servings": "6",
+  "prep": "20 min",
+  "cook": "none (chill 2 hours)",
+  "hook": "New Year's Eve dessert, made 2 days early: lemon raspberry cheesecake jars, no oven",
+  "benefit": "Protein from the ricotta and Greek yogurt, fiber from the raspberries and chia, far less sugar than cheesecake",
+  "ingredients": [
+   "2 1/2 cups raspberries, fresh or frozen and thawed, divided",
+   "1 tbsp chia seeds",
+   "2 tsp honey (for the raspberry layer)",
+   "6 whole-grain graham cracker sheets, crushed (about 3/4 cup)",
+   "1/4 cup finely chopped toasted almonds",
+   "1 tbsp melted butter or coconut oil",
+   "1/4 tsp ground cinnamon",
+   "1 cup part-skim ricotta",
+   "1 cup plain 2% Greek yogurt",
+   "3 tbsp honey (for the filling)",
+   "1 tsp vanilla extract",
+   "Zest of 1 lemon plus 1 tbsp fresh lemon juice",
+   "Pinch of salt"
+  ],
+  "key_ingredients": [
+   "2 1/2 cups raspberries + 1 tbsp chia",
+   "1 cup ricotta + 1 cup Greek yogurt",
+   "3 tbsp honey + 1 tsp vanilla",
+   "1 lemon, zest and juice",
+   "6 graham sheets + 1/4 cup almonds",
+   "1 tbsp butter + 1/4 tsp cinnamon"
+  ],
+  "steps": [
+   "Mash 1 1/2 cups of the raspberries with a fork in a bowl. Stir in the chia seeds and 2 tsp honey and let it sit 10 minutes to thicken while you make the rest.",
+   "Stir the crushed graham crackers, almonds, melted butter and cinnamon in a small bowl until it looks like damp sand.",
+   "Blend the ricotta, Greek yogurt, 3 tbsp honey, vanilla, lemon zest, lemon juice and salt in a blender or with a hand mixer for about 1 minute, until completely smooth and fluffy.",
+   "Layer 6 small jars or glasses (8 oz): 2 tbsp crumb base pressed down, 1/3 cup lemon filling, then 2 tbsp of the raspberry chia layer. Top with the remaining 1 cup whole raspberries.",
+   "Lids on and chill at least 2 hours, or up to 3 days. Finish with a little extra lemon zest right before serving."
+  ],
+  "vo_steps": [
+   "Mash the raspberries. Stir in the chia and honey, and let it thicken.",
+   "Mix the graham crumbs, almonds, melted butter and cinnamon.",
+   "Blend the ricotta, yogurt, honey, vanilla and lemon until smooth and fluffy.",
+   "Layer the jars: crumbs, lemon cream, then raspberry. Whole berries on top.",
+   "Chill two hours, or up to three days. Zest, and serve."
+  ],
+  "person": "a mixed-race Italian and Jamaican American woman in her late 40s with warm caramel skin, dark curly hair pinned up loosely, a healthy curvy build, a warm confident smile and bright eyes, wearing a fitted cream knit sweater with the sleeves pushed up and a terracotta linen apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: six small clear glass jars of no-bake lemon raspberry cheesecake on a marble counter, each jar showing three distinct layers from the bottom up: a golden graham cracker and almond crumb base, a thick creamy pale-yellow lemon ricotta filling, and a deep red raspberry chia layer, topped with a heap of fresh whole raspberries and curls of lemon zest, one jar in front with a spoon lifting out a creamy bite, halved lemons, a small bowl of raspberries and a sprig of mint beside the jars, a few gold New Year's Eve party sparkles and a champagne flute of sparkling water with raspberries softly blurred in the background, bright soft window light, vivid red, cream and gold colors, shallow depth of field, fresh and appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as she spoons a bright red mashed raspberry chia layer into a small clear glass jar on a marble counter, four more jars beside it already showing a golden graham crumb base and a creamy pale-yellow lemon ricotta filling, a blender of smooth lemon ricotta cream, a bowl of fresh raspberries, a zested lemon and a small dish of chopped almonds nearby, bright modern kitchen with white cabinets and a potted herb on the windowsill, soft natural window light, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a festively set table on New Year's Eve with a few gold candles and a small string of warm lights, laughing softly as she lifts a spoonful of layered lemon raspberry cheesecake from a small glass jar, the jar in the foreground showing golden crumb, creamy lemon filling and a red raspberry layer topped with whole raspberries, a flute of sparkling water with raspberries beside it, cream knit sweater with the sleeves pushed up, soft blurred warm background, relaxed and happy, natural hands with five fingers, no text",
+  "hashtags": "#nobakedessert #cheesecakejars #raspberry #greekyogurt #ricotta #healthydessert #newyearseve #makeahead #highprotein #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
