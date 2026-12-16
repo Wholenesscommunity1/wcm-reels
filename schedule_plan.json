@@ -3496,5 +3496,30 @@
   "uuid": "3466838312220247612",
   "note": "Dec 29 15:00 ET (Tuesday between the holidays); the day's lifestyle reel (sheet pan fajitas) is at 18:00, so 15:00 keeps a 3-hour gap. Best-time data returned all zeros. The 14-day window (Dec 1 to Dec 15) is led by the Dec 5 dark chocolate clementines (127 reach, 145 views, 3 shares), the Dec 13 mostly-fruit holiday dessert (114 reach, 128 views) and the Dec 1 Greek yogurt bark (44 reach, 53 views), then the Dec 12 lomo saltado (41) and the Dec 1 couscous jars (37). Fruit-forward no-bake desserts and Greek yogurt treats are the clearest lane and make-ahead jars second, so this run went to a New Year's Eve make-ahead dessert that borrows both: no-bake lemon raspberry cheesecake jars (ricotta and Greek yogurt), a dessert format and cuisine not yet used in the queue.",
   "theme": "Recipe"
+ },
+ {
+  "day": 231,
+  "task": "daily recipe reels",
+  "date": "2026-12-30",
+  "hook": "The New Year's Day luck dinner, lightened up: one-pot Hoppin' John with collards, 6 bowls",
+  "title": "Lighter One-Pot Hoppin' John with Collard Greens",
+  "cuisine": "Southern soul food, made lighter",
+  "meal": "Dinner",
+  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-30/2026-12-30_one_pot_hoppin_john.mp4",
+  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-30/2026-12-30_one_pot_hoppin_john_cover.jpg",
+  "text": "The New Year's Day luck dinner, lightened up: one-pot Hoppin' John with collards, 6 bowls\n\nHigh in fiber and plant protein from the black-eyed peas and brown rice, with a full serving of greens in every bowl.\n\nLighter One-Pot Hoppin' John with Collard Greens\nServes 6. Prep 15 min, cook 50 min.\n\nIngredients:\n- 1 tbsp olive oil\n- 6 oz smoked turkey sausage, sliced into coins\n- 1 medium yellow onion, diced\n- 1 green bell pepper, diced\n- 2 celery stalks, diced\n- 3 garlic cloves, minced\n- 1 tsp smoked paprika\n- 1 tsp dried thyme\n- 1/2 tsp cayenne pepper (use 1/4 tsp for mild)\n- 1 cup long-grain brown rice, rinsed\n- 2 1/2 cups low-sodium chicken or vegetable broth\n- 1 bay leaf\n- 2 cans (15 oz each) black-eyed peas, drained and rinsed\n- 4 cups chopped collard greens, tough stems removed (about 1 small bunch)\n- 1 tbsp apple cider vinegar\n- 1/2 tsp salt and black pepper to taste\n- 3 green onions, sliced, and hot sauce to serve\n\nSteps:\n1. Heat the olive oil in a large pot or Dutch oven over medium heat. Add the turkey sausage and cook 4 to 5 minutes, stirring now and then, until browned at the edges.\n2. Add the onion, bell pepper and celery and cook 5 minutes, until softened. Stir in the garlic, smoked paprika, thyme and cayenne and cook 1 minute, until fragrant.\n3. Add the rinsed brown rice, broth and bay leaf and bring to a boil. Cover, turn the heat to low and simmer 35 minutes, until the rice is nearly tender.\n4. Stir in the black-eyed peas and collard greens, cover and cook 10 minutes more, until the greens are tender and the liquid is absorbed. Take the pot off the heat and let it sit, covered, 5 minutes.\n5. Discard the bay leaf, stir in the vinegar, salt and pepper, and fluff with a fork. Serve topped with green onions and a few dashes of hot sauce. Keeps 4 days in the fridge or 3 months frozen.\n\nTake the free Wholeness Assessment at wholenesscommunitymarketplace.com (link in bio).\n\n#hoppinjohn #blackeyedpeas #newyearsday #collardgreens #onepotmeal #soulfood #highfiber #healthydinner #mealprep #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "facebook_title": "Lighter one-pot Hoppin' John with collard greens: the New Year's Day luck dinner, 6 bowls",
+  "isAiGenerated": true,
+  "scheduled_on": "2026-12-16",
+  "audio": "music.py upbeat track plus Piper narration (en-us-lessac-medium, speed 0.87), 42.5 s, -16.7 dB mean",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "post_id": 470687911,
+  "uuid": "-162260830255953920",
+  "note": "Dec 30 16:00 ET (Wednesday, the day before New Year's Eve); the day's lifestyle reel (living room workout) is at 10:00, a 6-hour gap. Best-time data returned all zeros. The 14-day window (Dec 2 to Dec 16) is led by the Dec 5 dark chocolate clementines (127 reach, 145 views, 3 shares), the Dec 13 cinnamon pecan baked apples (117 reach, 132 views) and this task's Dec 14 jollof rice (50 reach, 75 views), then the Dec 12 lomo saltado (42) and the Dec 13 racing-mind reel (34, 3 shares). Fruit desserts lead and one-pot dinners in a cuisine new to the account are second, and the queue already holds desserts Dec 21, 24, 25 and 29, so this run went to a one-pot dinner timed to New Year's Day: Hoppin' John, Southern soul food made lighter (turkey sausage, brown rice, collards), a cuisine last used Nov 20. First createScheduledPost stored the caption file reference literally instead of the text, so the post was updated with the caption inline (old id 470687311, same uuid).",
+  "theme": "Recipe"
  }
 ]
