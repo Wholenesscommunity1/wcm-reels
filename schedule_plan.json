@@ -3521,5 +3521,30 @@
   "uuid": "-162260830255953920",
   "note": "Dec 30 16:00 ET (Wednesday, the day before New Year's Eve); the day's lifestyle reel (living room workout) is at 10:00, a 6-hour gap. Best-time data returned all zeros. The 14-day window (Dec 2 to Dec 16) is led by the Dec 5 dark chocolate clementines (127 reach, 145 views, 3 shares), the Dec 13 cinnamon pecan baked apples (117 reach, 132 views) and this task's Dec 14 jollof rice (50 reach, 75 views), then the Dec 12 lomo saltado (42) and the Dec 13 racing-mind reel (34, 3 shares). Fruit desserts lead and one-pot dinners in a cuisine new to the account are second, and the queue already holds desserts Dec 21, 24, 25 and 29, so this run went to a one-pot dinner timed to New Year's Day: Hoppin' John, Southern soul food made lighter (turkey sausage, brown rice, collards), a cuisine last used Nov 20. First createScheduledPost stored the caption file reference literally instead of the text, so the post was updated with the caption inline (old id 470687311, same uuid).",
   "theme": "Recipe"
+ },
+ {
+  "day": 232,
+  "task": "daily recipe reels",
+  "date": "2026-12-31",
+  "theme": "Recipe",
+  "hook": "The New Year's Eve treat that's mostly fruit: frozen Greek yogurt bark with 12 lucky grapes, 15 minutes, no oven",
+  "title": "New Year's Eve Frozen Greek Yogurt Bark with 12 Lucky Grapes",
+  "cuisine": "Greek inspired (with the Spanish 12 lucky grapes tradition)",
+  "meal": "Dessert",
+  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-31/2026-12-31_lucky_grapes_yogurt_bark.mp4",
+  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2026-12-31/2026-12-31_lucky_grapes_yogurt_bark_cover.jpg",
+  "text": "The New Year's Eve treat that's mostly fruit: frozen Greek yogurt bark with 12 lucky grapes, 15 minutes, no oven\n\nHigh in protein and calcium from the Greek yogurt, with the sweetness coming mostly from fruit and a little honey.\n\nNew Year's Eve Frozen Greek Yogurt Bark with 12 Lucky Grapes\nServes 6 (12 pieces). Prep 15 min, cook 0 min (freeze 3 to 4 hours).\n\nIngredients:\n- 2 cups plain Greek yogurt (whole milk or 2 percent)\n- 2 tbsp honey, plus 1 tsp more for drizzling\n- 1 tsp vanilla extract\n- 1 tsp finely grated lemon zest\n- 24 red seedless grapes, halved (about 1 cup)\n- 1/2 cup pomegranate arils\n- 1 kiwi, peeled and thinly sliced\n- 1/4 cup shelled pistachios, roughly chopped\n- 1 oz dark chocolate (70 percent), melted\n- 1/8 tsp flaky sea salt\n\nSteps:\n1. Line a rimmed baking sheet with parchment paper. In a medium bowl, stir together the Greek yogurt, 2 tbsp honey, vanilla and lemon zest until smooth.\n2. Spread the yogurt onto the parchment in an even layer about 1/4 inch thick, roughly a 9 by 12 inch rectangle. Smooth the top with the back of a spoon.\n3. Press the grape halves in cut side down, then scatter the pomegranate arils, kiwi slices and pistachios over the top, pressing lightly so they stick.\n4. Drizzle the melted dark chocolate and the extra 1 tsp honey over the bark and finish with the flaky salt. Freeze flat and uncovered 3 to 4 hours, until completely firm.\n5. Lift the parchment onto a cutting board and break or cut into 12 pieces, one for each stroke of midnight. Serve straight from the freezer; it softens in about 10 minutes. Keeps 1 month in an airtight container in the freezer.\n\nTake the free Wholeness Assessment at wholenesscommunitymarketplace.com (link in bio).\n\n#newyearseve #frozenyogurtbark #luckygrapes #12grapes #healthydessert #greekyogurt #highprotein #nobake #fruitdessert #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "facebook_title": "New Year's Eve Frozen Greek Yogurt Bark with 12 Lucky Grapes",
+  "isAiGenerated": true,
+  "scheduled_on": "2026-12-17",
+  "audio": "music.py upbeat track plus Piper narration (en-us-lessac-medium, speed 0.87), 43.1 s, -16.5 dB mean",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "post_id": 472369618,
+  "uuid": "4485279305675853646",
+  "note": "Dec 31 16:00 ET (Thursday, New Year's Eve); the day's lifestyle reel (NYE sleep) is at 10:00, a 6-hour gap. Best-time data returned all zeros. The 14-day window (Dec 3 to Dec 17) was led by fruit-forward desserts (dark chocolate clementines 128 reach, cinnamon pecan baked apples 117), so NYE got a mostly-fruit frozen Greek yogurt bark tied to the Spanish 12 lucky grapes midnight tradition. Every other day Dec 18 to Dec 30 already held a live recipe reel from this task."
  }
 ]
