@@ -1,0 +1,54 @@
+[
+ {
+  "date": "2026-12-31",
+  "slug": "lucky_grapes_yogurt_bark",
+  "title": "New Year's Eve Frozen Greek Yogurt Bark with 12 Lucky Grapes",
+  "cuisine": "Greek inspired (with the Spanish 12 lucky grapes tradition)",
+  "meal": "Dessert",
+  "servings": "6 (12 pieces)",
+  "prep": "15 min",
+  "cook": "0 min (freeze 3 to 4 hours)",
+  "hook": "The New Year's Eve treat that's mostly fruit: frozen Greek yogurt bark with 12 lucky grapes, 15 minutes, no oven",
+  "benefit": "High in protein and calcium from the Greek yogurt, with the sweetness coming mostly from fruit and a little honey",
+  "ingredients": [
+   "2 cups plain Greek yogurt (whole milk or 2 percent)",
+   "2 tbsp honey, plus 1 tsp more for drizzling",
+   "1 tsp vanilla extract",
+   "1 tsp finely grated lemon zest",
+   "24 red seedless grapes, halved (about 1 cup)",
+   "1/2 cup pomegranate arils",
+   "1 kiwi, peeled and thinly sliced",
+   "1/4 cup shelled pistachios, roughly chopped",
+   "1 oz dark chocolate (70 percent), melted",
+   "1/8 tsp flaky sea salt"
+  ],
+  "key_ingredients": [
+   "2 cups plain Greek yogurt",
+   "2 tbsp honey + 1 tsp vanilla",
+   "24 red grapes, halved",
+   "1/2 cup pomegranate + 1 kiwi",
+   "1/4 cup pistachios",
+   "1 oz dark chocolate, melted"
+  ],
+  "steps": [
+   "Line a rimmed baking sheet with parchment paper. In a medium bowl, stir together the Greek yogurt, 2 tbsp honey, vanilla and lemon zest until smooth.",
+   "Spread the yogurt onto the parchment in an even layer about 1/4 inch thick, roughly a 9 by 12 inch rectangle. Smooth the top with the back of a spoon.",
+   "Press the grape halves in cut side down, then scatter the pomegranate arils, kiwi slices and pistachios over the top, pressing lightly so they stick.",
+   "Drizzle the melted dark chocolate and the extra 1 tsp honey over the bark and finish with the flaky salt. Freeze flat and uncovered 3 to 4 hours, until completely firm.",
+   "Lift the parchment onto a cutting board and break or cut into 12 pieces, one for each stroke of midnight. Serve straight from the freezer; it softens in about 10 minutes. Keeps 1 month in an airtight container in the freezer."
+  ],
+  "vo_steps": [
+   "Stir the Greek yogurt with honey, vanilla and lemon zest.",
+   "Spread it a quarter inch thick on a parchment lined sheet pan.",
+   "Press in the grape halves, then pomegranate, kiwi and pistachios.",
+   "Drizzle the dark chocolate and a little honey. Flaky salt. Freeze three to four hours.",
+   "Break into twelve pieces, one for every stroke of midnight. Serve straight from the freezer."
+  ],
+  "person": "a Greek-American woman in her mid 30s with fair olive skin, long dark wavy hair worn loose over one shoulder, a healthy curvy figure, warm brown eyes and a bright easy smile, wearing a fitted black long-sleeve top with subtle sparkle, small gold hoop earrings and a striped linen apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a slab of frozen Greek yogurt bark broken into rough pieces on white parchment paper over a dark slate board, the creamy white yogurt studded with halved red grapes cut side up, glossy ruby pomegranate arils, bright green kiwi slices and chopped green pistachios, thin zigzag drizzles of dark chocolate and honey, a few flakes of sea salt, a small bowl of extra pomegranate arils and a bunch of red grapes beside it, two champagne flutes of sparkling water with a gold rim and a few scattered gold New Year's Eve confetti stars at the edge of the frame, bright soft window light, vivid red, green, white and gold colors, shallow depth of field, frosty and fresh, appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as she presses halved red grapes into a layer of creamy white Greek yogurt spread on a parchment lined sheet pan on a white marble kitchen counter, small bowls of pomegranate arils, sliced kiwi and chopped pistachios beside the pan, a bunch of red grapes, a jar of honey and a tub of Greek yogurt on the counter, a bright modern kitchen with white cabinets and a few gold New Year's Eve balloons softly blurred in the background, soft natural window light, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, standing at a festively set kitchen island decorated with gold and white New Year's Eve balloons and a small string of warm lights, laughing softly as she holds up a piece of frozen Greek yogurt bark topped with red grape halves, pomegranate arils, kiwi and pistachios with a dark chocolate drizzle, a platter of more bark pieces and a champagne flute of sparkling water with lemon in the foreground, fitted black sparkle top and gold hoop earrings, soft blurred warm background, relaxed and happy, natural hands with five fingers, no text",
+  "hashtags": "#newyearseve #frozenyogurtbark #luckygrapes #12grapes #healthydessert #greekyogurt #highprotein #nobake #fruitdessert #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
