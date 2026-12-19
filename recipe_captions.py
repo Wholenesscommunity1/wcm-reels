@@ -28,7 +28,7 @@ def caption(r, cta):
         return "\n".join(lines)
     text = body(r["steps"])
     if len(text) > 2200:
-        text = body(r.get("vo_steps") or r["steps"])   # shorter steps, every ingredient and amount stays
+        text = body(r.get("short_steps") or r.get("vo_steps") or r["steps"])   # shorter steps, every ingredient and amount stays
     assert len(text) <= 2200, (r["slug"], len(text))
     return text
 

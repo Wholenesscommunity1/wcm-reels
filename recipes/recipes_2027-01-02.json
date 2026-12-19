@@ -56,7 +56,14 @@
   "hero_prompt": "Photorealistic food photography, vertical composition: a bright, colorful Hawaiian huli huli chicken bowl in a wide white ceramic bowl, sliced caramelized chicken thigh with glossy charred sticky-sweet edges fanned over fluffy brown rice, a mound of shredded purple cabbage, roasted red bell pepper pieces and red onion wedges, chunks of golden roasted pineapple and a bright pineapple salsa with cilantro and diced red onion on top, scattered sliced green onions and toasted sesame seeds, a lime wedge on the rim, a second bowl and a small pitcher of dark glossy sauce blurred behind it, set on a light wooden table with a folded linen napkin, bright soft natural daylight, vivid yellow, red, purple and green tones, shallow depth of field, fresh and appetizing, no text, no people",
   "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as she brushes glossy dark sauce onto roasted chicken thighs, red bell pepper pieces, red onion wedges and golden pineapple chunks on a foil-lined sheet pan in a bright modern kitchen, a small saucepan of sauce, a bowl of pineapple salsa with cilantro, a halved lime and a bowl of shredded purple cabbage on the white counter beside her, soft natural window light, candid, sharp focus, natural hands with five fingers, no text",
   "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a sunny kitchen table and laughing as she lifts a forkful of sliced huli huli chicken and brown rice from a colorful bowl piled with purple cabbage, roasted peppers, pineapple salsa and green onions, a second bowl, a glass of sparkling water with lime and a small potted plant softly blurred in the background, fitted coral linen top, relaxed and happy, natural hands with five fingers, no text",
-  "hashtags": "#hulihulichicken #hawaiianfood #sheetpandinner #chickenbowls #betterthantakeout #healthydinner #mealprep #highprotein #pineapplesalsa #wholepersonwellness #wholenesscommunity #healthyrecipes",
-  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+  "hashtags": "#hulihulichicken #hawaiianfood #sheetpandinner #chickenbowls #betterthantakeout #healthydinner #mealprep #highprotein #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "short_steps": [
+   "Whisk the reserved pineapple juice, soy sauce, ketchup, honey, rice vinegar, ginger, garlic and sesame oil. Marinate the chicken in 1/2 cup of it, 15 minutes (up to 8 hours). Keep the rest.",
+   "Heat the oven to 425F (220C). On a lined sheet pan, toss the pepper, onion wedges and half the pineapple with the oil; lay the chicken beside them (marinade discarded). Roast 18 to 20 minutes, to 165F (74C).",
+   "Meanwhile simmer the remaining sauce 5 to 6 minutes until glossy. Dice the rest of the pineapple and toss with the diced onion, jalapeno, cilantro, lime juice and a pinch of salt.",
+   "Brush the chicken with 2 tbsp of the reduced sauce and broil 2 to 3 minutes until the edges char. Rest 5 minutes, then slice.",
+   "Bowls: 3/4 cup rice, cabbage, roasted veg and pineapple, chicken and salsa. Drizzle the rest of the sauce; top with green onions, sesame seeds and lime."
+  ]
  }
 ]
