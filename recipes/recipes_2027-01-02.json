@@ -1,0 +1,62 @@
+[
+ {
+  "date": "2027-01-02",
+  "slug": "huli_huli_chicken_bowls",
+  "title": "Sheet Pan Hawaiian Huli Huli Chicken Bowls with Pineapple Salsa",
+  "cuisine": "Hawaiian (Hawaii local style)",
+  "meal": "Dinner",
+  "servings": "4",
+  "prep": "15 min (plus 15 min marinating)",
+  "cook": "25 min",
+  "hook": "Better than takeout: Hawaiian huli huli chicken bowls, one pan, 30 minutes",
+  "benefit": "High in lean protein and fiber, with vitamin C from pineapple and peppers",
+  "ingredients": [
+   "1 1/2 lb boneless, skinless chicken thighs, trimmed",
+   "1 can (20 oz) pineapple chunks in 100 percent juice, drained, 1/2 cup juice reserved",
+   "1/4 cup low-sodium soy sauce",
+   "2 tbsp ketchup",
+   "1 tbsp honey",
+   "1 tbsp rice vinegar",
+   "1 tbsp grated fresh ginger",
+   "3 garlic cloves, minced",
+   "1 tsp toasted sesame oil",
+   "1 red bell pepper, cut into 1-inch pieces",
+   "1 small red onion, cut into thick wedges, 2 tbsp finely diced and set aside for the salsa",
+   "1 tbsp avocado or olive oil",
+   "1 jalapeno, seeded and minced (optional)",
+   "1/4 cup chopped fresh cilantro",
+   "2 tbsp lime juice (about 1 lime), plus wedges to serve",
+   "3 cups cooked brown rice (from 1 cup dry)",
+   "2 cups shredded purple cabbage",
+   "2 green onions, thinly sliced, and 1 tbsp toasted sesame seeds"
+  ],
+  "key_ingredients": [
+   "1 1/2 lb chicken thighs",
+   "20 oz can pineapple + juice",
+   "1/4 cup soy + 2 tbsp ketchup",
+   "1 tbsp honey, ginger, vinegar",
+   "1 red pepper + 1 red onion",
+   "3 cups brown rice + cabbage"
+  ],
+  "steps": [
+   "Whisk the sauce: in a bowl, whisk together the 1/2 cup reserved pineapple juice, soy sauce, ketchup, honey, rice vinegar, ginger, garlic and sesame oil. Pour 1/2 cup of it over the chicken in a bowl or zip bag, turn to coat and let it marinate 15 minutes on the counter (or up to 8 hours in the fridge). Keep the rest of the sauce for later.",
+   "Heat the oven to 425F (220C) and line a large sheet pan with foil or parchment. Toss the bell pepper, onion wedges and half the pineapple chunks with the oil and spread them on one side of the pan. Lift the chicken out of the marinade (discard that marinade) and lay it on the other side in a single layer. Roast 18 to 20 minutes, until the chicken reaches 165F (74C).",
+   "While it roasts, simmer the reserved sauce in a small saucepan over medium heat for 5 to 6 minutes, until glossy and reduced by about a third. Make the salsa: dice the remaining pineapple chunks and toss with the 2 tbsp diced red onion, jalapeno, cilantro, lime juice and a pinch of salt.",
+   "Switch the oven to broil. Brush the chicken with 2 tbsp of the reduced sauce and broil 2 to 3 minutes, until the edges caramelize and char a little. Rest 5 minutes, then slice.",
+   "Build the bowls: 3/4 cup brown rice, a handful of cabbage, the roasted peppers, onion and pineapple, the sliced chicken and a big spoonful of salsa. Drizzle with the rest of the sauce and finish with green onions, sesame seeds and a lime wedge."
+  ],
+  "vo_steps": [
+   "Whisk the pineapple juice, soy, ketchup, honey, ginger and garlic. Marinate the chicken in half of it, 15 minutes.",
+   "Roast the chicken, peppers, onion and pineapple on one pan at 425 degrees, 18 to 20 minutes.",
+   "Simmer the rest of the sauce. Toss the other pineapple with onion, cilantro and lime.",
+   "Brush with sauce, broil 2 to 3 minutes until charred. Rest and slice.",
+   "Pile rice, cabbage, veg, chicken and salsa into bowls. Drizzle and top with green onions."
+  ],
+  "person": "a Native Hawaiian woman in her late 20s with warm medium-brown skin, long dark wavy hair tied back loosely, a healthy curvy figure, bright brown eyes and a wide easy smile, wearing a fitted coral linen short-sleeve top and a navy canvas apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a bright, colorful Hawaiian huli huli chicken bowl in a wide white ceramic bowl, sliced caramelized chicken thigh with glossy charred sticky-sweet edges fanned over fluffy brown rice, a mound of shredded purple cabbage, roasted red bell pepper pieces and red onion wedges, chunks of golden roasted pineapple and a bright pineapple salsa with cilantro and diced red onion on top, scattered sliced green onions and toasted sesame seeds, a lime wedge on the rim, a second bowl and a small pitcher of dark glossy sauce blurred behind it, set on a light wooden table with a folded linen napkin, bright soft natural daylight, vivid yellow, red, purple and green tones, shallow depth of field, fresh and appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as she brushes glossy dark sauce onto roasted chicken thighs, red bell pepper pieces, red onion wedges and golden pineapple chunks on a foil-lined sheet pan in a bright modern kitchen, a small saucepan of sauce, a bowl of pineapple salsa with cilantro, a halved lime and a bowl of shredded purple cabbage on the white counter beside her, soft natural window light, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a sunny kitchen table and laughing as she lifts a forkful of sliced huli huli chicken and brown rice from a colorful bowl piled with purple cabbage, roasted peppers, pineapple salsa and green onions, a second bowl, a glass of sparkling water with lime and a small potted plant softly blurred in the background, fitted coral linen top, relaxed and happy, natural hands with five fingers, no text",
+  "hashtags": "#hulihulichicken #hawaiianfood #sheetpandinner #chickenbowls #betterthantakeout #healthydinner #mealprep #highprotein #pineapplesalsa #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
