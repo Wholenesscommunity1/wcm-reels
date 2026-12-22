@@ -1,0 +1,69 @@
+[
+ {
+  "date": "2027-01-05",
+  "slug": "shrimp_nasi_goreng",
+  "title": "Lighter Indonesian Shrimp Fried Rice (Nasi Goreng) with a Fried Egg",
+  "cuisine": "Indonesian (nasi goreng, takeout style made lighter)",
+  "meal": "Dinner",
+  "servings": "4",
+  "prep": "15 min",
+  "cook": "15 min",
+  "hook": "Better than takeout: shrimp fried rice, one wok, 20 minutes, dinner for 4",
+  "benefit": "High in lean protein from shrimp and eggs, with whole grain rice, extra vegetables and far less oil than takeout",
+  "ingredients": [
+   "1 lb large shrimp, peeled and deveined, tails off",
+   "4 cups cooked and cooled brown rice (from about 1 1/3 cups dry, day-old is best)",
+   "4 large eggs",
+   "2 tbsp plus 1 tsp avocado or other neutral oil, divided",
+   "3 shallots (or 1 small red onion), thinly sliced",
+   "4 garlic cloves, minced",
+   "1 red chili, thinly sliced (or 1 tsp sambal oelek or sriracha)",
+   "2 cups finely shredded green cabbage",
+   "1 cup frozen peas and carrots",
+   "3 tbsp low-sodium soy sauce",
+   "1 1/2 tbsp honey or brown sugar (or swap both for 3 tbsp kecap manis)",
+   "1 tbsp fish sauce (optional)",
+   "1/2 tsp ground white pepper",
+   "1/2 tsp salt, divided",
+   "4 green onions, thinly sliced",
+   "1 cucumber, sliced, and 1 cup cherry tomatoes, halved, for serving",
+   "1 lime, cut into wedges"
+  ],
+  "key_ingredients": [
+   "1 lb shrimp + 4 eggs",
+   "4 cups cooked brown rice",
+   "3 shallots + 4 garlic + 1 chili",
+   "2 cups shredded cabbage",
+   "1 cup peas and carrots",
+   "3 tbsp soy + 1 1/2 tbsp honey",
+   "Cucumber, tomato + 1 lime"
+  ],
+  "steps": [
+   "Stir the soy sauce, honey, fish sauce (if using) and white pepper together in a small bowl. Pat the shrimp dry and season with 1/4 tsp of the salt. Break up any clumps in the cold rice with your fingers.",
+   "Heat 1 tbsp of the oil in a large wok or 12-inch skillet over high heat until shimmering. Add the shrimp in a single layer and cook 1 to 2 minutes per side, until pink and just opaque. Move them to a plate.",
+   "Add 1 tbsp oil, the shallots, garlic and chili to the wok and stir-fry 1 to 2 minutes until soft and fragrant. Add the cabbage, peas and carrots and the remaining 1/4 tsp salt and stir-fry 2 minutes.",
+   "Add the rice and pour the sauce over it. Stir-fry 3 to 4 minutes, pressing the rice against the hot pan and letting it sit 30 seconds at a time so it toasts a little. Return the shrimp, add the green onions and toss 1 minute. Taste and add a splash more soy if you like.",
+   "Scoop the rice into 4 bowls. Wipe the wok, add the remaining 1 tsp oil over medium heat and fry the eggs 2 to 3 minutes, until the whites are set and the edges are crisp but the yolks are still soft. Top each bowl with an egg, cucumber, tomatoes and a lime wedge. The rice keeps 3 days in the fridge; fry the eggs fresh."
+  ],
+  "short_steps": [
+   "Mix the soy sauce, honey, fish sauce and white pepper. Pat the shrimp dry and season with 1/4 tsp salt. Break up the cold rice.",
+   "Heat 1 tbsp oil in a wok over high heat. Cook the shrimp 1 to 2 minutes per side until pink; move to a plate.",
+   "Add 1 tbsp oil, shallots, garlic and chili; stir-fry 1 to 2 minutes. Add cabbage, peas and carrots and 1/4 tsp salt; stir-fry 2 minutes.",
+   "Add the rice and sauce. Stir-fry 3 to 4 minutes, letting it sit 30 seconds at a time to toast. Return the shrimp, add green onions, toss 1 minute.",
+   "Divide into 4 bowls. Wipe the wok, add 1 tsp oil and fry the eggs 2 to 3 minutes until the whites set. Top each bowl with an egg, cucumber, tomatoes and lime. Rice keeps 3 days; fry eggs fresh."
+  ],
+  "vo_steps": [
+   "Mix soy sauce, honey, fish sauce and white pepper. Pat the shrimp dry.",
+   "Sear the shrimp in a hot wok until pink, then set them aside.",
+   "Stir-fry shallots, garlic and chili, then the cabbage, peas and carrots.",
+   "Add the rice and the sauce. Let it toast, then toss the shrimp and green onions back in.",
+   "Fry an egg for each bowl and top with cucumber, tomato and lime. Dinner is done."
+  ],
+  "person": "an Indonesian-American man in his early 40s with warm medium-tan skin, short black hair, a neatly trimmed beard, a fit athletic build with broad shoulders, bright eyes and an easy confident smile, wearing a fitted charcoal henley with the sleeves pushed up and a navy canvas apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a wide bowl of Indonesian nasi goreng, golden-brown toasted fried rice studded with plump pink seared shrimp, bright green peas, orange carrot, shredded cabbage and sliced green onion, topped with a sunny-side-up fried egg with crisp lacy edges and a soft yolk, sliced cucumber, halved cherry tomatoes and a lime wedge tucked at the side, a few red chili slices scattered on top, a dark wok softly blurred in the background, bright soft natural daylight, vivid golden, pink, green and red tones, shallow depth of field, fresh and appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as he tosses golden fried rice with pink shrimp and green vegetables in a large dark wok over a flame in a bright modern kitchen, a little steam rising, a bowl of sliced shallots, garlic and red chili, a small bowl of dark soy sauce, a halved lime and a cucumber on the white counter beside him, soft natural window light, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a sunny kitchen table and laughing as he lifts a forkful of golden shrimp fried rice from a wide bowl topped with a sunny-side-up fried egg, sliced cucumber and cherry tomatoes, a glass of iced water with lime softly blurred in the background, fitted charcoal henley, relaxed and happy, natural hands with five fingers, no text",
+  "hashtags": "#nasigoreng #friedrice #betterthantakeout #shrimprecipes #20minutemeals #healthydinner #highprotein #indonesianfood #easydinner #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
