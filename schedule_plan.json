@@ -3646,5 +3646,37 @@
   "post_id": 478016375,
   "uuid": "8081974751112545078",
   "note": "Jan 4 16:00 ET (Monday, first Monday of the year); the day's lifestyle reel (getting up in the dark) is at 10:00, a 6-hour gap; Jan 5 holds an 18:00 post. Best-time data returned all zeros. The 14-day window (Dec 7 to Dec 21) was led by the Dec 13 cinnamon pecan baked apples (117 reach), the Dec 14 jollof rice with chicken (51) and the Dec 17 better-than-takeout teriyaki bowls (44 reach, 2 saves, 2 shares), then lomo saltado 43 and butter chicken 27. Every day Dec 21 to Jan 3 already held a live recipe reel from this task, so Jan 4 was the only open day; it took the better-than-takeout one-pot chicken dinner lane in a cuisine not used for a dinner in 30 days (Mexican, last dinner Nov 28 paletas/Dec 3 mousse were desserts): chicken tinga tacos with lime cabbage slaw."
+ },
+ {
+  "day": 237,
+  "task": "daily recipe reels",
+  "date": "2027-01-05",
+  "theme": "Recipe",
+  "hook": "Better than takeout: shrimp fried rice, one wok, 20 minutes, dinner for 4",
+  "title": "Lighter Indonesian Shrimp Fried Rice (Nasi Goreng) with a Fried Egg",
+  "cuisine": "Indonesian (nasi goreng, takeout style made lighter)",
+  "meal": "Dinner",
+  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2027-01-05/2027-01-05_shrimp_nasi_goreng.mp4",
+  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2027-01-05/2027-01-05_shrimp_nasi_goreng_cover.jpg",
+  "text": "Better than takeout: shrimp fried rice, one wok, 20 minutes, dinner for 4\n\nHigh in lean protein from shrimp and eggs, with whole grain rice, extra vegetables and far less oil than takeout.\n\nLighter Indonesian Shrimp Fried Rice (Nasi Goreng) with a Fried Egg\nServes 4. Prep 15 min, cook 15 min.\n\nIngredients:\n- 1 lb large shrimp, peeled and deveined, tails off\n- 4 cups cooked and cooled brown rice (from about 1 1/3 cups dry, day-old is best)\n- 4 large eggs\n- 2 tbsp plus 1 tsp avocado or other neutral oil, divided\n- 3 shallots (or 1 small red onion), thinly sliced\n- 4 garlic cloves, minced\n- 1 red chili, thinly sliced (or 1 tsp sambal oelek or sriracha)\n- 2 cups finely shredded green cabbage\n- 1 cup frozen peas and carrots\n- 3 tbsp low-sodium soy sauce\n- 1 1/2 tbsp honey or brown sugar (or swap both for 3 tbsp kecap manis)\n- 1 tbsp fish sauce (optional)\n- 1/2 tsp ground white pepper\n- 1/2 tsp salt, divided\n- 4 green onions, thinly sliced\n- 1 cucumber, sliced, and 1 cup cherry tomatoes, halved, for serving\n- 1 lime, cut into wedges\n\nSteps:\n1. Mix the soy sauce, honey, fish sauce and white pepper. Pat the shrimp dry and season with 1/4 tsp salt. Break up the cold rice.\n2. Heat 1 tbsp oil in a wok over high heat. Cook the shrimp 1 to 2 minutes per side until pink; move to a plate.\n3. Add 1 tbsp oil, shallots, garlic and chili; stir-fry 1 to 2 minutes. Add cabbage, peas and carrots and 1/4 tsp salt; stir-fry 2 minutes.\n4. Add the rice and sauce. Stir-fry 3 to 4 minutes, letting it sit 30 seconds at a time to toast. Return the shrimp, add green onions, toss 1 minute.\n5. Divide into 4 bowls. Wipe the wok, add 1 tsp oil and fry the eggs 2 to 3 minutes until the whites set. Top each bowl with an egg, cucumber, tomatoes and lime. Rice keeps 3 days; fry eggs fresh.\n\nTake the free Wholeness Assessment at wholenesscommunitymarketplace.com (link in bio).\n\n#nasigoreng #friedrice #betterthantakeout #shrimprecipes #20minutemeals #healthydinner #highprotein #indonesianfood #easydinner #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "facebook_title": "Better than takeout: lighter Indonesian shrimp fried rice",
+  "isAiGenerated": true,
+  "scheduled_on": "2026-12-22",
+  "audio": "music.py upbeat track plus Piper narration (en-us-lessac-medium, speed 0.87), 44.7 s, -16.6 dB mean",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "person": "an Indonesian-American man in his early 40s with warm medium-tan skin, short black hair, a neatly trimmed beard, a fit athletic build with broad shoulders, bright eyes and an easy confident smile, wearing a fitted charcoal henley with the sleeves pushed up and a navy canvas apron",
+  "time_et": "15:00",
+  "time_note": "15:00 rather than 16:00 because the lifestyle task already holds an 18:00 post on Jan 5 (2-hour minimum gap)",
+  "metricool": {
+   "post_id": 479927497,
+   "uuid": "-1150438816283668768",
+   "publicationDate": "2027-01-05T15:00:00 America/New_York",
+   "autoPublish": true,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7313210&openWithPostUuid=-1150438816283668768"
+  }
  }
 ]
