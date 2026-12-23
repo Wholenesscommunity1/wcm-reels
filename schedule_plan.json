@@ -3678,5 +3678,37 @@
    "autoPublish": true,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7313210&openWithPostUuid=-1150438816283668768"
   }
+ },
+ {
+  "day": 238,
+  "task": "daily recipe reels",
+  "date": "2027-01-06",
+  "theme": "Recipe",
+  "hook": "The January dessert that's mostly fruit: Swedish blueberry crumble, one skillet, 10 minutes of prep",
+  "title": "Lighter Swedish Blueberry Oat Crumble (Blabarspaj) with Vanilla Yogurt",
+  "cuisine": "Swedish (blabarspaj, the classic oat crumble pie, made lighter)",
+  "meal": "Dessert",
+  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2027-01-06/2027-01-06_swedish_blueberry_crumble.mp4",
+  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2027-01-06/2027-01-06_swedish_blueberry_crumble_cover.jpg",
+  "text": "The January dessert that's mostly fruit: Swedish blueberry crumble, one skillet, 10 minutes of prep\n\nMostly fruit, with whole grain oats, Greek yogurt protein and no refined sugar.\n\nLighter Swedish Blueberry Oat Crumble (Blabarspaj) with Vanilla Yogurt\nServes 6. Prep 10 min, cook 35 min.\n\nIngredients:\n- 5 cups frozen blueberries (about 24 oz), straight from the freezer, or fresh\n- 1 tbsp cornstarch\n- 4 tbsp pure maple syrup, divided\n- 1 tbsp lemon juice plus 1 tsp lemon zest\n- 1/2 tsp ground cardamom\n- 1 1/4 cups rolled oats\n- 1/2 cup whole wheat flour (or almond flour)\n- 1/3 cup sliced or chopped almonds\n- 1 tsp ground cinnamon\n- 1/4 tsp fine salt\n- 4 tbsp butter or coconut oil, melted\n- 1 cup plain Greek yogurt (2 percent or whole)\n- 1 tsp vanilla extract\n- 1 tbsp honey\n\nSteps:\n1. Heat the oven to 375 F (190 C). In a 10-inch ovenproof skillet or an 8x8-inch baking dish, toss the frozen blueberries with the cornstarch, 1 tbsp of the maple syrup, the lemon juice, lemon zest and cardamom. Spread them in an even layer.\n2. In a bowl, stir together the oats, flour, almonds, cinnamon and salt. Pour in the melted butter and the remaining 3 tbsp maple syrup and mix with a fork until the oats are coated and clump together.\n3. Scatter the crumble over the berries, leaving a few small gaps so the steam can escape. Bake 30 to 35 minutes, until the berries bubble at the edges and the top is deep golden. Fresh berries are done closer to 25 minutes.\n4. While it bakes, stir the Greek yogurt, vanilla and honey together in a small bowl and keep it in the fridge. When the crumble comes out, let it rest 10 minutes so the juices thicken.\n5. Spoon the warm crumble into 6 bowls and top each with a big spoonful of the vanilla yogurt. Leftovers keep 4 days covered in the fridge: warm a bowl 30 seconds in the microwave, or eat it cold for breakfast.\n\nTake the free Wholeness Assessment at wholenesscommunitymarketplace.com (link in bio).\n\n#blueberrycrumble #mostlyfruit #healthydessert #swedishfood #blabarspaj #oatcrumble #norefinedsugar #januaryreset #easydessert #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "facebook_title": "Swedish blueberry crumble, mostly fruit, one skillet",
+  "isAiGenerated": true,
+  "scheduled_on": "2026-12-23",
+  "audio": "music.py upbeat track plus Piper narration (en-us-lessac-medium, speed 0.87), 44.5 s, -16.6 dB mean",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "person": "a Swedish-American woman in her early 60s with fair skin, chin-length silver-blonde hair tucked behind one ear, a healthy curvy figure, bright blue eyes and a warm relaxed smile, wearing a fitted cream cable-knit sweater with the sleeves pushed up and a navy linen apron",
+  "time_et": "16:00",
+  "time_note": "16:00 default; the lifestyle task holds a 10:00 post on Jan 6, so the gap is 6 hours",
+  "metricool": {
+   "post_id": 481872647,
+   "uuid": "2812905189409768232",
+   "publicationDate": "2027-01-06T16:00:00 America/New_York",
+   "autoPublish": true,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7313210&openWithPostUuid=2812905189409768232"
+  }
  }
 ]
