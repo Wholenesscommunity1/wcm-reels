@@ -3710,5 +3710,37 @@
    "autoPublish": true,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7313210&openWithPostUuid=2812905189409768232"
   }
+ },
+ {
+  "day": 239,
+  "task": "daily recipe reels",
+  "date": "2027-01-07",
+  "theme": "Recipe",
+  "hook": "Greek takeout at home: chicken souvlaki bowls, one sheet pan, 30 minutes, 4 dinners",
+  "title": "Sheet Pan Greek Chicken Souvlaki Bowls with Tzatziki",
+  "cuisine": "Greek (souvlaki, takeout style made lighter)",
+  "meal": "Dinner",
+  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2027-01-07/2027-01-07_greek_chicken_souvlaki_bowls.mp4",
+  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2027-01-07/2027-01-07_greek_chicken_souvlaki_bowls_cover.jpg",
+  "text": "Greek takeout at home: chicken souvlaki bowls, one sheet pan, 30 minutes, 4 dinners\n\nHigh in lean protein and fiber, with a Greek yogurt sauce instead of a heavy one.\n\nSheet Pan Greek Chicken Souvlaki Bowls with Tzatziki\nServes 4. Prep 15 min, cook 20 min.\n\nIngredients:\n- 1 1/2 lb boneless skinless chicken breast (or thighs), cut into 1 1/2-inch pieces\n- 3 tbsp olive oil, divided\n- 3 tbsp lemon juice (about 1 lemon) plus 1 tsp lemon zest\n- 4 cloves garlic, minced, divided\n- 2 tsp dried oregano\n- 1 tsp paprika (sweet or smoked)\n- 1 tsp kosher salt plus 1/2 tsp black pepper\n- 1 red bell pepper, cut into 1-inch chunks\n- 1 red onion, cut into thick wedges\n- 1 pint cherry tomatoes\n- 1 cup uncooked quinoa (or brown rice), rinsed\n- 1 cup plain Greek yogurt (2 percent or whole)\n- 1/2 English cucumber, grated and squeezed dry\n- 1 tbsp chopped fresh dill (or 1 tsp dried)\n- 1/2 cup crumbled feta\n- 1/4 cup pitted kalamata olives, halved (optional)\n- 4 whole wheat pitas, warmed (optional)\n\nSteps:\n1. Heat the oven to 425 F (220 C) and line a sheet pan. Toss the chicken with 2 tbsp olive oil, the lemon juice and zest, 3 garlic cloves, oregano, paprika, salt and pepper. Rest 10 minutes (or marinate up to 8 hours).\n2. Simmer 1 cup rinsed quinoa in 2 cups salted water, covered, 15 minutes. Rest 5 minutes and fluff.\n3. Spread the chicken on half the pan, the pepper, onion and tomatoes on the other half; drizzle the vegetables with the last 1 tbsp oil. Roast 18 to 20 minutes to 165 F (74 C); broil 2 minutes for char.\n4. Stir the yogurt with the squeezed cucumber, the last garlic clove, dill, a squeeze of lemon and a pinch of salt.\n5. Build 4 bowls: quinoa, chicken and vegetables, tzatziki, feta and olives, warm pita on the side. Keeps 4 days; pack the tzatziki separately.\n\nTake the free Wholeness Assessment at wholenesscommunitymarketplace.com (link in bio).\n\n#chickensouvlaki #greekfood #souvlakibowls #sheetpandinner #mealprep #betterthantakeout #highprotein #tzatziki #easydinner #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "facebook_title": "Greek chicken souvlaki bowls, one sheet pan, 30 minutes",
+  "isAiGenerated": true,
+  "scheduled_on": "2026-12-24",
+  "audio": "music.py upbeat track plus Piper narration (en-us-lessac-medium, speed 0.87), 44.3 s, -16.5 dB mean",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "person": "a Greek-American man in his late 20s with light olive skin, short dark curly hair, a trimmed short beard, a slim athletic build, warm brown eyes and an easy confident smile, wearing a fitted white crew-neck t-shirt and an olive-green cotton apron",
+  "time_et": "15:00",
+  "time_note": "15:00 rather than the 16:00 default because the lifestyle task holds an 18:00 post on Jan 7 (gap 3 hours); the 10:00 slot is empty that day",
+  "metricool": {
+   "post_id": 483779370,
+   "uuid": "2207185632288984454",
+   "publicationDate": "2027-01-07T15:00:00 America/New_York",
+   "autoPublish": true,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7313210&openWithPostUuid=2207185632288984454"
+  }
  }
 ]
