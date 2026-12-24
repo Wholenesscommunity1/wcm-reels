@@ -1,0 +1,69 @@
+[
+ {
+  "date": "2027-01-07",
+  "slug": "greek_chicken_souvlaki_bowls",
+  "title": "Sheet Pan Greek Chicken Souvlaki Bowls with Tzatziki",
+  "cuisine": "Greek (souvlaki, takeout style made lighter)",
+  "meal": "Dinner",
+  "servings": "4",
+  "prep": "15 min",
+  "cook": "20 min",
+  "hook": "Greek takeout at home: chicken souvlaki bowls, one sheet pan, 30 minutes, 4 dinners",
+  "benefit": "High in lean protein and fiber, with a Greek yogurt sauce instead of a heavy one",
+  "ingredients": [
+   "1 1/2 lb boneless skinless chicken breast (or thighs), cut into 1 1/2-inch pieces",
+   "3 tbsp olive oil, divided",
+   "3 tbsp lemon juice (about 1 lemon) plus 1 tsp lemon zest",
+   "4 cloves garlic, minced, divided",
+   "2 tsp dried oregano",
+   "1 tsp paprika (sweet or smoked)",
+   "1 tsp kosher salt plus 1/2 tsp black pepper",
+   "1 red bell pepper, cut into 1-inch chunks",
+   "1 red onion, cut into thick wedges",
+   "1 pint cherry tomatoes",
+   "1 cup uncooked quinoa (or brown rice), rinsed",
+   "1 cup plain Greek yogurt (2 percent or whole)",
+   "1/2 English cucumber, grated and squeezed dry",
+   "1 tbsp chopped fresh dill (or 1 tsp dried)",
+   "1/2 cup crumbled feta",
+   "1/4 cup pitted kalamata olives, halved (optional)",
+   "4 whole wheat pitas, warmed (optional)"
+  ],
+  "key_ingredients": [
+   "1 1/2 lb chicken breast",
+   "3 tbsp olive oil + 1 lemon",
+   "4 garlic + 2 tsp oregano",
+   "1 pepper + 1 red onion",
+   "1 pint cherry tomatoes",
+   "1 cup Greek yogurt + cucumber",
+   "1 cup quinoa + 1/2 cup feta"
+  ],
+  "steps": [
+   "Heat the oven to 425 F (220 C) and line a large sheet pan with parchment. In a bowl, toss the chicken with 2 tbsp of the olive oil, the lemon juice and zest, 3 of the garlic cloves, the oregano, paprika, salt and pepper. Let it sit 10 minutes while you prep the vegetables (or marinate up to 8 hours in the fridge).",
+   "Start the quinoa: combine 1 cup rinsed quinoa, 2 cups water and a pinch of salt in a pot, bring to a boil, cover and simmer on low 15 minutes. Turn off the heat, rest 5 minutes, then fluff with a fork.",
+   "Spread the chicken on one half of the sheet pan and the bell pepper, red onion and cherry tomatoes on the other half. Drizzle the vegetables with the remaining 1 tbsp oil. Roast 18 to 20 minutes, until the chicken reaches 165 F (74 C) and the edges are browned. For extra char, broil 2 minutes at the end.",
+   "While it roasts, make the tzatziki: stir the Greek yogurt with the squeezed cucumber, the last garlic clove, the dill, a squeeze of lemon and a pinch of salt.",
+   "Build 4 bowls: quinoa on the bottom, chicken and roasted vegetables on top, a big spoonful of tzatziki, then feta and olives, with warm pita on the side. Leftovers keep 4 days in the fridge for lunches; pack the tzatziki separately."
+  ],
+  "short_steps": [
+   "Heat the oven to 425 F (220 C) and line a sheet pan. Toss the chicken with 2 tbsp olive oil, the lemon juice and zest, 3 garlic cloves, oregano, paprika, salt and pepper. Rest 10 minutes (or marinate up to 8 hours).",
+   "Simmer 1 cup rinsed quinoa in 2 cups salted water, covered, 15 minutes. Rest 5 minutes and fluff.",
+   "Spread the chicken on half the pan, the pepper, onion and tomatoes on the other half; drizzle the vegetables with the last 1 tbsp oil. Roast 18 to 20 minutes to 165 F (74 C); broil 2 minutes for char.",
+   "Stir the yogurt with the squeezed cucumber, the last garlic clove, dill, a squeeze of lemon and a pinch of salt.",
+   "Build 4 bowls: quinoa, chicken and vegetables, tzatziki, feta and olives, warm pita on the side. Keeps 4 days; pack the tzatziki separately."
+  ],
+  "vo_steps": [
+   "Toss the chicken with olive oil, lemon, garlic, oregano and paprika.",
+   "Simmer one cup of quinoa in two cups of water for 15 minutes.",
+   "Roast the chicken, peppers, onion and tomatoes at 425 for 18 to 20 minutes.",
+   "Stir grated cucumber, garlic, dill and lemon into the Greek yogurt.",
+   "Build the bowls: quinoa, chicken, veggies, tzatziki, feta. Lunches, done."
+  ],
+  "person": "a Greek-American man in his late 20s with light olive skin, short dark curly hair, a trimmed short beard, a slim athletic build, warm brown eyes and an easy confident smile, wearing a fitted white crew-neck t-shirt and an olive-green cotton apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a sheet pan of golden roasted Greek chicken souvlaki pieces with charred edges, roasted red bell pepper chunks, red onion wedges and blistered cherry tomatoes, next to an assembled bowl of fluffy quinoa topped with the chicken and vegetables, a generous spoonful of creamy white tzatziki with flecks of dill and cucumber, crumbled feta, a few kalamata olives and a lemon wedge, a warm whole wheat pita folded beside it, scattered fresh dill and oregano on a pale wood table, bright soft natural daylight, vivid golden, red and green tones, shallow depth of field, fresh and appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as he tosses chunks of raw chicken with lemon, garlic and dried oregano in a glass bowl beside a parchment-lined sheet pan of red bell pepper chunks, red onion wedges and cherry tomatoes on a white marble counter in a bright modern kitchen with white cabinets and a bowl of lemons, a small bottle of olive oil and a jar of oregano beside him, soft natural window light, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a sunny pale wood kitchen table and smiling as he lifts a fork of golden roasted chicken, quinoa and tzatziki from a colorful souvlaki bowl with roasted peppers, cherry tomatoes and feta, a warm pita and a glass of sparkling water beside the bowl, the sheet pan softly blurred in the background, fitted white t-shirt, relaxed and happy, natural hands with five fingers, no text",
+  "hashtags": "#chickensouvlaki #greekfood #souvlakibowls #sheetpandinner #mealprep #betterthantakeout #highprotein #tzatziki #easydinner #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
