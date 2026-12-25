@@ -1,0 +1,68 @@
+[
+ {
+  "date": "2027-01-08",
+  "slug": "ethiopian_beef_tibs",
+  "title": "25-Minute Ethiopian Beef Tibs with Peppers and Onions",
+  "cuisine": "Ethiopian (tibs, steak night made lighter)",
+  "meal": "Dinner",
+  "servings": "4",
+  "prep": "15 min",
+  "cook": "15 min",
+  "hook": "Friday steak night, Ethiopian style: beef tibs, one skillet, 25 minutes, dinner for 4",
+  "benefit": "High in lean protein and iron, with a full pan of peppers, onions and tomatoes",
+  "ingredients": [
+   "1 1/4 lb sirloin steak (or flank), trimmed and cut into 3/4-inch cubes",
+   "1 1/2 tbsp berbere spice blend (or 1 tbsp paprika, 1 tsp cayenne, 1/2 tsp each ground ginger, cumin and coriander, and a pinch of cinnamon)",
+   "1 tsp kosher salt plus 1/2 tsp black pepper",
+   "2 tbsp olive oil, divided",
+   "1 large red onion, sliced",
+   "1 red bell pepper, sliced",
+   "1 jalapeno, thinly sliced (optional)",
+   "4 cloves garlic, minced",
+   "1 tbsp grated fresh ginger",
+   "1 tsp dried rosemary (or 2 tsp chopped fresh)",
+   "2 Roma tomatoes, diced",
+   "2 tbsp water or low-sodium beef broth",
+   "1 tbsp butter (optional, in place of the traditional spiced butter)",
+   "1 lemon, cut into wedges",
+   "3 cups cooked brown rice, or 4 whole wheat flatbreads (injera if you can find it)",
+   "4 cups chopped romaine or baby spinach, for the side"
+  ],
+  "key_ingredients": [
+   "1 1/4 lb sirloin steak",
+   "1 1/2 tbsp berbere spice",
+   "1 red onion + 1 red pepper",
+   "4 garlic + 1 tbsp ginger",
+   "2 Roma tomatoes + 1 jalapeno",
+   "1 tsp rosemary + 2 tbsp oil",
+   "3 cups brown rice + 1 lemon"
+  ],
+  "steps": [
+   "Pat the beef dry and toss it in a bowl with the berbere, salt and pepper. Let it sit 10 minutes while you slice the onion, pepper and jalapeno and dice the tomatoes. Warm the rice or flatbreads.",
+   "Heat 1 tbsp of the oil in a large skillet over high heat until it shimmers. Add half the beef in a single layer and sear without moving it for 2 minutes, then turn and cook 1 to 2 minutes more, until browned outside and still pink inside. Move to a plate and repeat with the second half.",
+   "Turn the heat to medium-high and add the remaining 1 tbsp oil, the onion and the bell pepper. Cook 5 to 6 minutes, stirring now and then, until soft with charred edges. Add the garlic, ginger, jalapeno and rosemary and cook 1 minute, until fragrant.",
+   "Add the tomatoes and the 2 tbsp water and cook 2 to 3 minutes, scraping up the browned bits, until the tomatoes soften into a loose sauce. Return the beef and any juices to the pan and toss 1 to 2 minutes to heat through (145 F / 63 C for medium). Stir in the butter if using.",
+   "Serve over the brown rice or with flatbread, with the greens on the side and a squeeze of lemon over everything. Leftovers keep 3 days in the fridge."
+  ],
+  "short_steps": [
+   "Pat the beef dry and toss with the berbere, salt and pepper. Rest 10 minutes while you slice the onion, pepper and jalapeno and dice the tomatoes. Warm the rice.",
+   "Heat 1 tbsp oil in a large skillet over high heat. Sear half the beef in a single layer 2 minutes, turn and cook 1 to 2 minutes more, until browned but still pink inside. Set aside; repeat with the rest.",
+   "Lower to medium-high, add 1 tbsp oil, the onion and pepper; cook 5 to 6 minutes until charred at the edges. Add garlic, ginger, jalapeno and rosemary; cook 1 minute.",
+   "Add the tomatoes and 2 tbsp water; cook 2 to 3 minutes into a loose sauce. Return the beef and juices; toss 1 to 2 minutes to heat through (145 F / 63 C). Stir in the butter if using.",
+   "Serve over brown rice or with flatbread, greens on the side, lemon squeezed over. Keeps 3 days."
+  ],
+  "vo_steps": [
+   "Toss the steak cubes with berbere, salt and pepper, and rest ten minutes.",
+   "Sear the beef in a hot skillet, two minutes per side, in two batches.",
+   "Cook the onion and pepper five minutes, then garlic, ginger, jalapeno and rosemary.",
+   "Add tomatoes and a splash of water, then toss the beef back in for two minutes.",
+   "Serve over brown rice with greens and a squeeze of lemon. Steak night, done."
+  ],
+  "person": "an Ethiopian-American man in his late 30s with deep brown skin, closely cropped black hair, a neatly trimmed short beard, a strong muscular build, warm dark eyes and a wide easy smile, wearing a fitted charcoal henley with the sleeves pushed up and a dark denim apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a cast iron skillet of Ethiopian beef tibs, seared cubes of sirloin steak with crusty browned edges tossed with charred red onion slices, red bell pepper strips, diced tomatoes and green jalapeno rings, glossy with a deep red berbere sauce and flecks of rosemary, next to a plate of fluffy brown rice topped with the beef and vegetables, a lemon wedge and a small pile of fresh green romaine beside it, a folded flatbread at the edge, on a dark wood table with a woven basket in the background, bright soft natural daylight, vivid red, green and golden brown tones, shallow depth of field, fresh and appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as he tosses cubes of raw sirloin steak with a deep red spice blend in a glass bowl beside a wooden board of sliced red onion, red bell pepper strips, a sliced jalapeno and diced tomatoes, a cast iron skillet on the stove behind him in a bright modern kitchen with white cabinets and a small jar of red berbere spice and a bottle of olive oil on the counter, soft natural window light, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a sunny dark wood dining table and smiling as he lifts a fork of seared beef tibs with charred peppers and onions from a plate of brown rice and fresh green romaine, a lemon wedge on the plate and a glass of sparkling water beside it, the cast iron skillet softly blurred in the background, fitted charcoal henley, relaxed and happy, natural hands with five fingers, no text",
+  "hashtags": "#beeftibs #ethiopianfood #steaknight #onepandinner #30minutemeals #highprotein #easydinner #fridaydinner #healthydinner #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
