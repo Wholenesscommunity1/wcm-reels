@@ -3742,5 +3742,37 @@
    "autoPublish": true,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7313210&openWithPostUuid=2207185632288984454"
   }
+ },
+ {
+  "day": 240,
+  "task": "daily recipe reels",
+  "date": "2027-01-08",
+  "theme": "Recipe",
+  "hook": "Friday steak night, Ethiopian style: beef tibs, one skillet, 25 minutes, dinner for 4",
+  "title": "25-Minute Ethiopian Beef Tibs with Peppers and Onions",
+  "cuisine": "Ethiopian (tibs, steak night made lighter)",
+  "meal": "Dinner",
+  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2027-01-08/2027-01-08_ethiopian_beef_tibs.mp4",
+  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2027-01-08/2027-01-08_ethiopian_beef_tibs_cover.jpg",
+  "text": "Friday steak night, Ethiopian style: beef tibs, one skillet, 25 minutes, dinner for 4\n\nHigh in lean protein and iron, with a full pan of peppers, onions and tomatoes.\n\n25-Minute Ethiopian Beef Tibs with Peppers and Onions\nServes 4. Prep 15 min, cook 15 min.\n\nIngredients:\n- 1 1/4 lb sirloin steak (or flank), trimmed and cut into 3/4-inch cubes\n- 1 1/2 tbsp berbere spice blend (or 1 tbsp paprika, 1 tsp cayenne, 1/2 tsp each ground ginger, cumin and coriander, and a pinch of cinnamon)\n- 1 tsp kosher salt plus 1/2 tsp black pepper\n- 2 tbsp olive oil, divided\n- 1 large red onion, sliced\n- 1 red bell pepper, sliced\n- 1 jalapeno, thinly sliced (optional)\n- 4 cloves garlic, minced\n- 1 tbsp grated fresh ginger\n- 1 tsp dried rosemary (or 2 tsp chopped fresh)\n- 2 Roma tomatoes, diced\n- 2 tbsp water or low-sodium beef broth\n- 1 tbsp butter (optional, in place of the traditional spiced butter)\n- 1 lemon, cut into wedges\n- 3 cups cooked brown rice, or 4 whole wheat flatbreads (injera if you can find it)\n- 4 cups chopped romaine or baby spinach, for the side\n\nSteps:\n1. Pat the beef dry and toss with the berbere, salt and pepper. Rest 10 minutes while you slice the onion, pepper and jalapeno and dice the tomatoes. Warm the rice.\n2. Heat 1 tbsp oil in a large skillet over high heat. Sear half the beef in a single layer 2 minutes, turn and cook 1 to 2 minutes more, until browned but still pink inside. Set aside; repeat with the rest.\n3. Lower to medium-high, add 1 tbsp oil, the onion and pepper; cook 5 to 6 minutes until charred at the edges. Add garlic, ginger, jalapeno and rosemary; cook 1 minute.\n4. Add the tomatoes and 2 tbsp water; cook 2 to 3 minutes into a loose sauce. Return the beef and juices; toss 1 to 2 minutes to heat through (145 F / 63 C). Stir in the butter if using.\n5. Serve over brown rice or with flatbread, greens on the side, lemon squeezed over. Keeps 3 days.\n\nTake the free Wholeness Assessment at wholenesscommunitymarketplace.com (link in bio).\n\n#beeftibs #ethiopianfood #steaknight #onepandinner #30minutemeals #highprotein #easydinner #fridaydinner #healthydinner #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "facebook_title": "Friday steak night, Ethiopian style: beef tibs in 25 minutes",
+  "isAiGenerated": true,
+  "scheduled_on": "2026-12-25",
+  "audio": "music.py upbeat track plus Piper narration (en-us-lessac-medium, speed 0.87), 43.9 s, -16.5 dB mean",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "person": "an Ethiopian-American man in his late 30s with deep brown skin, closely cropped black hair, a neatly trimmed short beard, a strong muscular build, warm dark eyes and a wide easy smile, wearing a fitted charcoal henley with the sleeves pushed up and a dark denim apron",
+  "time_et": "16:00",
+  "time_note": "16:00 default; the lifestyle task holds a 10:00 post on Jan 8, so the gap is 6 hours; best-time data returned all zeros",
+  "metricool": {
+   "post_id": 485241163,
+   "uuid": "6618693117942974761",
+   "publicationDate": "2027-01-08T16:00:00 America/New_York",
+   "autoPublish": true,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7313210&openWithPostUuid=6618693117942974761"
+  }
  }
 ]
