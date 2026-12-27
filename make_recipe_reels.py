@@ -125,7 +125,8 @@ def hook_overlay(im, r, t, T):
         outlined(d, (W / 2, y), ln, f, fill=WHITE, width=8, anchor="ma"); y += lh
     pill(d, "Save this recipe", font("Bold", 34), W / 2, SAFE_BOT - 110, CORAL)
     # dish label at top of the safe zone
-    pill(d, r["title"], fit_font(d, r["title"], "Bold", 38, W - 260, 1, 28), W / 2, SAFE_TOP + 20, (0, 0, 0, 150))
+    label = r.get("short_title") or r["title"]      # long titles overflow the pill; a recipe can give a shorter label
+    pill(d, label, fit_font(d, label, "Bold", 38, W - 260, 1, 28), W / 2, SAFE_TOP + 20, (0, 0, 0, 150))
     return im
 
 def darken_top(im, strength=0.66):

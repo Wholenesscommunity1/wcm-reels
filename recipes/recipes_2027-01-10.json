@@ -1,0 +1,71 @@
+[
+ {
+  "date": "2027-01-10",
+  "slug": "senegalese_chicken_peanut_stew",
+  "title": "Lighter Senegalese Chicken Peanut Stew (Maafe) with Sweet Potato and Kale",
+  "short_title": "Senegalese Chicken Peanut Stew (Maafe)",
+  "cuisine": "Senegalese (West African maafe, the one-pot peanut stew)",
+  "meal": "Dinner",
+  "servings": "6",
+  "prep": "15 min",
+  "cook": "40 min",
+  "hook": "Sunday one-pot dinner, West African style: Senegalese chicken peanut stew, feeds 6 and freezes",
+  "benefit": "High in protein and fiber, with healthy fats from the peanuts",
+  "ingredients": [
+   "1 tbsp olive oil or peanut oil",
+   "1 1/2 lb boneless, skinless chicken thighs, cut into 1-inch pieces",
+   "1 tsp kosher salt, divided",
+   "1/2 tsp black pepper",
+   "1 large yellow onion, diced",
+   "1 red bell pepper, diced",
+   "4 cloves garlic, minced",
+   "1 tbsp fresh ginger, grated",
+   "1 habanero or Scotch bonnet pepper, left whole (optional, or 1/4 tsp cayenne)",
+   "2 tbsp tomato paste",
+   "1 can (14.5 oz) diced tomatoes, with their juice",
+   "1 lb sweet potatoes (about 2 medium), peeled and cut into 1-inch cubes",
+   "4 cups low-sodium chicken broth",
+   "1/2 cup natural unsweetened peanut butter",
+   "1 bunch kale or collard greens, stems removed and leaves chopped (about 5 cups)",
+   "1 lime, juiced",
+   "3 cups cooked brown rice, for serving (1/2 cup per bowl)",
+   "1/4 cup chopped roasted peanuts and a handful of cilantro, for the top"
+  ],
+  "key_ingredients": [
+   "1 1/2 lb chicken thighs",
+   "1 lb sweet potato + 1 onion",
+   "4 garlic cloves + 1 tbsp ginger",
+   "1 can tomatoes + 2 tbsp paste",
+   "4 cups chicken broth",
+   "1/2 cup natural peanut butter",
+   "5 cups kale + 1 lime"
+  ],
+  "steps": [
+   "Pat the chicken dry and season it with 1/2 tsp of the salt and the pepper. Heat the oil in a large Dutch oven over medium-high heat. Brown the chicken in two batches, 3 to 4 minutes per batch, so it gets color instead of steaming. Move it to a plate.",
+   "Lower the heat to medium. Add the onion and bell pepper with a pinch of salt and cook, stirring now and then, for 5 minutes, until soft. Stir in the garlic, ginger and tomato paste and cook 1 minute, until the paste turns a shade darker and smells sweet.",
+   "Add the diced tomatoes with their juice, the sweet potato cubes, the broth, the remaining 1/2 tsp salt, the whole habanero if using, and the chicken with any juices from the plate. Bring to a boil, then lower to a simmer, cover and cook 15 minutes.",
+   "Ladle 1 cup of the hot broth into a bowl, whisk in the peanut butter until smooth and stir it back into the pot (this keeps it from clumping). Simmer uncovered 10 minutes, stirring now and then, until the sweet potato is tender and the stew coats a spoon.",
+   "Fish out the habanero. Stir in the kale and cook 3 minutes, until wilted but still bright green. Turn off the heat, stir in the lime juice and taste for salt. Serve over 1/2 cup brown rice per bowl, topped with the peanuts and cilantro. Keeps 4 days in the fridge or 3 months in the freezer."
+  ],
+  "short_steps": [
+   "Season the chicken with 1/2 tsp salt and the pepper. Heat the oil in a large pot over medium-high and brown the chicken in two batches, 3 to 4 minutes each. Set aside.",
+   "Lower to medium. Cook the onion and bell pepper 5 minutes until soft. Stir in the garlic, ginger and tomato paste for 1 minute.",
+   "Add the tomatoes, sweet potato, broth, remaining 1/2 tsp salt, the whole habanero if using, and the chicken. Bring to a boil, then cover and simmer 15 minutes.",
+   "Whisk the peanut butter into 1 cup of the hot broth until smooth and stir it back in. Simmer uncovered 10 minutes, until the sweet potato is tender and the stew coats a spoon.",
+   "Remove the habanero. Stir in the kale for 3 minutes, then the lime juice. Serve over 1/2 cup brown rice per bowl with peanuts and cilantro. Keeps 4 days chilled or 3 months frozen."
+  ],
+  "vo_steps": [
+   "Brown the chicken in two batches, then set it aside.",
+   "Soften the onion and pepper, then stir in garlic, ginger and tomato paste for a minute.",
+   "Add tomatoes, sweet potato, broth and the chicken. Cover and simmer fifteen minutes.",
+   "Whisk the peanut butter into a cup of hot broth, stir it in, and simmer ten more minutes.",
+   "Stir in the kale, squeeze in the lime, and serve over brown rice."
+  ],
+  "person": "a Senegalese-American woman in her mid 40s with deep ebony skin, long box braids tied back, a healthy curvy figure, warm dark eyes and a wide natural smile, wearing a fitted mustard-yellow short-sleeve top and a navy-blue apron with thin white stripes",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a wide shallow white ceramic bowl of Senegalese chicken peanut stew (maafe), a glossy reddish-brown peanut and tomato sauce with tender chunks of chicken thigh, orange cubes of sweet potato and wilted dark green kale, served over a bed of fluffy brown rice, topped with chopped roasted peanuts, fresh cilantro leaves and a lime wedge on the rim, a rustic Dutch oven of the stew slightly out of focus behind it, a small bowl of roasted peanuts and a halved lime on a warm wooden table, bright soft natural daylight, vivid orange, red, green and golden tones, shallow depth of field, steam rising, fresh and appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as she stirs a large red enameled Dutch oven of reddish-brown chicken peanut stew with a wooden spoon, a cutting board beside her with cubed orange sweet potato, chopped kale, a diced onion and a jar of natural peanut butter, a bright modern kitchen with white cabinets and a potted plant behind her, soft natural window light, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting at a sunny wooden dining table and smiling as she lifts a spoonful of reddish-brown chicken peanut stew with sweet potato and kale over brown rice from a white bowl, a second bowl of the stew, a glass of water and a small dish of lime wedges beside her, relaxed Sunday dinner feel, soft natural window light, natural hands with five fingers, no text",
+  "hashtags": "#peanutstew #maafe #senegalesefood #westafricanfood #onepotmeal #sundaydinner #mealprep #highprotein #freezermeals #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
