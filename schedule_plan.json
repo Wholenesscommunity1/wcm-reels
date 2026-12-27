@@ -3806,5 +3806,37 @@
    "autoPublish": true,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7313210&openWithPostUuid=4907007165291646147"
   }
+ },
+ {
+  "day": 242,
+  "task": "daily recipe reels",
+  "date": "2027-01-10",
+  "theme": "Recipe",
+  "hook": "Sunday one-pot dinner, West African style: Senegalese chicken peanut stew, feeds 6 and freezes",
+  "title": "Lighter Senegalese Chicken Peanut Stew (Maafe) with Sweet Potato and Kale",
+  "cuisine": "Senegalese (West African maafe, the one-pot peanut stew)",
+  "meal": "Dinner",
+  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2027-01-10/2027-01-10_senegalese_chicken_peanut_stew.mp4",
+  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2027-01-10/2027-01-10_senegalese_chicken_peanut_stew_cover.jpg",
+  "text": "Sunday one-pot dinner, West African style: Senegalese chicken peanut stew, feeds 6 and freezes\n\nHigh in protein and fiber, with healthy fats from the peanuts.\n\nLighter Senegalese Chicken Peanut Stew (Maafe) with Sweet Potato and Kale\nServes 6. Prep 15 min, cook 40 min.\n\nIngredients:\n- 1 tbsp olive oil or peanut oil\n- 1 1/2 lb boneless, skinless chicken thighs, cut into 1-inch pieces\n- 1 tsp kosher salt, divided\n- 1/2 tsp black pepper\n- 1 large yellow onion, diced\n- 1 red bell pepper, diced\n- 4 cloves garlic, minced\n- 1 tbsp fresh ginger, grated\n- 1 habanero or Scotch bonnet pepper, left whole (optional, or 1/4 tsp cayenne)\n- 2 tbsp tomato paste\n- 1 can (14.5 oz) diced tomatoes, with their juice\n- 1 lb sweet potatoes (about 2 medium), peeled and cut into 1-inch cubes\n- 4 cups low-sodium chicken broth\n- 1/2 cup natural unsweetened peanut butter\n- 1 bunch kale or collard greens, stems removed and leaves chopped (about 5 cups)\n- 1 lime, juiced\n- 3 cups cooked brown rice, for serving (1/2 cup per bowl)\n- 1/4 cup chopped roasted peanuts and a handful of cilantro, for the top\n\nSteps:\n1. Season the chicken with 1/2 tsp salt and the pepper. Heat the oil in a large pot over medium-high and brown the chicken in two batches, 3 to 4 minutes each. Set aside.\n2. Lower to medium. Cook the onion and bell pepper 5 minutes until soft. Stir in the garlic, ginger and tomato paste for 1 minute.\n3. Add the tomatoes, sweet potato, broth, remaining 1/2 tsp salt, the whole habanero if using, and the chicken. Bring to a boil, then cover and simmer 15 minutes.\n4. Whisk the peanut butter into 1 cup of the hot broth until smooth and stir it back in. Simmer uncovered 10 minutes, until the sweet potato is tender and the stew coats a spoon.\n5. Remove the habanero. Stir in the kale for 3 minutes, then the lime juice. Serve over 1/2 cup brown rice per bowl with peanuts and cilantro. Keeps 4 days chilled or 3 months frozen.\n\nTake the free Wholeness Assessment at wholenesscommunitymarketplace.com (link in bio).\n\n#peanutstew #maafe #senegalesefood #westafricanfood #onepotmeal #sundaydinner #mealprep #highprotein #freezermeals #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "facebook_title": "Senegalese Chicken Peanut Stew, One Pot, Feeds 6",
+  "isAiGenerated": true,
+  "scheduled_on": "2026-12-27",
+  "audio": "music.py upbeat track plus Piper narration (en-us-lessac-medium, speed 0.87), 42.3 s, -16.6 dB mean",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "person": "a Senegalese-American woman in her mid 40s with deep ebony skin, long box braids tied back, a healthy curvy figure, warm dark eyes and a wide natural smile, wearing a fitted mustard-yellow short-sleeve top and a navy-blue apron with thin white stripes",
+  "time_et": "16:00",
+  "time_note": "16:00 default; the lifestyle task holds a 12:00 post on Jan 10, so the gap is 4 hours; best-time data returned all zeros",
+  "metricool": {
+   "post_id": 487822031,
+   "uuid": "4195165883654884349",
+   "publicationDate": "2027-01-10T16:00:00 America/New_York",
+   "autoPublish": true,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7313210&openWithPostUuid=4195165883654884349"
+  }
  }
 ]
