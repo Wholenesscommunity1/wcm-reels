@@ -1,0 +1,58 @@
+[
+ {
+  "date": "2027-01-11",
+  "slug": "trinidad_pineapple_chow",
+  "title": "Trinidad Pineapple Chow (Spicy Lime and Garlic Pineapple Snack)",
+  "short_title": "Trinidad Pineapple Chow",
+  "cuisine": "Trinidadian (Caribbean chow, the island's spicy fruit snack)",
+  "meal": "Snack",
+  "servings": "4",
+  "prep": "10 min",
+  "cook": "0 min, plus 15 min to marinate",
+  "hook": "The Monday snack that's mostly fruit: Trinidad pineapple chow, 7 ingredients, 10 minutes, no oven",
+  "benefit": "Rich in vitamin C and fiber, with no added sugar",
+  "ingredients": [
+   "1 ripe pineapple (about 4 cups once peeled, cored and cut into 1-inch chunks)",
+   "2 limes, juiced (about 1/4 cup)",
+   "2 cloves garlic, finely minced",
+   "1/4 cup chopped fresh cilantro (or culantro, called chadon beni in Trinidad, if you can find it)",
+   "1/2 Scotch bonnet or habanero pepper, seeds removed and finely minced (or 1/4 tsp cayenne for a milder chow)",
+   "1/2 tsp kosher salt",
+   "1/4 tsp freshly ground black pepper",
+   "1 small cucumber, cut into chunks (optional, stretches it into a lunch side)"
+  ],
+  "key_ingredients": [
+   "1 ripe pineapple, 4 cups chunks",
+   "2 limes, juiced",
+   "2 garlic cloves, minced",
+   "1/4 cup chopped cilantro",
+   "1/2 Scotch bonnet, seeds out",
+   "1/2 tsp salt + 1/4 tsp pepper",
+   "1 cucumber (optional)"
+  ],
+  "steps": [
+   "Cut the top and bottom off the pineapple, stand it up and slice off the skin, then cut around the core and chop the fruit into 1-inch chunks. You want about 4 cups. Put them in a large bowl with any juice from the board.",
+   "In a small bowl, stir together the lime juice, minced garlic, cilantro, minced Scotch bonnet, salt and black pepper. Taste a drop on a piece of pineapple and add more pepper only if you want more heat.",
+   "Pour the dressing over the pineapple (and the cucumber, if using) and toss well so every piece is coated. Let it sit at room temperature for 15 minutes so the lime, garlic and heat soak in; give it a stir halfway.",
+   "Serve chilled or at room temperature in small bowls with the juice from the bottom of the bowl spooned over. It keeps 2 days in the fridge and tastes even better on day two, so make it Sunday night for Monday snacks."
+  ],
+  "short_steps": [
+   "Peel and core the pineapple and cut it into 1-inch chunks, about 4 cups. Put them in a large bowl.",
+   "Stir together the lime juice, garlic, cilantro, Scotch bonnet, salt and pepper. Taste on a piece of pineapple and adjust the heat.",
+   "Pour the dressing over the pineapple (and cucumber, if using) and toss well. Let it sit 15 minutes at room temperature, stirring once halfway.",
+   "Serve chilled or at room temperature with the juice spooned over. Keeps 2 days in the fridge and tastes even better on day two."
+  ],
+  "vo_steps": [
+   "Peel and core a ripe pineapple and cut it into chunks, about four cups.",
+   "Stir lime juice, garlic, cilantro, a little Scotch bonnet, salt and pepper into a quick dressing.",
+   "Pour it over the pineapple, toss well, and let it sit fifteen minutes so the flavors soak in.",
+   "Serve cold with the juice spooned over. It keeps two days and tastes even better tomorrow."
+  ],
+  "person": "a Trinidadian-American woman in her early 30s of mixed Indian and African heritage, with warm brown skin, long dark wavy hair tied back in a low ponytail, a healthy curvy figure, bright eyes and a wide natural smile, wearing a fitted white short-sleeve top and a bright teal apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a clear glass bowl piled with golden pineapple chunks glistening in a lime and garlic dressing, flecked with chopped green cilantro, tiny specks of orange Scotch bonnet pepper and cracked black pepper, a few chunks of pale green cucumber mixed in, a halved lime and a small whole orange Scotch bonnet pepper beside the bowl, a bunch of fresh cilantro and a few pineapple leaves on a bright turquoise-painted wooden table, bright tropical daylight, vivid yellow, green and teal tones, shallow depth of field, juicy and fresh, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as she cuts a fresh pineapple into chunks on a wooden cutting board in a bright modern kitchen, a glass bowl of pineapple chunks beside her with halved limes, a small orange Scotch bonnet pepper, garlic cloves and a bunch of fresh cilantro, white cabinets and a window with soft natural light behind her, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, sitting on a sunny apartment balcony with potted plants, smiling as she lifts a chunk of golden pineapple chow on a fork from a small glass bowl, a second bowl of the pineapple chow and a glass of sparkling water with lime on the small table, relaxed afternoon snack feel, soft natural light, natural hands with five fingers, no text",
+  "hashtags": "#pineapplechow #trinifood #caribbeanfood #healthysnack #mostlyfruit #nosugaradded #snackideas #mealprepsnacks #10minuterecipe #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
