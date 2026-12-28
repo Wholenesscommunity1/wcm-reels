@@ -3838,5 +3838,37 @@
    "autoPublish": true,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7313210&openWithPostUuid=4195165883654884349"
   }
+ },
+ {
+  "day": 243,
+  "task": "daily recipe reels",
+  "date": "2027-01-11",
+  "theme": "Recipe",
+  "hook": "The Monday snack that's mostly fruit: Trinidad pineapple chow, 7 ingredients, 10 minutes, no oven",
+  "title": "Trinidad Pineapple Chow (Spicy Lime and Garlic Pineapple Snack)",
+  "cuisine": "Trinidadian (Caribbean chow, the island's spicy fruit snack)",
+  "meal": "Snack",
+  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2027-01-11/2027-01-11_trinidad_pineapple_chow.mp4",
+  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2027-01-11/2027-01-11_trinidad_pineapple_chow_cover.jpg",
+  "text": "The Monday snack that's mostly fruit: Trinidad pineapple chow, 7 ingredients, 10 minutes, no oven\n\nRich in vitamin C and fiber, with no added sugar.\n\nTrinidad Pineapple Chow (Spicy Lime and Garlic Pineapple Snack)\nServes 4. Prep 10 min, cook 0 min, plus 15 min to marinate.\n\nIngredients:\n- 1 ripe pineapple (about 4 cups once peeled, cored and cut into 1-inch chunks)\n- 2 limes, juiced (about 1/4 cup)\n- 2 cloves garlic, finely minced\n- 1/4 cup chopped fresh cilantro (or culantro, called chadon beni in Trinidad, if you can find it)\n- 1/2 Scotch bonnet or habanero pepper, seeds removed and finely minced (or 1/4 tsp cayenne for a milder chow)\n- 1/2 tsp kosher salt\n- 1/4 tsp freshly ground black pepper\n- 1 small cucumber, cut into chunks (optional, stretches it into a lunch side)\n\nSteps:\n1. Cut the top and bottom off the pineapple, stand it up and slice off the skin, then cut around the core and chop the fruit into 1-inch chunks. You want about 4 cups. Put them in a large bowl with any juice from the board.\n2. In a small bowl, stir together the lime juice, minced garlic, cilantro, minced Scotch bonnet, salt and black pepper. Taste a drop on a piece of pineapple and add more pepper only if you want more heat.\n3. Pour the dressing over the pineapple (and the cucumber, if using) and toss well so every piece is coated. Let it sit at room temperature for 15 minutes so the lime, garlic and heat soak in; give it a stir halfway.\n4. Serve chilled or at room temperature in small bowls with the juice from the bottom of the bowl spooned over. It keeps 2 days in the fridge and tastes even better on day two, so make it Sunday night for Monday snacks.\n\nTake the free Wholeness Assessment at wholenesscommunitymarketplace.com (link in bio).\n\n#pineapplechow #trinifood #caribbeanfood #healthysnack #mostlyfruit #nosugaradded #snackideas #mealprepsnacks #10minuterecipe #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "facebook_title": "Trinidad Pineapple Chow, 7 Ingredients, No Oven",
+  "isAiGenerated": true,
+  "scheduled_on": "2026-12-28",
+  "audio": "music.py upbeat track plus Piper narration (en-us-lessac-medium, speed 0.87), 40.7 s, -16.6 dB mean",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "person": "a Trinidadian-American woman in her early 30s of mixed Indian and African heritage, with warm brown skin, long dark wavy hair tied back in a low ponytail, a healthy curvy figure, bright eyes and a wide natural smile, wearing a fitted white short-sleeve top and a bright teal apron",
+  "time_et": "16:00",
+  "time_note": "16:00 default; the lifestyle task holds a 10:00 post on Jan 11, so the gap is 6 hours; best-time data returned all zeros",
+  "metricool": {
+   "post_id": 489440995,
+   "uuid": "-1538577076348171593",
+   "publicationDate": "2027-01-11T16:00:00 America/New_York",
+   "autoPublish": true,
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7313210&openWithPostUuid=-1538577076348171593"
+  }
  }
 ]
