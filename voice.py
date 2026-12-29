@@ -11,6 +11,16 @@ pip install --break-system-packages piper-tts   (already done on the render box)
 import os, re, subprocess, tarfile, urllib.request, wave
 
 VOICE = os.environ.get("WCM_VOICE", "en-us-lessac-medium")   # clear, friendly, reads numbers well
+# Sandip asked (Dec 29, 2026) for the narrator to rotate. Two Piper voices from the same GitHub release:
+# lessac (woman) on even days of the month, ryan (man) on odd days. WCM_VOICE or a recipe's "voice" field overrides.
+ROTATION = ["en-us-lessac-medium", "en-us-ryan-medium"]
+
+
+def voice_for(date_str):
+    """Which rotating voice narrates the reel posted on date_str (YYYY-MM-DD)."""
+    if os.environ.get("WCM_VOICE"):
+        return os.environ["WCM_VOICE"]
+    return ROTATION[int(date_str[-2:]) % len(ROTATION)]
 RELEASE = "https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-{v}.tar.gz"
 CACHE = os.path.join(os.path.expanduser("~"), ".cache", "wcm_voices")
 

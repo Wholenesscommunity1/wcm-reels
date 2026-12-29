@@ -29,7 +29,7 @@ SITE = "wholenesscommunitymarketplace.com"
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from music import make_track
-from voice import say
+from voice import say, voice_for
 
 
 # ---------- text helpers ----------
@@ -239,6 +239,7 @@ def build(r, root, tag="", target_max=45.0):
 
     # narration first, so scene lengths follow the voice
     lines = vo_lines(r)
+    narrator = r.get("voice") or voice_for(day)      # rotating narrator (voice.py), a recipe can pin one
     speed = 0.87
     while True:
         clips = {}; durs = {}
@@ -246,7 +247,7 @@ def build(r, root, tag="", target_max=45.0):
         for key, text in [("hook", lines["hook"]), ("ingredients", lines["ingredients"])] + \
                          [(f"step{i}", s) for i, s in enumerate(lines["steps"])] + [("outro", lines["outro"])]:
             p = os.path.join(tmp, f"vo_{k}.wav"); k += 1
-            durs[key] = say(text, p, speed=speed); clips[key] = p
+            durs[key] = say(text, p, voice=narrator, speed=speed); clips[key] = p
         total_est = sum(d + 0.6 for d in durs.values()) + 1.2
         if total_est <= target_max or speed <= 0.74: break
         speed = round(speed - 0.05, 2)
@@ -298,15 +299,16 @@ def build(r, root, tag="", target_max=45.0):
     # cover: the finished dish with the title, no progress bar
     cv = hero.copy(); cv = darken(cv, 0.0, 0.62, 0.42); d = ImageDraw.Draw(cv, "RGBA")
     f = fit_font(d, r["title"], "Bold", 84, W - 140, 3, 50); lines = wrap(d, r["title"], f, W - 140)
-    lh = int(f.size * 1.14); y = SAFE_BOT - 160 - lh * len(lines)
+    lh = int(f.size * 1.14); y = SAFE_BOT - 200 - lh * len(lines)
     for ln in lines:
         outlined(d, (W / 2, y), ln, f, fill=WHITE, width=8, anchor="ma"); y += lh
-    pill(d, "Full recipe in the caption", font("Bold", 34), W / 2, SAFE_BOT - 120, CORAL)
+    pill(d, "Full recipe in the caption", font("Bold", 34), W / 2, SAFE_BOT - 150, CORAL)
+    outlined(d, (W / 2, SAFE_BOT - 70), SITE, font("Bold", 34), fill=SUN, width=6, anchor="ma")
     pill(d, "Wholeness Community", font("Bold", 32), W / 2, SAFE_TOP + 20, (0, 0, 0, 150))
     cv.save(os.path.join(folder, name + "_cover.jpg"), quality=92)
     if mid is not None: mid.save(os.path.join(folder, name + "_mid.jpg"), quality=88)
     shutil.rmtree(tmp)
-    return out, dur, speed
+    return out, dur, speed, narrator
 
 
 if __name__ == "__main__":
@@ -318,5 +320,5 @@ if __name__ == "__main__":
         if only and r["date"] not in only: continue
         if not os.path.exists(os.path.join(root, r["date"], "src", "hero.jpg")):
             print("skip (no images)", r["date"]); continue
-        out, dur, speed = build(r, root, tag)
-        print(f"{r['date']} {r['slug']}: {dur:.1f}s speed {speed} -> {out}")
+        out, dur, speed, narrator = build(r, root, tag)
+        print(f"{r['date']} {r['slug']}: {dur:.1f}s speed {speed} voice {narrator} -> {out}")

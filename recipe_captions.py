@@ -33,6 +33,25 @@ def caption(r, cta):
     return text
 
 
+def caption_fb(r, cta):
+    """Facebook version (Dec 29, 2026, Sandip): Facebook readers respond to the recipe in the post itself and can click a
+    real link, so the text opens like a note to a friend, carries the full steps, ends with the clickable site URL and keeps
+    hashtags to three. No character limit on Facebook, so the full steps always fit."""
+    fb_cta = {"Take the free Wholeness Assessment": "Want to know which part of your health needs attention first? Take the free Wholeness Assessment at https://wholenesscommunitymarketplace.com",
+              "Join the community free": "Join the Wholeness Community free and get a new healthy recipe every day: https://wholenesscommunitymarketplace.com",
+              "Find a provider on Wholeness Community": "Need a nutritionist, coach or other practitioner who looks at the whole person? Find one at https://wholenesscommunitymarketplace.com"}[cta]
+    meal = r.get("meal", "dish").lower()
+    lines = [r["hook"], "",
+             f"{r['benefit']}. This {meal} comes together in about {r['prep']} of prep and {r['cook']} of cooking, and the full recipe is right here so you do not have to go anywhere to save it.", "",
+             f"{r['title']}", f"Serves {r['servings']}. Prep {r['prep']}, cook {r['cook']}.", "", "What you need:"]
+    lines += [f"- {i}" for i in r["ingredients"]]
+    lines += ["", "How to make it:"]
+    lines += [f"{k + 1}. {s}" for k, s in enumerate(r["steps"])]
+    lines += ["", "Save this post, share it with someone who would love it, and tell us in the comments if you make it.", "", fb_cta, "",
+              "#wholenesscommunity #healthyrecipes #wholepersonwellness"]
+    return "\n".join(lines)
+
+
 def calendar_rows(recipes, start_day, captions):
     """Rows for wcm_30_day_content_calendar.csv with the existing columns plus Ingredients and Steps."""
     rows = []
@@ -61,7 +80,9 @@ if __name__ == "__main__":
         caps.append(cap)
         os.makedirs(os.path.join(HERE, "recipes", r["date"]), exist_ok=True)
         open(os.path.join(HERE, "recipes", r["date"], "caption.txt"), "w").write(cap)
-        print(r["date"], len(cap))
+        fb = caption_fb(r, CTAS[k % 3])
+        open(os.path.join(HERE, "recipes", r["date"], "caption_fb.txt"), "w").write(fb)
+        print(r["date"], len(cap), "fb", len(fb))
     csv_path = os.path.join(HERE, "wcm_30_day_content_calendar.csv")
     existing = list(csv.DictReader(open(csv_path, encoding="utf-8")))
     fields = list(existing[0].keys())
