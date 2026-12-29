@@ -1,0 +1,56 @@
+[
+ {
+  "date": "2027-01-12",
+  "slug": "colombian_baked_plantains_with_cheese",
+  "title": "Colombian Baked Sweet Plantains with Melted Cheese (Platanos Maduros Asados con Queso)",
+  "short_title": "Colombian Baked Plantains with Cheese",
+  "cuisine": "Colombian (platano asado con queso, the street-cart snack, baked instead of fried)",
+  "meal": "Dessert",
+  "servings": "4",
+  "prep": "5 min",
+  "cook": "25 min",
+  "hook": "The Tuesday dessert that's mostly fruit: Colombian baked plantains with melted cheese, 5 ingredients, 25 minutes, no frying",
+  "benefit": "High in potassium and fiber, with protein from the cheese",
+  "ingredients": [
+   "4 very ripe plantains (skins mostly black and soft to the touch; the blacker, the sweeter)",
+   "1 tsp olive oil or avocado oil",
+   "1/4 tsp kosher salt",
+   "1/2 cup shredded part-skim mozzarella (or 1/2 cup crumbled queso fresco)",
+   "1/4 tsp ground cinnamon",
+   "2 tbsp guava paste (bocadillo), cut into small cubes (optional, the classic Colombian pairing)",
+   "1/2 cup plain nonfat Greek yogurt, for serving (optional)"
+  ],
+  "key_ingredients": [
+   "4 very ripe plantains",
+   "1 tsp olive oil + 1/4 tsp salt",
+   "1/2 cup part-skim mozzarella",
+   "1/4 tsp cinnamon",
+   "2 tbsp guava paste (optional)",
+   "1/2 cup Greek yogurt (optional)"
+  ],
+  "steps": [
+   "Heat the oven to 400 F (205 C) and line a sheet pan with parchment. Trim the ends off each plantain, cut a shallow slit along the inside curve of the skin and peel it off. Leave the plantains whole.",
+   "Rub the plantains with the oil and sprinkle with the salt. Bake for 20 minutes, turning once halfway, until they are deep golden, blistered in spots and soft when you press them with a fork.",
+   "Take the pan out. Cut a slit down the length of each plantain, about three-quarters of the way through, and press the ends gently so it opens like a pocket. Fill each one with the cheese and the guava cubes, if using, and dust with the cinnamon.",
+   "Return to the oven for 4 to 5 minutes, until the cheese is melted and starting to bubble. Serve warm, with a spoonful of Greek yogurt on the side if you like. Best the day they are made; leftovers reheat in a 350 F (175 C) oven for 8 minutes."
+  ],
+  "short_steps": [
+   "Heat the oven to 400 F (205 C) and line a sheet pan with parchment. Trim the ends off the plantains, slit the skin along the inside curve and peel. Keep them whole.",
+   "Rub with the oil, sprinkle with salt and bake 20 minutes, turning once, until deep golden and soft when pressed.",
+   "Cut a slit down the length of each plantain, three-quarters of the way through, and press the ends to open a pocket. Fill with the cheese and guava cubes, if using, and dust with cinnamon.",
+   "Bake 4 to 5 minutes more, until the cheese melts. Serve warm with a spoonful of Greek yogurt if you like."
+  ],
+  "vo_steps": [
+   "Heat the oven to four hundred. Peel four very ripe plantains and keep them whole.",
+   "Rub them with a little oil and salt, and bake twenty minutes, turning once, until deep golden and soft.",
+   "Slit each one down the middle, press it open, and fill with cheese, a few cubes of guava paste, and a dust of cinnamon.",
+   "Back in the oven for five minutes until the cheese melts. Serve warm with a spoon of Greek yogurt."
+  ],
+  "person": "a Colombian-American man in his late 50s with light olive skin, short salt-and-pepper hair and a neat gray beard, a slim fit build, warm brown eyes and an easy smile, wearing a fitted navy blue polo shirt and a light gray canvas apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: four whole baked ripe plantains on a parchment-lined sheet pan, skins off, deep golden and caramelized with blistered dark spots, each split open down the middle and filled with melted white mozzarella cheese that is bubbling and lightly browned, small ruby-red cubes of guava paste nestled in the cheese, a light dusting of cinnamon, a small white bowl of Greek yogurt beside the pan, a cinnamon stick and a wedge of guava paste on a rustic wooden table, warm afternoon window light, vivid golden, red and white tones, shallow depth of field, glossy and appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as he sprinkles shredded mozzarella cheese into a split baked golden plantain on a parchment-lined sheet pan in a bright modern kitchen, three more baked plantains on the pan, a small bowl of shredded cheese, a small plate of red guava paste cubes and a shaker of cinnamon on the counter, white tile backsplash and a window with soft daylight behind him, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, seated at a sunlit wooden dining table, smiling as he cuts into a baked golden plantain filled with melted white cheese and red guava cubes on a white plate, a spoonful of Greek yogurt beside it, a cup of black coffee and a few more baked plantains on a platter in the background, relaxed afternoon feel, soft natural light, natural hands with five fingers, no text",
+  "hashtags": "#platanoasado #colombianfood #bakedplantains #healthydessert #mostlyfruit #nofry #easydessert #5ingredients #25minuterecipe #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)"
+ }
+]
