@@ -3880,8 +3880,8 @@
   "title": "Colombian Baked Sweet Plantains with Melted Cheese (Platanos Maduros Asados con Queso)",
   "cuisine": "Colombian (platano asado con queso, the street-cart snack, baked instead of fried)",
   "meal": "Dessert",
-  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2027-01-12/2027-01-12_colombian_baked_plantains_with_cheese.mp4",
-  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2027-01-12/2027-01-12_colombian_baked_plantains_with_cheese_cover.jpg",
+  "media": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2027-01-12/2027-01-12_colombian_baked_plantains_with_cheese_v2.mp4",
+  "cover": "https://raw.githubusercontent.com/Wholenesscommunity1/wcm-reels/main/recipes/2027-01-12/2027-01-12_colombian_baked_plantains_with_cheese_v2_cover.jpg",
   "text": "The Tuesday dessert that's mostly fruit: Colombian baked plantains with melted cheese, 5 ingredients, 25 minutes, no frying\n\nHigh in potassium and fiber, with protein from the cheese.\n\nColombian Baked Sweet Plantains with Melted Cheese (Platanos Maduros Asados con Queso)\nServes 4. Prep 5 min, cook 25 min.\n\nIngredients:\n- 4 very ripe plantains (skins mostly black and soft to the touch; the blacker, the sweeter)\n- 1 tsp olive oil or avocado oil\n- 1/4 tsp kosher salt\n- 1/2 cup shredded part-skim mozzarella (or 1/2 cup crumbled queso fresco)\n- 1/4 tsp ground cinnamon\n- 2 tbsp guava paste (bocadillo), cut into small cubes (optional, the classic Colombian pairing)\n- 1/2 cup plain nonfat Greek yogurt, for serving (optional)\n\nSteps:\n1. Heat the oven to 400 F (205 C) and line a sheet pan with parchment. Trim the ends off each plantain, cut a shallow slit along the inside curve of the skin and peel it off. Leave the plantains whole.\n2. Rub the plantains with the oil and sprinkle with the salt. Bake for 20 minutes, turning once halfway, until they are deep golden, blistered in spots and soft when you press them with a fork.\n3. Take the pan out. Cut a slit down the length of each plantain, about three-quarters of the way through, and press the ends gently so it opens like a pocket. Fill each one with the cheese and the guava cubes, if using, and dust with the cinnamon.\n4. Return to the oven for 4 to 5 minutes, until the cheese is melted and starting to bubble. Serve warm, with a spoonful of Greek yogurt on the side if you like. Best the day they are made; leftovers reheat in a 350 F (175 C) oven for 8 minutes.\n\nTake the free Wholeness Assessment at wholenesscommunitymarketplace.com (link in bio).\n\n#platanoasado #colombianfood #bakedplantains #healthydessert #mostlyfruit #nofry #easydessert #5ingredients #25minuterecipe #wholepersonwellness #wholenesscommunity #healthyrecipes",
   "networks": [
    "instagram",
@@ -3890,17 +3890,28 @@
   "facebook_title": "Colombian baked plantains with melted cheese, 25 minutes, no frying",
   "isAiGenerated": true,
   "scheduled_on": "2026-12-29",
-  "audio": "music.py upbeat track plus Piper narration (en-us-lessac-medium, speed 0.87), 42.8 s, -16.5 dB mean",
+  "audio": "music.py upbeat track plus Piper narration (en-us-lessac-medium via voice_for, speed 0.87), 43.3 s, -16.5 dB mean; v2 re-render adds the website to the cover",
   "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
   "person": "a Colombian-American man in his late 50s with light olive skin, short salt-and-pepper hair and a neat gray beard, a slim fit build, warm brown eyes and an easy smile, wearing a fitted navy blue polo shirt and a light gray canvas apron",
   "time_et": "15:00",
-  "time_note": "15:00 rather than the 16:00 default: the lifestyle task holds an 18:00 post on Jan 12, so this keeps a 3-hour gap; best-time data returned all zeros",
+  "time_note": "15:00 on both networks rather than the 16:00 default: the lifestyle task holds an 18:00 post on Jan 12, so this keeps a 3-hour gap; best-time data returned all zeros",
   "metricool": {
-   "post_id": 491557759,
-   "uuid": "8538280599000797164",
-   "publicationDate": "2027-01-12T15:00:00 America/New_York",
-   "autoPublish": true,
-   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7313210&openWithPostUuid=8538280599000797164"
-  }
+   "note": "split into one post per network on Dec 29 (Sandip: separate Facebook captions); the original combined post 491557759 became the Instagram post",
+   "instagram": {
+    "post_id": 492202495,
+    "uuid": "8538280599000797164",
+    "publicationDate": "2027-01-12T15:00:00 America/New_York",
+    "autoPublish": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7313210&openWithPostUuid=8538280599000797164"
+   },
+   "facebook": {
+    "post_id": 492202534,
+    "uuid": "832487673262000850",
+    "publicationDate": "2027-01-12T15:00:00 America/New_York",
+    "autoPublish": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7313210&openWithPostUuid=832487673262000850"
+   }
+  },
+  "text_fb": "The Tuesday dessert that's mostly fruit: Colombian baked plantains with melted cheese, 5 ingredients, 25 minutes, no frying\n\nHigh in potassium and fiber, with protein from the cheese. This dessert comes together in about 5 min of prep and 25 min of cooking, and the full recipe is right here so you do not have to go anywhere to save it.\n\nColombian Baked Sweet Plantains with Melted Cheese (Platanos Maduros Asados con Queso)\nServes 4. Prep 5 min, cook 25 min.\n\nWhat you need:\n- 4 very ripe plantains (skins mostly black and soft to the touch; the blacker, the sweeter)\n- 1 tsp olive oil or avocado oil\n- 1/4 tsp kosher salt\n- 1/2 cup shredded part-skim mozzarella (or 1/2 cup crumbled queso fresco)\n- 1/4 tsp ground cinnamon\n- 2 tbsp guava paste (bocadillo), cut into small cubes (optional, the classic Colombian pairing)\n- 1/2 cup plain nonfat Greek yogurt, for serving (optional)\n\nHow to make it:\n1. Heat the oven to 400 F (205 C) and line a sheet pan with parchment. Trim the ends off each plantain, cut a shallow slit along the inside curve of the skin and peel it off. Leave the plantains whole.\n2. Rub the plantains with the oil and sprinkle with the salt. Bake for 20 minutes, turning once halfway, until they are deep golden, blistered in spots and soft when you press them with a fork.\n3. Take the pan out. Cut a slit down the length of each plantain, about three-quarters of the way through, and press the ends gently so it opens like a pocket. Fill each one with the cheese and the guava cubes, if using, and dust with the cinnamon.\n4. Return to the oven for 4 to 5 minutes, until the cheese is melted and starting to bubble. Serve warm, with a spoonful of Greek yogurt on the side if you like. Best the day they are made; leftovers reheat in a 350 F (175 C) oven for 8 minutes.\n\nSave this post, share it with someone who would love it, and tell us in the comments if you make it.\n\nWant to know which part of your health needs attention first? Take the free Wholeness Assessment at https://wholenesscommunitymarketplace.com\n\n#wholenesscommunity #healthyrecipes #wholepersonwellness"
  }
 ]
