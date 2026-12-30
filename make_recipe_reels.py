@@ -260,7 +260,7 @@ def build(r, root, tag="", target_max=45.0):
     scenes = []   # (kind, dur, images for cuts, payload)
     scenes.append(("hook", max(durs["hook"] + 0.5, 3.0), [hero, hero], None))
     scenes.append(("ingredients", ing_dur, [cook, hero, cook], reveal))
-    for i, s in enumerate(r["steps"]):
+    for i, s in enumerate(r.get("short_steps") or r["steps"]):   # on-screen card: the shorter wording when the recipe has one (readable on a phone); the caption keeps the full steps
         pool = [cook, hero, enjoy, cook, hero] if i % 2 == 0 else [hero, enjoy, cook, hero, enjoy]
         scenes.append((f"step{i}", durs[f"step{i}"] + 0.55, pool, (i + 1, s)))
     scenes.append(("outro", max(durs["outro"] + 0.6, 3.5), [enjoy, hero], None))
