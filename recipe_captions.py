@@ -1,4 +1,7 @@
-"""Build Instagram/Facebook captions (full recipe, under 2,200 characters) and calendar rows for recipe reels.
+"""Build Instagram/Facebook/YouTube captions (full recipe; Instagram under 2,200 characters) and calendar rows for recipe reels.
+
+Writes recipes/<date>/caption.txt (Instagram), caption_fb.txt (Facebook), caption_yt.txt (YouTube Shorts description) and
+youtube.json (Shorts title ending in #Shorts and 6 to 10 plain search tags).
 
     python3 recipe_captions.py recipes/recipes_2026-11-11_to_11-24.json        # writes recipes/<date>/caption.txt and appends CSV rows
 """
@@ -52,6 +55,53 @@ def caption_fb(r, cta):
     return "\n".join(lines)
 
 
+def youtube_title(r):
+    """Search-friendly Shorts title under 100 characters: the dish name plus the promise, ending in #Shorts.
+    A recipe can pin one with a "youtube_title" field."""
+    t = r.get("youtube_title")
+    if not t:
+        promise = r.get("youtube_promise") or ", ".join(p.strip() for p in r["hook"].split(":", 1)[-1].split(",")[1:4]).strip()
+        t = f"{r.get('short_title') or r['title']}, {promise}" if promise else (r.get("short_title") or r["title"])
+    t = t.replace(" #Shorts", "")
+    if len(t) > 92:
+        t = r.get("short_title") or r["title"]
+    return (t[:92] + " #Shorts") if len(t) > 92 else (t + " #Shorts")
+
+
+def youtube_tags(r):
+    """6 to 10 plain search tags: the dish, cuisine, meal type and the account's evergreen terms. Optional "youtube_tags" field overrides."""
+    if r.get("youtube_tags"):
+        return r["youtube_tags"][:10]
+    cuisine = r["cuisine"].split(" (")[0].strip().lower()
+    meal = r.get("meal", "").lower()
+    tags = [(r.get("short_title") or r["title"]).lower(), f"{cuisine} food", f"healthy {meal}", f"easy {meal} recipe",
+            "healthy recipes", "better than takeout" if "takeout" in r["hook"].lower() else "easy recipes", "wholeness community"]
+    out = []
+    for t in tags:
+        if t and t not in out: out.append(t)
+    return out[:10]
+
+
+def caption_yt(r, cta):
+    """YouTube Shorts description (Dec 30, 2026, Sandip asked for YouTube in everything): the hook in a sentence or two,
+    the health benefit, the full recipe, the CTA with the full link (YouTube has no link in bio), a question for the
+    comments and 3 hashtags. 5,000 characters max on YouTube, so the full steps always fit."""
+    yt_cta = {"Take the free Wholeness Assessment": "Want to know which part of your health needs attention first? Take the free Wholeness Assessment at https://www.wholenesscommunitymarketplace.com",
+              "Join the community free": "Join the Wholeness Community free and get a new healthy recipe every day: https://www.wholenesscommunitymarketplace.com",
+              "Find a provider on Wholeness Community": "Need a nutritionist, coach or other practitioner who looks at the whole person? Find one at https://www.wholenesscommunitymarketplace.com"}[cta]
+    meal = r.get("meal", "dish").lower()
+    question = r.get("youtube_question") or f"Would you make this {meal} this week? Tell us in the comments."
+    lines = [r["hook"] + ".", "", f"{r['benefit']}.", "",
+             f"{r['title']}", f"Serves {r['servings']}. Prep {r['prep']}, cook {r['cook']}.", "", "Ingredients:"]
+    lines += [f"- {i}" for i in r["ingredients"]]
+    lines += ["", "Steps:"]
+    lines += [f"{k + 1}. {s}" for k, s in enumerate(r["steps"])]
+    lines += ["", yt_cta, "", question, "", "#healthyrecipes #wholenesscommunity #wholepersonwellness"]
+    text = "\n".join(lines)
+    assert len(text) <= 5000, (r["slug"], len(text))
+    return text
+
+
 def calendar_rows(recipes, start_day, captions):
     """Rows for wcm_30_day_content_calendar.csv with the existing columns plus Ingredients and Steps."""
     rows = []
@@ -82,7 +132,10 @@ if __name__ == "__main__":
         open(os.path.join(HERE, "recipes", r["date"], "caption.txt"), "w").write(cap)
         fb = caption_fb(r, CTAS[k % 3])
         open(os.path.join(HERE, "recipes", r["date"], "caption_fb.txt"), "w").write(fb)
-        print(r["date"], len(cap), "fb", len(fb))
+        yt = caption_yt(r, CTAS[k % 3])
+        open(os.path.join(HERE, "recipes", r["date"], "caption_yt.txt"), "w").write(yt)
+        open(os.path.join(HERE, "recipes", r["date"], "youtube.json"), "w").write(json.dumps({"title": youtube_title(r), "tags": youtube_tags(r)}, indent=1))
+        print(r["date"], len(cap), "fb", len(fb), "yt", len(yt), "|", youtube_title(r), len(youtube_title(r)))
     csv_path = os.path.join(HERE, "wcm_30_day_content_calendar.csv")
     existing = list(csv.DictReader(open(csv_path, encoding="utf-8")))
     fields = list(existing[0].keys())

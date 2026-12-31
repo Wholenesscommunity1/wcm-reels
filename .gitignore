@@ -1,5 +1,6 @@
-__pycache__/
-*.pyc
 
-recipes/*/tmp/
+*.pyc
+__pycache__/
+_yt_queue/
 recipes/*/*_mid.jpg
+recipes/*/tmp/

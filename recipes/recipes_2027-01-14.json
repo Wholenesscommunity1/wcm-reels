@@ -1,0 +1,82 @@
+[
+ {
+  "date": "2027-01-14",
+  "slug": "crispy_baked_chicken_katsu_bowls",
+  "title": "Crispy Baked Chicken Katsu Bowls with Cabbage Slaw and Homemade Tonkatsu Sauce",
+  "short_title": "Crispy Baked Chicken Katsu Bowls",
+  "cuisine": "Japanese (chicken katsu, the panko-crusted cutlet, baked on a rack instead of deep-fried)",
+  "meal": "Dinner",
+  "servings": "4",
+  "prep": "15 min",
+  "cook": "25 min",
+  "hook": "Better than takeout: crispy baked chicken katsu bowls, one sheet pan, no frying, 4 dinners",
+  "benefit": "High in lean protein and fiber, with far less oil than fried katsu",
+  "ingredients": [
+   "1 1/2 lb boneless skinless chicken breasts (4 pieces), pounded to 1/2 inch thick",
+   "1/2 tsp kosher salt plus 1/4 tsp black pepper",
+   "1/3 cup all-purpose or whole wheat flour",
+   "2 large eggs, beaten",
+   "1 1/2 cups panko breadcrumbs",
+   "2 tbsp avocado or other neutral oil, divided",
+   "4 cups finely shredded green cabbage (about 1/2 small head)",
+   "1 tbsp rice vinegar",
+   "1 tsp toasted sesame oil",
+   "1/4 tsp salt, for the slaw",
+   "3 cups cooked short-grain brown rice (1 cup dry, or two 8.8 oz pouches)",
+   "2 scallions, thinly sliced",
+   "1 tbsp toasted sesame seeds",
+   "3 tbsp ketchup",
+   "1 1/2 tbsp Worcestershire sauce",
+   "1 tbsp low-sodium soy sauce",
+   "2 tsp honey",
+   "1 tsp Dijon mustard (optional)",
+   "1/2 tsp grated fresh ginger"
+  ],
+  "key_ingredients": [
+   "1 1/2 lb chicken breasts, pounded thin",
+   "1 1/2 cups panko + 1/3 cup flour",
+   "2 eggs + 2 tbsp avocado oil",
+   "4 cups cabbage + 1 tbsp rice vinegar",
+   "3 cups cooked brown rice",
+   "3 tbsp ketchup + 1 1/2 tbsp Worcestershire",
+   "1 tbsp soy + 2 tsp honey + ginger"
+  ],
+  "steps": [
+   "Heat the oven to 425 F (220 C). Spread the panko on a sheet pan, drizzle with 1 tbsp of the oil, toss to coat, and bake 4 to 5 minutes, stirring once, until golden. Pour it into a shallow bowl. Set a wire rack on the same pan and brush it with the remaining 1 tbsp oil (or line the pan with parchment if you have no rack).",
+   "Pound the chicken to an even 1/2 inch and season with the salt and pepper. Coat each piece in the flour, dip it in the beaten eggs, then press it firmly into the toasted panko on both sides. Set the pieces on the rack and bake 18 to 20 minutes (flip at 10 minutes if using parchment instead of a rack), until the crust is deep golden and the thickest part reads 165 F (74 C).",
+   "While the chicken bakes, whisk the ketchup, Worcestershire, soy sauce, honey, mustard and ginger into a smooth sauce. Toss the cabbage with the rice vinegar, sesame oil and 1/4 tsp salt and keep it in the fridge. Warm the rice.",
+   "Rest the chicken 3 minutes, then slice it into 1-inch strips. Divide the rice among 4 bowls, add a pile of slaw and the sliced katsu, drizzle with the sauce and finish with the scallions and sesame seeds. Leftover chicken keeps 3 days; reheat it 8 minutes in a 400 F (205 C) oven to re-crisp, and pack the slaw and sauce separately."
+  ],
+  "short_steps": [
+   "Heat the oven to 425 F. Toss the panko with 1 tbsp oil on a sheet pan and bake 4 to 5 minutes until golden. Set a greased wire rack on the pan.",
+   "Pound the chicken 1/2 inch thick and season, then coat in flour, egg and the toasted panko, pressing it on. Bake on the rack 18 to 20 minutes, to 165 F.",
+   "Whisk the ketchup, Worcestershire, soy sauce, honey, mustard and ginger. Toss the cabbage with the rice vinegar, sesame oil and salt. Warm the rice.",
+   "Rest 3 minutes and slice. Build 4 bowls: rice, slaw, katsu, sauce, scallions and sesame seeds. Chicken keeps 3 days; re-crisp 8 minutes at 400 F."
+  ],
+  "vo_steps": [
+   "Toast the panko with a little oil for five minutes. That is the secret to crispy baked katsu.",
+   "Pound the chicken thin. Flour, egg, toasted panko. Bake on a rack, eighteen to twenty minutes.",
+   "Whisk ketchup, Worcestershire, soy sauce, honey and ginger. Toss the cabbage with rice vinegar and sesame oil.",
+   "Slice the katsu over rice and slaw, drizzle the sauce, add scallions and sesame seeds. Four dinners, no frying."
+  ],
+  "person": "a Japanese-American man in his mid 40s with warm light-tan skin, short black hair with a touch of gray at the temples, a clean-shaven face, an athletic muscular build with broad shoulders and clearly defined arms, warm dark eyes and an easy confident smile, wearing a fitted dark charcoal henley with the sleeves pushed up and a navy blue canvas apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a deep ceramic bowl of Japanese chicken katsu, golden crispy panko-crusted chicken sliced into strips and fanned over fluffy short-grain brown rice beside a pile of finely shredded green cabbage slaw, glossy dark tonkatsu sauce drizzled in stripes across the chicken, sliced scallions and toasted sesame seeds scattered on top, chopsticks resting on the rim, a small dish of extra sauce and a lemon wedge behind it, three more bowls softly blurred in the background on a light wood table, warm late-afternoon window light, vivid golden, green and deep brown tones, shallow depth of field, crisp and appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as he presses a flattened chicken breast into a shallow bowl of golden toasted panko breadcrumbs, a sheet pan with a wire rack holding breaded chicken cutlets beside him ready for the oven, small bowls of flour and beaten egg, a mound of finely shredded cabbage on a wooden cutting board, bright modern kitchen with white tile and daylight from a window, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, seated at a wooden dining table in the early evening, grinning as he lifts a slice of crispy baked chicken katsu with chopsticks from a bowl of brown rice and cabbage slaw, dark sauce glistening on the chicken, a second bowl and a glass of sparkling water with lemon across from him, soft warm lamp light mixed with window light, relaxed weeknight dinner feel, natural hands with five fingers, no text",
+  "hashtags": "#chickenkatsu #bakedkatsu #japanesefood #betterthantakeout #sheetpandinner #healthydinner #highprotein #nofry #easydinner #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "youtube_title": "Crispy Baked Chicken Katsu Bowls, No Frying, Better Than Takeout",
+  "youtube_tags": [
+   "chicken katsu",
+   "baked chicken katsu",
+   "katsu recipe",
+   "japanese food",
+   "tonkatsu sauce",
+   "sheet pan dinner",
+   "better than takeout",
+   "healthy dinner",
+   "healthy recipes"
+  ],
+  "youtube_question": "Chicken or pork for your katsu? Tell us in the comments, and let us know if you try the baked version."
+ }
+]

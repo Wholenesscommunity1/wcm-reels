@@ -148,9 +148,8 @@ def ingredients_overlay(im, r, t, T, reveal):
         k = ease((t - reveal[i]) / 0.3)
         x = 110 + int((1 - k) * 60)
         d.rounded_rectangle([x - 20, y0 + i * lh - 8, x + 20, y0 + i * lh + 32], 8, fill=SUN)
-        d.text((x, y0 + i * lh + 12), "", font=f, fill=INK, anchor="lm")
-        lines = wrap(d, it, f, W - 240)
-        outlined(d, (x + 50, y0 + i * lh - 2), lines[0], f, fill=WHITE, width=6)
+        fi = fit_font(d, it, "Bold", 44, W - 240, 1, 34)      # a long line shrinks to fit instead of being cut off
+        outlined(d, (x + 50, y0 + i * lh - 2 + (44 - fi.size) // 2), it, fi, fill=WHITE, width=6)
     sv = r["servings"]
     sv = ("Serves " + sv.replace(" (", ", ").rstrip(")")) if sv[0].isdigit() and "serving" not in sv else sv   # "4 (8 wraps)" reads "Serves 4, 8 wraps"
     pill(d, sv, font("Medium", 32), W / 2, SAFE_BOT - 120, (0, 0, 0, 160))
