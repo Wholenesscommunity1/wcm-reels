@@ -1,0 +1,79 @@
+[
+ {
+  "date": "2027-01-15",
+  "slug": "sheet_pan_peri_peri_chicken",
+  "title": "Sheet Pan Portuguese Peri Peri Chicken with Sweet Potatoes, Peppers and Lemon Yogurt",
+  "short_title": "Sheet Pan Peri Peri Chicken",
+  "cuisine": "Portuguese (piri piri chicken, the grilled chicken shop classic, on one sheet pan with a homemade sauce)",
+  "meal": "Dinner",
+  "servings": "4",
+  "prep": "15 min (plus 15 min to marinate)",
+  "cook": "35 min",
+  "hook": "Friday takeout, fixed: peri peri chicken, one sheet pan, 35 minutes, dinner for 4",
+  "benefit": "High in lean protein, fiber and vitamin A, with a fraction of the oil of the chicken shop version",
+  "ingredients": [
+   "1 1/2 lb boneless skinless chicken thighs (about 6), trimmed",
+   "2 to 3 red Fresno or red jalapeno chiles, stemmed (seeded for mild)",
+   "4 garlic cloves, peeled",
+   "2 tbsp olive oil, for the sauce",
+   "2 tbsp red wine vinegar",
+   "1 lemon, zested and juiced (about 3 tbsp juice), plus wedges to serve",
+   "1 tbsp smoked paprika",
+   "1 tsp dried oregano",
+   "1 tsp kosher salt plus 1/2 tsp black pepper, for the sauce",
+   "2 medium sweet potatoes (about 1 1/2 lb), cut into 3/4-inch cubes",
+   "2 bell peppers (red and yellow), cut into 1-inch strips",
+   "1 red onion, cut into thick wedges",
+   "1 tbsp olive oil plus 1/4 tsp salt, for the vegetables",
+   "3/4 cup plain Greek yogurt (2% or whole)",
+   "1 tbsp lemon juice plus a pinch of salt, for the yogurt",
+   "3 tbsp chopped fresh parsley or cilantro"
+  ],
+  "key_ingredients": [
+   "1 1/2 lb boneless chicken thighs",
+   "2 to 3 red chiles + 4 garlic cloves",
+   "1 lemon + 2 tbsp red wine vinegar",
+   "1 tbsp smoked paprika + 1 tsp oregano",
+   "2 sweet potatoes (1 1/2 lb), cubed",
+   "2 bell peppers + 1 red onion",
+   "3/4 cup Greek yogurt + parsley"
+  ],
+  "steps": [
+   "Heat the oven to 425 F (220 C) and line a large sheet pan with parchment. Make the peri peri sauce: blend the chiles, garlic, 2 tbsp olive oil, vinegar, lemon zest and juice, smoked paprika, oregano, 1 tsp salt and 1/2 tsp pepper until smooth (a blender or a mini food processor both work). Spoon 3 tbsp of the sauce into a small bowl and set it aside for serving. Toss the chicken with the rest of the sauce and let it sit 15 minutes while the potatoes start (or marinate it overnight in the fridge).",
+   "Toss the sweet potato cubes with 1 tbsp olive oil and 1/4 tsp salt, spread them on the pan and roast 12 minutes.",
+   "Push the potatoes to the edges of the pan. Add the pepper strips and onion wedges in the middle, then lay the chicken on top with the sauce still clinging to it. Roast 18 to 20 minutes, until the thickest thigh reads 165 F (74 C) and the edges are charred. For more char, broil 2 to 3 minutes at the end, watching closely.",
+   "While it roasts, stir the Greek yogurt with 1 tbsp lemon juice and a pinch of salt. Rest the chicken 3 minutes, then slice it and drizzle with the reserved sauce. Serve over the potatoes and peppers with a spoonful of lemon yogurt, the parsley and lemon wedges. Leftovers keep 4 days in the fridge."
+  ],
+  "short_steps": [
+   "Heat the oven to 425 F. Blend the chiles, garlic, oil, vinegar, lemon, paprika, oregano, salt and pepper into a sauce. Save 3 tbsp; toss the chicken in the rest for 15 minutes.",
+   "Toss the sweet potatoes with 1 tbsp oil and 1/4 tsp salt. Roast 12 minutes.",
+   "Push the potatoes to the edges, add the peppers and onion, lay the chicken on top. Roast 18 to 20 minutes, to 165 F. Broil 2 to 3 minutes for char.",
+   "Stir the yogurt with lemon juice and salt. Slice the chicken, spoon the saved sauce over, add parsley and lemon wedges. Keeps 4 days."
+  ],
+  "vo_steps": [
+   "Blend chiles, garlic, lemon, vinegar, smoked paprika and oregano. Save a little, toss the chicken in the rest.",
+   "Roast the sweet potatoes first, twelve minutes at four twenty five.",
+   "Peppers and onion in the middle, chicken on top. Twenty minutes, then a quick broil for char.",
+   "Lemon yogurt on the side, saved sauce over the chicken, parsley. Dinner for four, one pan."
+  ],
+  "person": "a Cape Verdean-American woman in her early 50s with deep warm brown skin, shoulder-length dark curls pulled back with a few silver strands at the temples, a fit curvy figure with a defined waist, high cheekbones, warm brown eyes and a bright confident smile, wearing a fitted rust-orange long-sleeve top with the sleeves pushed up and a cream linen apron",
+  "hero_prompt": "Photorealistic food photography, vertical composition: a large sheet pan of Portuguese peri peri chicken, six charred golden-red chicken thighs glistening with smoky chili sauce, sliced to show juicy meat, on a bed of roasted sweet potato cubes, blistered red and yellow bell pepper strips and caramelized red onion wedges, a small bowl of lemon Greek yogurt and a bowl of bright red peri peri sauce beside the pan, chopped parsley scattered over everything, lemon wedges tucked in, a linen napkin and a fork on a rustic wooden table, warm evening window light, vivid red, orange and golden tones, shallow depth of field, crisp and appetizing, no text, no people",
+  "cook_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, smiling as she brushes bright red peri peri sauce over raw chicken thighs arranged on a parchment-lined sheet pan, cubed sweet potatoes and sliced red and yellow peppers on a wooden cutting board beside her, a small blender of red sauce, a halved lemon and a bowl of garlic cloves on the counter, bright modern kitchen with white cabinets and daylight from a window, candid, sharp focus, natural hands with five fingers, no text",
+  "enjoy_prompt": "Photorealistic lifestyle photo, vertical composition: {person}, seated at a wooden dining table on a Friday evening, grinning as she lifts a forkful of sliced charred peri peri chicken from a plate piled with roasted sweet potatoes and peppers, a dollop of lemon yogurt on the side, a second plate and a glass of sparkling water with lemon across from her, soft warm lamp light mixed with window light, relaxed end-of-week dinner feel, natural hands with five fingers, no text",
+  "hashtags": "#periperichicken #piripiri #portuguesefood #sheetpandinner #betterthantakeout #healthydinner #highprotein #fridaydinner #easydinner #wholepersonwellness #wholenesscommunity #healthyrecipes",
+  "visuals": "photorealistic stills: hero, cook, enjoy (Canva generate-image)",
+  "youtube_title": "Sheet Pan Peri Peri Chicken, 35 Minutes, Better Than The Chicken Shop",
+  "youtube_tags": [
+   "peri peri chicken",
+   "piri piri chicken",
+   "portuguese chicken",
+   "sheet pan chicken",
+   "sheet pan dinner",
+   "better than takeout",
+   "healthy dinner",
+   "chicken thigh recipes",
+   "healthy recipes"
+  ],
+  "youtube_question": "How hot do you like your peri peri, mild, medium or extra hot? Tell us in the comments, and let us know if you make it."
+ }
+]
